@@ -1,0 +1,8 @@
+{
+  "targeted_source_replay_matches_saved_pcb": true,
+  "all_three_original_defects_rejected": true,
+  "track_half_width_regression_passed": true,
+  "via_radius_regression_passed": true,
+  "outside_endpoints_crossing_rectangle_rejected": true,
+  "no_full_board_reroute_performed": true
+}

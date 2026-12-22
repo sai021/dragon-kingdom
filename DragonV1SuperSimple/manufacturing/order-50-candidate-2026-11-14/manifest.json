@@ -1,0 +1,22 @@
+{
+  "pcb_sha256": "099c5d777e5397aa244c9af2764380547f26964f6d2e0e72c309d4d14ad43ef3",
+  "files": {
+    "ASSEMBLY-NOTES.txt": "d0d3c7d4ba7d0176fbdf7b64500eba01fc9b76ae1b1a970ce35ce50dcfe4d6ad",
+    "assembly-top.svg": "55037eead326977fec9b7d028060aeb02f2f929f4b78f4f1773b4d90eba2bcb9",
+    "BOM-PCBWay.csv": "dd99e82572c4cb517be8deee3d0ef29baed121d68919df937be77cf2de2dec7b",
+    "CPL-KiCad-all.csv": "fe3a1ea48449159fa7a359657cd675cd54fe2a5191691c8a2e5365018195db2f",
+    "CPL-PCBWay-SMD.csv": "5a9bd09dbcf82367f18b2d20abc11a219d02f56fdbc51a95136a45ebc4134ace",
+    "placement-pad-audit.json": "7ded412fa895872e01e0929e1504c8c1c66934ddf7a98a86143b8b018720fcbb",
+    "gerbers/DragonV1SuperSimple-B_Cu.gbl": "ab418cb9bf6af53b27918c7c45d3cd4acd3eeb0f810b37af8150e0932d36be19",
+    "gerbers/DragonV1SuperSimple-B_Mask.gbs": "35ef23b3237dc069919db544f6f6ee039090f817731dd926407050998d854be7",
+    "gerbers/DragonV1SuperSimple-B_Paste.gbp": "3d6480d7189065f8e105a138c02bf328a08f92f37c6531fdae9b07672b299175",
+    "gerbers/DragonV1SuperSimple-B_Silkscreen.gbo": "9b480edccf20fb4dc24eb2e29d51499290ec27a15a7a75c436c577e491302292",
+    "gerbers/DragonV1SuperSimple-Edge_Cuts.gm1": "9bd4a361701ef1b5fc5f95eea4160d2192ee3a16fa3d9c545388648f9fc7b918",
+    "gerbers/DragonV1SuperSimple-F_Cu.gtl": "be42e3cb59d6c01947d48bfca8196bddf5c400b9021f6cf5b421c2c1fc445fd9",
+    "gerbers/DragonV1SuperSimple-F_Mask.gts": "18f378b3f2ee4e5954486364651588edc39048d402e26830a4e5b8b4ac6e4b8c",
+    "gerbers/DragonV1SuperSimple-F_Paste.gtp": "1c859106999f667aac85c544274ff20d5a6fe99d1017d0dbb732d62f65b83625",
+    "gerbers/DragonV1SuperSimple-F_Silkscreen.gto": "489fd1e8b811b880e3f3cd73208af0dc27fef9900a814b6e221fb5acc3ffd67a",
+    "gerbers/DragonV1SuperSimple-job.gbrjob": "7bf2ff89d8d10540307efc3c5e25f4b163664d339d85a2a77dcced72530b13e8",
+    "gerbers/DragonV1SuperSimple.drl": "8777550371cac1505b24ee6c6fb2ce5e740b5a8cf93cf339380af2d4538e827b"
+  }
+}

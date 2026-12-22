@@ -1,0 +1,2426 @@
+[
+  {
+    "ref": "J1",
+    "lib": "Connector:USB_C_Receptacle_USB2.0_16P",
+    "value": "USB-C POWER + USB2",
+    "nets": {
+      "A7": "USB_DM_CONN",
+      "A1": "GND",
+      "B1": "GND",
+      "B6": "USB_DP_CONN",
+      "A12": "GND",
+      "B9": "VBUS_RAW",
+      "B12": "GND",
+      "A6": "USB_DP_CONN",
+      "A8": null,
+      "A9": "VBUS_RAW",
+      "B4": "VBUS_RAW",
+      "B5": "CC2",
+      "B7": "USB_DM_CONN",
+      "B8": null,
+      "SH": "GND",
+      "A4": "VBUS_RAW",
+      "A5": "CC1"
+    },
+    "group": "01-usb-entry",
+    "fp": "DragonV2:Connector_USB__USB_C_Receptacle_JAE_DX07S016JA1R1500",
+    "mpn": "DX07S016JA1R1500",
+    "note": "45W/3A input. Controlled JAE land retained;0.60mm locator-slot process needs factory acceptance.",
+    "dnp": false,
+    "uuid": "4753e0d3-61a4-5c9d-8025-5676adc7ccba",
+    "lcsc": "C3197885",
+    "source_fp": "Connector_USB:USB_C_Receptacle_JAE_DX07S016JA1R1500",
+    "local_lib": "Connector__USB_C_Receptacle_USB2.0_16P"
+  },
+  {
+    "ref": "C1",
+    "lib": "Device:C",
+    "value": "4.7u 50V X7R",
+    "nets": {
+      "2": "GND",
+      "1": "VBUS_RAW"
+    },
+    "group": "01-usb-entry",
+    "fp": "DragonV2:Capacitor_SMD__C_1210_3225Metric",
+    "mpn": "GRM32ER71H475KA88L",
+    "note": "",
+    "dnp": false,
+    "uuid": "d396d2f6-8ee1-5e8c-8ca0-49ca58a61b6d",
+    "lcsc": "C86052",
+    "source_fp": "Capacitor_SMD:C_1210_3225Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "D3",
+    "lib": "Power_Protection:TPD2EUSB30",
+    "value": "TPD2EUSB30",
+    "nets": {
+      "2": "USB_DM_CONN",
+      "1": "USB_DP_CONN",
+      "3": "GND"
+    },
+    "group": "01-usb-entry",
+    "fp": "DragonV2:Package_TO_SOT_SMD__Texas_DRT-3",
+    "mpn": "TPD2EUSB30DRTR",
+    "note": "",
+    "dnp": false,
+    "uuid": "26ae6974-7226-52cf-a41c-9d8d7cd45239",
+    "lcsc": "C97502",
+    "source_fp": "Package_TO_SOT_SMD:Texas_DRT-3",
+    "local_lib": "Power_Protection__TPD2EUSB30"
+  },
+  {
+    "ref": "R5",
+    "lib": "Device:R",
+    "value": "22R",
+    "nets": {
+      "2": "USB_DP",
+      "1": "USB_DP_CONN"
+    },
+    "group": "01-usb-entry",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF220JT5E",
+    "note": "",
+    "dnp": false,
+    "uuid": "bacaf74d-17f4-5308-892c-ea495efbe010",
+    "lcsc": "C23345",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R6",
+    "lib": "Device:R",
+    "value": "22R",
+    "nets": {
+      "2": "USB_DM",
+      "1": "USB_DM_CONN"
+    },
+    "group": "01-usb-entry",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF220JT5E",
+    "note": "",
+    "dnp": false,
+    "uuid": "4ebd9099-a144-5b5e-abe8-5d36ad5eae11",
+    "lcsc": "C23345",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "U1",
+    "lib": "Interface_USB:STUSB4500QTR",
+    "value": "STUSB4500QTR",
+    "nets": {
+      "5": "CC2",
+      "12": "GND",
+      "1": "CC1",
+      "23": "PD_2V7",
+      "8": "I2C_SDA",
+      "18": "PD_VBUS_SENSE",
+      "11": null,
+      "21": "PD_1V2",
+      "25": "GND",
+      "3": null,
+      "17": null,
+      "20": null,
+      "14": "PD_OK3_N",
+      "9": "PD_DISCH",
+      "10": "GND",
+      "22": "GND",
+      "15": null,
+      "4": "CC2",
+      "16": null,
+      "2": "CC1",
+      "6": "PD_RESET",
+      "13": "GND",
+      "19": "PD_ALERT_N",
+      "24": "PD_VDD",
+      "7": "I2C_SCL"
+    },
+    "group": "02-pd-control",
+    "fp": "DragonV2:Package_DFN_QFN__QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm",
+    "mpn": "STUSB4500QTR",
+    "note": "Factory-program15V3A sink PDO;LED permission requires actual sufficient contract, not merely a power-good flag.",
+    "dnp": false,
+    "uuid": "061610dd-c2d0-58f5-9a42-af3e2f51af0d",
+    "lcsc": "C2678061",
+    "source_fp": "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm",
+    "local_lib": "Interface_USB__STUSB4500QTR"
+  },
+  {
+    "ref": "D4",
+    "lib": "Device:D_Schottky",
+    "value": "BAT54WS",
+    "nets": {
+      "2": "VIN_PD",
+      "1": "PD_VDD"
+    },
+    "group": "02-pd-control",
+    "fp": "DragonV2:Diode_SMD__D_SOD-323",
+    "mpn": "BAT54WS-7-F",
+    "note": "",
+    "dnp": false,
+    "uuid": "639a2379-e720-5167-8e80-eae21a139b82",
+    "lcsc": "C124205",
+    "source_fp": "Diode_SMD:D_SOD-323",
+    "local_lib": "Device__D_Schottky"
+  },
+  {
+    "ref": "C4",
+    "lib": "Device:C",
+    "value": "1u 50V",
+    "nets": {
+      "2": "GND",
+      "1": "PD_VDD"
+    },
+    "group": "02-pd-control",
+    "fp": "DragonV2:Capacitor_SMD__C_0805_2012Metric",
+    "mpn": "CL21B105KBFNNNE",
+    "note": "",
+    "dnp": false,
+    "uuid": "b3dfb4c3-eb3a-507d-acdc-a1161c750218",
+    "lcsc": "C28323",
+    "source_fp": "Capacitor_SMD:C_0805_2012Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "C5",
+    "lib": "Device:C",
+    "value": "1u",
+    "nets": {
+      "2": "GND",
+      "1": "PD_1V2"
+    },
+    "group": "02-pd-control",
+    "fp": "DragonV2:Capacitor_SMD__C_0603_1608Metric",
+    "mpn": "CL10B105KA8NNNC",
+    "note": "",
+    "dnp": false,
+    "uuid": "853bf1ac-f0db-5591-94cc-eb9dc2141d39",
+    "lcsc": "C29936",
+    "source_fp": "Capacitor_SMD:C_0603_1608Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "C6",
+    "lib": "Device:C",
+    "value": "1u",
+    "nets": {
+      "2": "GND",
+      "1": "PD_2V7"
+    },
+    "group": "02-pd-control",
+    "fp": "DragonV2:Capacitor_SMD__C_0603_1608Metric",
+    "mpn": "CL10B105KA8NNNC",
+    "note": "",
+    "dnp": false,
+    "uuid": "22922d7d-9c8a-5dc3-8ee8-969f387b20e0",
+    "lcsc": "C29936",
+    "source_fp": "Capacitor_SMD:C_0603_1608Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "R7",
+    "lib": "Device:R",
+    "value": "3k 0.25W",
+    "nets": {
+      "2": "PD_VBUS_SENSE",
+      "1": "VIN_PD"
+    },
+    "group": "02-pd-control",
+    "fp": "DragonV2:Resistor_SMD__R_1206_3216Metric",
+    "mpn": "RC1206FR-073KL",
+    "note": "Parallel1.5k discharge;verify protected-rail15V-to5V timing.",
+    "dnp": false,
+    "uuid": "19ee9fab-f012-59ef-95b1-56ad22f70273",
+    "lcsc": "C132648",
+    "source_fp": "Resistor_SMD:R_1206_3216Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R8",
+    "lib": "Device:R",
+    "value": "3k 0.25W",
+    "nets": {
+      "2": "PD_VBUS_SENSE",
+      "1": "VIN_PD"
+    },
+    "group": "02-pd-control",
+    "fp": "DragonV2:Resistor_SMD__R_1206_3216Metric",
+    "mpn": "RC1206FR-073KL",
+    "note": "Parallel1.5k discharge;verify protected-rail15V-to5V timing.",
+    "dnp": false,
+    "uuid": "706cb88b-bac3-5cd4-af17-dad772df1f5f",
+    "lcsc": "C132648",
+    "source_fp": "Resistor_SMD:R_1206_3216Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R4",
+    "lib": "Device:R",
+    "value": "1k 0.5W",
+    "nets": {
+      "2": "PD_DISCH",
+      "1": "VIN_PD"
+    },
+    "group": "02-pd-control",
+    "fp": "DragonV2:Resistor_SMD__R_2010_5025Metric",
+    "mpn": "RC2010FK-071KL",
+    "note": "",
+    "dnp": false,
+    "uuid": "ca788055-412d-5058-b51e-a264bd2e19e1",
+    "lcsc": "C723477",
+    "source_fp": "Resistor_SMD:R_2010_5025Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R9",
+    "lib": "Device:R",
+    "value": "100k",
+    "nets": {
+      "2": "GND",
+      "1": "PD_RESET"
+    },
+    "group": "02-pd-control",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF1003T5E",
+    "note": "",
+    "dnp": false,
+    "uuid": "3e224e49-c216-5083-a0d4-7e7de5d6aaf2",
+    "lcsc": "C25803",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R11",
+    "lib": "Device:R",
+    "value": "10k",
+    "nets": {
+      "2": "+3V3",
+      "1": "PD_OK3_N"
+    },
+    "group": "02-pd-control",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF1002T5E",
+    "note": "",
+    "dnp": false,
+    "uuid": "54d53d29-da55-5d04-acf0-24d53ada8db5",
+    "lcsc": "C25804",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R13",
+    "lib": "Device:R",
+    "value": "10k",
+    "nets": {
+      "2": "+3V3",
+      "1": "PD_ALERT_N"
+    },
+    "group": "02-pd-control",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF1002T5E",
+    "note": "",
+    "dnp": false,
+    "uuid": "dce0cdc2-7477-5c5a-8a09-0dc1b043c47d",
+    "lcsc": "C25804",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R14",
+    "lib": "Device:R",
+    "value": "4.7k",
+    "nets": {
+      "2": "+3V3",
+      "1": "I2C_SCL"
+    },
+    "group": "02-pd-control",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF4701T5E",
+    "note": "",
+    "dnp": false,
+    "uuid": "5de39910-ea44-55af-a3ac-406003268573",
+    "lcsc": "C23162",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R15",
+    "lib": "Device:R",
+    "value": "4.7k",
+    "nets": {
+      "2": "+3V3",
+      "1": "I2C_SDA"
+    },
+    "group": "02-pd-control",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF4701T5E",
+    "note": "",
+    "dnp": false,
+    "uuid": "02883c16-66c3-5ded-8ec4-9f383c27e9de",
+    "lcsc": "C23162",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "U2",
+    "lib": "Regulator_Switching:AP63203WU",
+    "value": "AP63203WU-7",
+    "nets": {
+      "2": "VIN_PD",
+      "5": "LOGIC_SW",
+      "6": "LOGIC_BST",
+      "3": "VIN_PD",
+      "1": "+3V3",
+      "4": "GND"
+    },
+    "group": "03-controller",
+    "fp": "DragonV2:Package_TO_SOT_SMD__TSOT-23-6",
+    "mpn": "AP63203WU-7",
+    "note": "2A logic buck;3.3V system allocation initially1A. It operates at defaultUSB5V with LEDs disabled.",
+    "dnp": false,
+    "uuid": "5b608c0c-4590-5d7b-95d6-7e8abe8a058f",
+    "lcsc": "C780769",
+    "source_fp": "Package_TO_SOT_SMD:TSOT-23-6",
+    "local_lib": "Regulator_Switching__AP63203WU"
+  },
+  {
+    "ref": "C8",
+    "lib": "Device:C",
+    "value": "100n",
+    "nets": {
+      "2": "LOGIC_SW",
+      "1": "LOGIC_BST"
+    },
+    "group": "03-controller",
+    "fp": "DragonV2:Capacitor_SMD__C_0603_1608Metric",
+    "mpn": "CC0603KRX7R9BB104",
+    "note": "",
+    "dnp": false,
+    "uuid": "6d9c59e5-5319-52a1-a9c7-6a237e170c74",
+    "lcsc": "C14663",
+    "source_fp": "Capacitor_SMD:C_0603_1608Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "L1",
+    "lib": "Device:L",
+    "value": "4.7uH",
+    "nets": {
+      "2": "+3V3",
+      "1": "LOGIC_SW"
+    },
+    "group": "03-controller",
+    "fp": "DragonV2:Local__TDK_SPM6530T",
+    "mpn": "SPM6530T-4R7M",
+    "note": "Retained reviewed land pending compact logic-inductor qualification;do not silently change Isat.",
+    "dnp": false,
+    "uuid": "ead1c71e-44aa-598d-96d3-28dd91f5309e",
+    "lcsc": "C76857",
+    "source_fp": "Local:TDK_SPM6530T",
+    "local_lib": "Device__L"
+  },
+  {
+    "ref": "C9",
+    "lib": "Device:C",
+    "value": "10u 50V",
+    "nets": {
+      "2": "GND",
+      "1": "VIN_PD"
+    },
+    "group": "03-controller",
+    "fp": "DragonV2:Capacitor_SMD__C_1210_3225Metric",
+    "mpn": "CL32B106KBJNNNE",
+    "note": "",
+    "dnp": false,
+    "uuid": "98a67f80-9a51-5025-90ef-172d2feb4f07",
+    "lcsc": "C138687",
+    "source_fp": "Capacitor_SMD:C_1210_3225Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "C10",
+    "lib": "Device:C",
+    "value": "22u 25V X5R",
+    "nets": {
+      "2": "GND",
+      "1": "+3V3"
+    },
+    "group": "03-controller",
+    "fp": "DragonV2:Capacitor_SMD__C_0805_2012Metric",
+    "mpn": "CL21A226MAYNNNE",
+    "note": "",
+    "dnp": false,
+    "uuid": "52c9d2c9-0dae-583b-97a7-354544f47f42",
+    "lcsc": "C602037",
+    "source_fp": "Capacitor_SMD:C_0805_2012Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "C11",
+    "lib": "Device:C",
+    "value": "22u 25V X5R",
+    "nets": {
+      "2": "GND",
+      "1": "+3V3"
+    },
+    "group": "03-controller",
+    "fp": "DragonV2:Capacitor_SMD__C_0805_2012Metric",
+    "mpn": "CL21A226MAYNNNE",
+    "note": "",
+    "dnp": false,
+    "uuid": "d7e7d890-25a8-57ae-92e9-4711238d23fa",
+    "lcsc": "C602037",
+    "source_fp": "Capacitor_SMD:C_0805_2012Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "U3",
+    "lib": "RF_Module:ESP32-S3-WROOM-1",
+    "value": "ESP32-S3-WROOM-1-N16R8",
+    "nets": {
+      "30": null,
+      "5": "I2C_SCL",
+      "35": "EFUSE_PGOOD",
+      "39": "LED_IMON_ADC",
+      "38": "NTC_ADC",
+      "12": "LIGHT_ADC",
+      "26": null,
+      "37": "UART_TX",
+      "1": "GND",
+      "23": "PD_OK3_N",
+      "8": "NFC_CS_N",
+      "27": "BOOT_N",
+      "18": "INPUT_IMON_ADC",
+      "34": "NFC_MOSI",
+      "11": "PD_ALERT_N",
+      "21": "TOUCH_OUT",
+      "25": "BUCK_PGOOD",
+      "3": "ESP_EN",
+      "17": "LED_VOLT_ADC",
+      "20": "LED_DATA_3V3",
+      "14": "USB_DP",
+      "9": "NFC_IRQ_N",
+      "10": "NFC_RESET_N",
+      "40": "GND",
+      "22": "LED_ENABLE",
+      "15": null,
+      "32": "MIC_SD",
+      "4": "I2C_SDA",
+      "29": null,
+      "16": null,
+      "31": "PD_RESET",
+      "2": "+3V3",
+      "6": "MIC_BCLK",
+      "13": "USB_DM",
+      "19": "NFC_MISO",
+      "41": "GND",
+      "36": "UART_RX",
+      "33": "NFC_SCK",
+      "24": "POWER_ALERT_N",
+      "7": "MIC_WS",
+      "28": null
+    },
+    "group": "03-controller",
+    "fp": "DragonV2:RF_Module__ESP32-S3-WROOM-1",
+    "mpn": "ESP32-S3-WROOM-1-N16R8",
+    "note": "ADC1 GPIO1/2/8/9/10 assigned telemetry/light/NTC. GPIO35/36/37 reserved for octalPSRAM;straps unused exceptBOOT. A0-12firmware pinmap differs.",
+    "dnp": false,
+    "uuid": "5ba85ae2-da79-5a36-88a1-1f4b875297e9",
+    "lcsc": "C2913202",
+    "source_fp": "RF_Module:ESP32-S3-WROOM-1",
+    "local_lib": "RF_Module__ESP32-S3-WROOM-1"
+  },
+  {
+    "ref": "R18",
+    "lib": "Device:R",
+    "value": "10k",
+    "nets": {
+      "2": "+3V3",
+      "1": "ESP_EN"
+    },
+    "group": "03-controller",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF1002T5E",
+    "note": "",
+    "dnp": false,
+    "uuid": "b89398e9-8ab1-52e2-a588-889f7dba4b4e",
+    "lcsc": "C25804",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R19",
+    "lib": "Device:R",
+    "value": "10k",
+    "nets": {
+      "2": "+3V3",
+      "1": "BOOT_N"
+    },
+    "group": "03-controller",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF1002T5E",
+    "note": "",
+    "dnp": false,
+    "uuid": "1dc9b595-ee1a-5f05-be6e-de0ead6d2b6b",
+    "lcsc": "C25804",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "C13",
+    "lib": "Device:C",
+    "value": "10u 25V X5R",
+    "nets": {
+      "2": "GND",
+      "1": "+3V3"
+    },
+    "group": "03-controller",
+    "fp": "DragonV2:Capacitor_SMD__C_0805_2012Metric",
+    "mpn": "CL21A106KAYNNNE",
+    "note": "",
+    "dnp": false,
+    "uuid": "a10a859e-7a8a-5c27-9e56-8692de4a6029",
+    "lcsc": "C15850",
+    "source_fp": "Capacitor_SMD:C_0805_2012Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "C14",
+    "lib": "Device:C",
+    "value": "100n",
+    "nets": {
+      "2": "GND",
+      "1": "+3V3"
+    },
+    "group": "03-controller",
+    "fp": "DragonV2:Capacitor_SMD__C_0603_1608Metric",
+    "mpn": "CC0603KRX7R9BB104",
+    "note": "",
+    "dnp": false,
+    "uuid": "5aad83f9-3807-5e65-9dae-eb7b68b1a173",
+    "lcsc": "C14663",
+    "source_fp": "Capacitor_SMD:C_0603_1608Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "SW1",
+    "lib": "Switch:SW_Push",
+    "value": "RESET",
+    "nets": {
+      "2": "GND",
+      "1": "ESP_EN"
+    },
+    "group": "03-controller",
+    "fp": "DragonV2:Button_Switch_SMD__SW_SPST_PTS810",
+    "mpn": "PTS810SJM250SMTRLFS",
+    "note": "",
+    "dnp": false,
+    "uuid": "ce9e169f-956c-5bd2-a01b-1725e3b79ba9",
+    "lcsc": "C116501",
+    "source_fp": "Button_Switch_SMD:SW_SPST_PTS810",
+    "local_lib": "Switch__SW_Push"
+  },
+  {
+    "ref": "SW2",
+    "lib": "Switch:SW_Push",
+    "value": "BOOT",
+    "nets": {
+      "2": "GND",
+      "1": "BOOT_N"
+    },
+    "group": "03-controller",
+    "fp": "DragonV2:Button_Switch_SMD__SW_SPST_PTS810",
+    "mpn": "PTS810SJM250SMTRLFS",
+    "note": "",
+    "dnp": false,
+    "uuid": "42f2a5c4-9b0d-5ae0-b6fb-8523cb5d538a",
+    "lcsc": "C116501",
+    "source_fp": "Button_Switch_SMD:SW_SPST_PTS810",
+    "local_lib": "Switch__SW_Push"
+  },
+  {
+    "ref": "J2",
+    "lib": "Connector_Generic:Conn_01x06",
+    "value": "FACTORY UART",
+    "nets": {
+      "2": "GND",
+      "5": "ESP_EN",
+      "6": "BOOT_N",
+      "3": "UART_TX",
+      "1": "+3V3",
+      "4": "UART_RX"
+    },
+    "group": "03-controller",
+    "fp": "DragonV2:Local__Factory_UART_Pogo_2x03",
+    "mpn": "",
+    "note": "Unfitted six-pad programming fixture;no purchase item.",
+    "dnp": true,
+    "uuid": "8a3a49ed-652f-5125-bb03-ee5ed5b46e74",
+    "lcsc": "",
+    "source_fp": "Local:Factory_UART_Pogo_2x03",
+    "local_lib": "Connector_Generic__Conn_01x06"
+  },
+  {
+    "ref": "U4",
+    "lib": "DragonV2:TPS56838RPAR",
+    "value": "TPS56838RPAR",
+    "nets": {
+      "2": "BUCK_FB",
+      "10": "BUCK_MODE",
+      "5": "BUCK_SS",
+      "6": "BUCK_SW",
+      "3": "AGND",
+      "1": "BUCK_EN",
+      "4": "BUCK_PGOOD",
+      "9": "GND",
+      "8": "VIN_PD",
+      "7": "BUCK_BOOT"
+    },
+    "group": "04-led-converter",
+    "fp": "DragonV2:Local__TI_RPA0010A_TPS5683x",
+    "mpn": "TPS56838RPAR",
+    "note": "FCCM8A integrated converter,500kHz,30.1k high current-limit MODE.7A thermal/load-transient qualification required.",
+    "dnp": false,
+    "uuid": "b1aeb019-fcef-546e-b035-37c72b0321e1",
+    "lcsc": "C37533416",
+    "source_fp": "Local:TI_RPA0010A_TPS5683x",
+    "local_lib": "DragonV2__TPS56838RPAR"
+  },
+  {
+    "ref": "L2",
+    "lib": "Device:L",
+    "value": "3.3uH",
+    "nets": {
+      "2": "LED_5V_RAW",
+      "1": "BUCK_SW"
+    },
+    "group": "04-led-converter",
+    "fp": "DragonV2:Local__Coilank_APS0770",
+    "mpn": "APS0770M3R3F",
+    "note": "Coilank APS-F: 3.3uH +/-20%, DCRmax9.42mOhm25C; Isat19.4A TYP at40pct drop, Irms15.1A TYP at40C rise; 7mm max height. Hot bias/core loss and assembled 7A thermal qualification remain open.",
+    "dnp": false,
+    "uuid": "d7c54511-5947-51c3-9cc5-9ab2559e521e",
+    "lcsc": "C49261228",
+    "source_fp": "Local:Coilank_APS0770",
+    "local_lib": "Device__L"
+  },
+  {
+    "ref": "C15",
+    "lib": "Device:C",
+    "value": "10u 50V",
+    "nets": {
+      "2": "GND",
+      "1": "VIN_PD"
+    },
+    "group": "04-led-converter",
+    "fp": "DragonV2:Capacitor_SMD__C_1210_3225Metric",
+    "mpn": "CL32B106KBJNNNE",
+    "note": "",
+    "dnp": false,
+    "uuid": "390ddb93-f411-5f0e-a43a-e33b082e154e",
+    "lcsc": "C138687",
+    "source_fp": "Capacitor_SMD:C_1210_3225Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "C16",
+    "lib": "Device:C",
+    "value": "10u 50V",
+    "nets": {
+      "2": "GND",
+      "1": "VIN_PD"
+    },
+    "group": "04-led-converter",
+    "fp": "DragonV2:Capacitor_SMD__C_1210_3225Metric",
+    "mpn": "CL32B106KBJNNNE",
+    "note": "",
+    "dnp": false,
+    "uuid": "2723f9d1-d3fe-5a02-8262-d50438045327",
+    "lcsc": "C138687",
+    "source_fp": "Capacitor_SMD:C_1210_3225Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "C17",
+    "lib": "Device:C",
+    "value": "10u 50V",
+    "nets": {
+      "2": "GND",
+      "1": "VIN_PD"
+    },
+    "group": "04-led-converter",
+    "fp": "DragonV2:Capacitor_SMD__C_1210_3225Metric",
+    "mpn": "CL32B106KBJNNNE",
+    "note": "",
+    "dnp": false,
+    "uuid": "d3e47daa-3374-50af-ba25-9aed3bed01af",
+    "lcsc": "C138687",
+    "source_fp": "Capacitor_SMD:C_1210_3225Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "C21",
+    "lib": "Device:C",
+    "value": "100n",
+    "nets": {
+      "2": "GND",
+      "1": "VIN_PD"
+    },
+    "group": "04-led-converter",
+    "fp": "DragonV2:Capacitor_SMD__C_0603_1608Metric",
+    "mpn": "CC0603KRX7R9BB104",
+    "note": "",
+    "dnp": false,
+    "uuid": "2f14a41e-e057-5a5b-90a5-709dfe036d06",
+    "lcsc": "C14663",
+    "source_fp": "Capacitor_SMD:C_0603_1608Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "C18",
+    "lib": "Device:C",
+    "value": "100n",
+    "nets": {
+      "2": "BUCK_SW",
+      "1": "BUCK_BOOT"
+    },
+    "group": "04-led-converter",
+    "fp": "DragonV2:Capacitor_SMD__C_0603_1608Metric",
+    "mpn": "CC0603KRX7R9BB104",
+    "note": "",
+    "dnp": false,
+    "uuid": "5b20c143-ea1e-598c-b16c-35383b456ed3",
+    "lcsc": "C14663",
+    "source_fp": "Capacitor_SMD:C_0603_1608Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "C19",
+    "lib": "Device:C",
+    "value": "47n",
+    "nets": {
+      "2": "AGND",
+      "1": "BUCK_SS"
+    },
+    "group": "04-led-converter",
+    "fp": "DragonV2:Capacitor_SMD__C_0603_1608Metric",
+    "mpn": "CL10B473KB8NNNC",
+    "note": "",
+    "dnp": false,
+    "uuid": "bd1ce1ff-237e-5da4-a52a-e476f9956df3",
+    "lcsc": "C1622",
+    "source_fp": "Capacitor_SMD:C_0603_1608Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "C31",
+    "lib": "Device:C",
+    "value": "10u 50V",
+    "nets": {
+      "2": "GND",
+      "1": "LED_5V_RAW"
+    },
+    "group": "04-led-converter",
+    "fp": "DragonV2:Capacitor_SMD__C_1210_3225Metric",
+    "mpn": "CL32B106KBJNNNE",
+    "note": "",
+    "dnp": false,
+    "uuid": "22d27b5f-f8dc-5888-9e8a-0b011ab913a7",
+    "lcsc": "C138687",
+    "source_fp": "Capacitor_SMD:C_1210_3225Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "C32",
+    "lib": "Device:C",
+    "value": "10u 50V",
+    "nets": {
+      "2": "GND",
+      "1": "LED_5V_RAW"
+    },
+    "group": "04-led-converter",
+    "fp": "DragonV2:Capacitor_SMD__C_1210_3225Metric",
+    "mpn": "CL32B106KBJNNNE",
+    "note": "",
+    "dnp": false,
+    "uuid": "02f68431-f7d2-5f9d-8327-f3886b93ba82",
+    "lcsc": "C138687",
+    "source_fp": "Capacitor_SMD:C_1210_3225Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "C33",
+    "lib": "Device:C",
+    "value": "10u 50V",
+    "nets": {
+      "2": "GND",
+      "1": "LED_5V_RAW"
+    },
+    "group": "04-led-converter",
+    "fp": "DragonV2:Capacitor_SMD__C_1210_3225Metric",
+    "mpn": "CL32B106KBJNNNE",
+    "note": "",
+    "dnp": false,
+    "uuid": "84893152-ec97-5f0f-bdac-a27afdfaaf85",
+    "lcsc": "C138687",
+    "source_fp": "Capacitor_SMD:C_1210_3225Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "C34",
+    "lib": "Device:C",
+    "value": "10u 50V",
+    "nets": {
+      "2": "GND",
+      "1": "LED_5V_RAW"
+    },
+    "group": "04-led-converter",
+    "fp": "DragonV2:Capacitor_SMD__C_1210_3225Metric",
+    "mpn": "CL32B106KBJNNNE",
+    "note": "",
+    "dnp": false,
+    "uuid": "a2a3422e-06e2-5610-ab34-fd1c79642a32",
+    "lcsc": "C138687",
+    "source_fp": "Capacitor_SMD:C_1210_3225Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "C35",
+    "lib": "Device:C",
+    "value": "10u 50V",
+    "nets": {
+      "2": "GND",
+      "1": "LED_5V_RAW"
+    },
+    "group": "04-led-converter",
+    "fp": "DragonV2:Capacitor_SMD__C_1210_3225Metric",
+    "mpn": "CL32B106KBJNNNE",
+    "note": "",
+    "dnp": false,
+    "uuid": "654b22c0-fd29-5e40-ad77-db6d110455ab",
+    "lcsc": "C138687",
+    "source_fp": "Capacitor_SMD:C_1210_3225Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "C36",
+    "lib": "Device:C",
+    "value": "10u 50V",
+    "nets": {
+      "2": "GND",
+      "1": "LED_5V_RAW"
+    },
+    "group": "04-led-converter",
+    "fp": "DragonV2:Capacitor_SMD__C_1210_3225Metric",
+    "mpn": "CL32B106KBJNNNE",
+    "note": "",
+    "dnp": false,
+    "uuid": "1fdde327-5145-5eb8-93a9-d6f9e7c23e7e",
+    "lcsc": "C138687",
+    "source_fp": "Capacitor_SMD:C_1210_3225Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "R20",
+    "lib": "Device:R",
+    "value": "10k",
+    "nets": {
+      "2": "GND",
+      "1": "BUCK_EN"
+    },
+    "group": "04-led-converter",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF1002T5E",
+    "note": "DefaultOFF;GPIOresetpulls cannot enable the converter.",
+    "dnp": false,
+    "uuid": "c0d61014-86a1-5860-b136-d3a340ab7c77",
+    "lcsc": "C25804",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R21",
+    "lib": "Device:R",
+    "value": "30.1k",
+    "nets": {
+      "2": "AGND",
+      "1": "BUCK_MODE"
+    },
+    "group": "04-led-converter",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF3012T5E",
+    "note": "High valley limit;10k low-limit mode is not approved at7A.",
+    "dnp": false,
+    "uuid": "d6509661-a6fd-53bc-b7d8-aea92e0dca21",
+    "lcsc": "C23000",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R22",
+    "lib": "Device:R",
+    "value": "68.1k 0.1% 25ppm",
+    "nets": {
+      "2": "FB_MID",
+      "1": "FB_SENSE"
+    },
+    "group": "04-led-converter",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "RT0603BRD0768K1L",
+    "note": "",
+    "dnp": false,
+    "uuid": "82057e44-1163-5ad8-bd87-3d201de11744",
+    "lcsc": "C861521",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R26",
+    "lib": "Device:R",
+    "value": "1.69k 0.1% 25ppm",
+    "nets": {
+      "2": "BUCK_FB",
+      "1": "FB_MID"
+    },
+    "group": "04-led-converter",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "RT0603BRD071K69L",
+    "note": "Series69.79k total preserves~4.7874V.0R factoryoption gives4.686V only after matrix-voltage review.",
+    "dnp": false,
+    "uuid": "717aea19-ea74-509f-bc7b-c02bbf1e6949",
+    "lcsc": "C861204",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R23",
+    "lib": "Device:R",
+    "value": "10k 0.1% 25ppm",
+    "nets": {
+      "2": "AGND",
+      "1": "BUCK_FB"
+    },
+    "group": "04-led-converter",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "RT0603BRD0710KL",
+    "note": "",
+    "dnp": false,
+    "uuid": "ac4396ed-80f3-50b3-8836-9f52875752a9",
+    "lcsc": "C95204",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R24",
+    "lib": "Device:R",
+    "value": "10k",
+    "nets": {
+      "2": "+3V3",
+      "1": "BUCK_PGOOD"
+    },
+    "group": "04-led-converter",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF1002T5E",
+    "note": "",
+    "dnp": false,
+    "uuid": "017c4ebf-648c-5613-b813-137018e0d3f9",
+    "lcsc": "C25804",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R30",
+    "lib": "Device:R",
+    "value": "0R",
+    "nets": {
+      "2": "FB_SENSE",
+      "1": "LED_5V_RAW"
+    },
+    "group": "04-led-converter",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF0000T5E",
+    "note": "Loop-injection link;default0R. Network analyzer substitution requires revised DC setpoint calculation.",
+    "dnp": false,
+    "uuid": "3e44e43f-c0ba-5de5-94d8-1a84369d4f83",
+    "lcsc": "C21189",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "C20",
+    "lib": "Device:C",
+    "value": "150p C0G",
+    "nets": {
+      "2": "BUCK_FB",
+      "1": "FB_SENSE"
+    },
+    "group": "04-led-converter",
+    "fp": "DragonV2:Capacitor_SMD__C_0603_1608Metric",
+    "mpn": "CL10C151JB8NNNC",
+    "note": "Feed-forward reference starting value;attached panel capacitance must be included in stability testing.",
+    "dnp": false,
+    "uuid": "96b767cb-4dab-5464-88da-c99ca1127fc5",
+    "lcsc": "C37298",
+    "source_fp": "Capacitor_SMD:C_0603_1608Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "NT1",
+    "lib": "Device:NetTie_2",
+    "value": "AGND Kelvin tie",
+    "nets": {
+      "2": "GND",
+      "1": "AGND"
+    },
+    "group": "04-led-converter",
+    "fp": "DragonV2:NetTie__NetTie-2_SMD_Pad0.5mm",
+    "mpn": "",
+    "note": "Quiet analog return to controller ground;no load current through AGND.",
+    "dnp": false,
+    "uuid": "eb1e1b6a-0487-500c-9999-6f1e16f4ec40",
+    "lcsc": "",
+    "source_fp": "NetTie:NetTie-2_SMD_Pad0.5mm",
+    "local_lib": "Device__NetTie_2"
+  },
+  {
+    "ref": "F1",
+    "lib": "Device:Fuse",
+    "value": "4A 125V fast fuse",
+    "nets": {
+      "2": "VBUS_FUSED",
+      "1": "VBUS_RAW"
+    },
+    "group": "01-usb-entry",
+    "fp": "DragonV2:Fuse__Fuse_Littelfuse-NANO2-451_453",
+    "mpn": "0451004.MRL",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "55548a79-4233-5a1b-9b43-7816b1052774",
+    "lcsc": "C27515",
+    "source_fp": "Fuse:Fuse_Littelfuse-NANO2-451_453",
+    "local_lib": "Device__Fuse"
+  },
+  {
+    "ref": "D1",
+    "lib": "DragonV2:TVS1800DRVR",
+    "value": "TVS1800DRVR",
+    "nets": {
+      "2": "GND",
+      "5": "VBUS_FUSED",
+      "6": "VBUS_FUSED",
+      "3": "GND",
+      "1": "GND",
+      "4": "VBUS_FUSED",
+      "7": "GND"
+    },
+    "group": "01-usb-entry",
+    "fp": "DragonV2:Local__TI_DRV0006A_TVS1800",
+    "mpn": "TVS1800DRVR",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "10bd4f7f-21ee-5a20-a8c2-5543b07ffca6",
+    "lcsc": "C2649846",
+    "source_fp": "Local:TI_DRV0006A_TVS1800",
+    "local_lib": "DragonV2__TVS1800DRVR"
+  },
+  {
+    "ref": "U14",
+    "lib": "DragonV2:TPS259470ARPWR",
+    "value": "TPS259470ARPWR",
+    "nets": {
+      "2": "FRONT_OV",
+      "10": null,
+      "5": "VBUS_FUSED",
+      "6": "VIN_PD",
+      "3": null,
+      "1": "FRONT_UV",
+      "4": null,
+      "9": "FRONT_IMON",
+      "8": "GND",
+      "7": "FRONT_DVDT"
+    },
+    "group": "01-usb-entry",
+    "fp": "DragonV2:Local__TI_RPW0010A_TPS25947",
+    "mpn": "TPS259470ARPWR",
+    "note": "Always enabled by UV divider,auto-retry active current limit,true reverse block. Pin4 may optionally feed independent digital status; leave NC in minimum population.",
+    "dnp": false,
+    "uuid": "ec28a79b-af41-5b47-bb5d-bdd2bf0eddfe",
+    "lcsc": "C3662799",
+    "source_fp": "Local:TI_RPW0010A_TPS25947",
+    "local_lib": "DragonV2__TPS259470ARPWR"
+  },
+  {
+    "ref": "R61",
+    "lib": "Device:R",
+    "value": "23.2k 1%",
+    "nets": {
+      "2": "FRONT_UV",
+      "1": "VBUS_FUSED"
+    },
+    "group": "01-usb-entry",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF2322T5E",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "8cef46e6-c664-5cad-8362-b54c0ca62a04",
+    "lcsc": "C23346",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R62",
+    "lib": "Device:R",
+    "value": "10k 1%",
+    "nets": {
+      "2": "GND",
+      "1": "FRONT_UV"
+    },
+    "group": "01-usb-entry",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF1002T5E",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "18780a90-303e-5e0d-ab61-b4094ddaaa96",
+    "lcsc": "C25804",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R63",
+    "lib": "Device:R",
+    "value": "137k 1%",
+    "nets": {
+      "2": "FRONT_OV",
+      "1": "VBUS_FUSED"
+    },
+    "group": "01-usb-entry",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF1373T5E",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "5877c4b2-a162-5caa-a69c-53295cd4c6a5",
+    "lcsc": "C22872",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R64",
+    "lib": "Device:R",
+    "value": "10k 1%",
+    "nets": {
+      "2": "GND",
+      "1": "FRONT_OV"
+    },
+    "group": "01-usb-entry",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF1002T5E",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "54162f0f-41da-5da6-8e1a-4cca640d8eb9",
+    "lcsc": "C25804",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R65",
+    "lib": "Device:R",
+    "value": "1.05k 1%",
+    "nets": {
+      "2": "GND",
+      "1": "FRONT_IMON"
+    },
+    "group": "01-usb-entry",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF1051T5E",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "b72a6321-6bdc-5213-b498-e483dffb690d",
+    "lcsc": "C22832",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "C58",
+    "lib": "Device:C",
+    "value": "3.3n 50V X7R",
+    "nets": {
+      "2": "GND",
+      "1": "FRONT_DVDT"
+    },
+    "group": "01-usb-entry",
+    "fp": "DragonV2:Capacitor_SMD__C_0603_1608Metric",
+    "mpn": "CC0603KRX7R9BB332",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "a69391b3-a5e2-59fa-886b-2735630b7c9f",
+    "lcsc": "C107088",
+    "source_fp": "Capacitor_SMD:C_0603_1608Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "C59",
+    "lib": "Device:C",
+    "value": "1u 50V X7R",
+    "nets": {
+      "2": "GND",
+      "1": "VBUS_FUSED"
+    },
+    "group": "01-usb-entry",
+    "fp": "DragonV2:Capacitor_SMD__C_0805_2012Metric",
+    "mpn": "CL21B105KBFNNNE",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "b3a2361d-3254-5716-b8d8-9aaf66286921",
+    "lcsc": "C28323",
+    "source_fp": "Capacitor_SMD:C_0805_2012Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "C60",
+    "lib": "Device:C",
+    "value": "1u 50V X7R",
+    "nets": {
+      "2": "GND",
+      "1": "VIN_PD"
+    },
+    "group": "01-usb-entry",
+    "fp": "DragonV2:Capacitor_SMD__C_0805_2012Metric",
+    "mpn": "CL21B105KBFNNNE",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "68d57d19-9b1d-5f42-9c91-839f6bd45bf7",
+    "lcsc": "C28323",
+    "source_fp": "Capacitor_SMD:C_0805_2012Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "U9",
+    "lib": "DragonV2:TPS259480AYWPR",
+    "value": "TPS259480AYWPR",
+    "nets": {
+      "2": "EFUSE_OVLO",
+      "11": "LED_5V",
+      "10": null,
+      "5": "LED_5V_RAW",
+      "6": "LED_5V",
+      "3": "EFUSE_PGOOD",
+      "12": "LED_5V_RAW",
+      "1": "EFUSE_EN",
+      "4": "POWER_ALERT_N",
+      "9": "EFUSE_IMON",
+      "8": "GND",
+      "7": "EFUSE_DVDT"
+    },
+    "group": "08-output-protection",
+    "fp": "DragonV2:Local__TI_YWP0012A_TPS25948",
+    "mpn": "TPS259480AYWPR",
+    "note": "Auto-retry active current limiter; OV and short do not hardware-latch. IN5/12 and OUT6/11 can merge same-net columns for ordinary fanout.",
+    "dnp": false,
+    "uuid": "cbea13b0-4e6a-5d22-9a44-3dc289e9d7d5",
+    "lcsc": "C22421991",
+    "source_fp": "Local:TI_YWP0012A_TPS25948",
+    "local_lib": "DragonV2__TPS259480AYWPR"
+  },
+  {
+    "ref": "R48",
+    "lib": "Device:R",
+    "value": "604R 1%",
+    "nets": {
+      "2": "GND",
+      "1": "EFUSE_IMON"
+    },
+    "group": "08-output-protection",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF6040T5E",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "10ae6e51-b7d6-5f25-ab5f-92fa33068deb",
+    "lcsc": "C32183",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R49",
+    "lib": "Device:R",
+    "value": "1k 1%",
+    "nets": {
+      "2": "EFUSE_EN",
+      "1": "LED_ENABLE"
+    },
+    "group": "08-output-protection",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF1001T5E",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "17518b5b-0e94-54e2-ab6f-6cb33d46e721",
+    "lcsc": "C21190",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R50",
+    "lib": "Device:R",
+    "value": "100k 1%",
+    "nets": {
+      "2": "GND",
+      "1": "EFUSE_EN"
+    },
+    "group": "08-output-protection",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF1003T5E",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "afa5146a-7433-51fb-8c76-61027747e62e",
+    "lcsc": "C25803",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R52",
+    "lib": "Device:R",
+    "value": "10k 1%",
+    "nets": {
+      "2": "+3V3",
+      "1": "EFUSE_PGOOD"
+    },
+    "group": "08-output-protection",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF1002T5E",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "4d803e11-db64-5065-b7eb-9261c49c3c13",
+    "lcsc": "C25804",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R53",
+    "lib": "Device:R",
+    "value": "33.2k 0.1% 25ppm",
+    "nets": {
+      "2": "EFUSE_OV_TOP",
+      "1": "LED_5V_RAW"
+    },
+    "group": "08-output-protection",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "RT0603BRD0733K2L",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "91c6d458-db52-5bb1-85f5-4c5068d9980e",
+    "lcsc": "C705767",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R73",
+    "lib": "Device:R",
+    "value": "549R 1% 100ppm",
+    "nets": {
+      "2": "EFUSE_OVLO",
+      "1": "EFUSE_OV_TOP"
+    },
+    "group": "08-output-protection",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF5490T5E",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "f257683d-d292-51a6-b85b-04d5eed12b5e",
+    "lcsc": "C23079",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R54",
+    "lib": "Device:R",
+    "value": "10k 0.1% 25ppm",
+    "nets": {
+      "2": "GND",
+      "1": "EFUSE_OVLO"
+    },
+    "group": "08-output-protection",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "RT0603BRD0710KL",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "496127f5-9f8c-5aa3-9d58-14f03963b311",
+    "lcsc": "C95204",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R36",
+    "lib": "Device:R",
+    "value": "10k 1%",
+    "nets": {
+      "2": "+3V3",
+      "1": "POWER_ALERT_N"
+    },
+    "group": "08-output-protection",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF1002T5E",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "8efa8076-da79-5bdc-9dd4-71d47b37cbc9",
+    "lcsc": "C25804",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "C47",
+    "lib": "Device:C",
+    "value": "3.3n 50V X7R",
+    "nets": {
+      "2": "GND",
+      "1": "EFUSE_DVDT"
+    },
+    "group": "08-output-protection",
+    "fp": "DragonV2:Capacitor_SMD__C_0603_1608Metric",
+    "mpn": "CC0603KRX7R9BB332",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "e8068bdc-2dd9-54d0-94c5-6446d29617b4",
+    "lcsc": "C107088",
+    "source_fp": "Capacitor_SMD:C_0603_1608Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "C48",
+    "lib": "Device:C",
+    "value": "1u 50V X7R",
+    "nets": {
+      "2": "GND",
+      "1": "LED_5V_RAW"
+    },
+    "group": "08-output-protection",
+    "fp": "DragonV2:Capacitor_SMD__C_0805_2012Metric",
+    "mpn": "CL21B105KBFNNNE",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "305a4d0d-2e27-50dd-b933-2c2ae59da9b2",
+    "lcsc": "C28323",
+    "source_fp": "Capacitor_SMD:C_0805_2012Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "C49",
+    "lib": "Device:C",
+    "value": "1u 50V X7R",
+    "nets": {
+      "2": "GND",
+      "1": "LED_5V"
+    },
+    "group": "08-output-protection",
+    "fp": "DragonV2:Capacitor_SMD__C_0805_2012Metric",
+    "mpn": "CL21B105KBFNNNE",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "84982a34-6ffd-5907-a50d-3a233e66d419",
+    "lcsc": "C28323",
+    "source_fp": "Capacitor_SMD:C_0805_2012Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "U6",
+    "lib": "DragonV2:TMUX1511RSVR",
+    "value": "TMUX1511RSVR",
+    "nets": {
+      "2": "LED_IMON_FILTERED",
+      "11": "ESP_EN",
+      "10": "INPUT_IMON_FILTERED",
+      "5": "LED_VOLT_SENSE",
+      "6": "LED_VOLT_ADC",
+      "3": "LED_IMON_ADC",
+      "12": null,
+      "13": null,
+      "15": "GND",
+      "1": "ESP_EN",
+      "4": "ESP_EN",
+      "14": null,
+      "16": "+3V3",
+      "9": "INPUT_IMON_ADC",
+      "8": "GND",
+      "7": null
+    },
+    "group": "06-led-output",
+    "fp": "DragonV2:Local__TI_RSV0016A_TMUX1511",
+    "mpn": "TMUX1511RSVR",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "e0898f3c-3653-555f-96a5-3513c2bb0e62",
+    "lcsc": "C2673275",
+    "source_fp": "Local:TI_RSV0016A_TMUX1511",
+    "local_lib": "DragonV2__TMUX1511RSVR"
+  },
+  {
+    "ref": "R51",
+    "lib": "Device:R",
+    "value": "10k 1%",
+    "nets": {
+      "2": "LED_IMON_FILTERED",
+      "1": "EFUSE_IMON"
+    },
+    "group": "06-led-output",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF1002T5E",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "feae94d1-90dd-5493-b957-73eec6579de7",
+    "lcsc": "C25804",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R66",
+    "lib": "Device:R",
+    "value": "10k 1%",
+    "nets": {
+      "2": "INPUT_IMON_FILTERED",
+      "1": "FRONT_IMON"
+    },
+    "group": "06-led-output",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF1002T5E",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "fef4e440-8248-50a2-813a-f0fdcd511b24",
+    "lcsc": "C25804",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R67",
+    "lib": "Device:R",
+    "value": "100k 1%",
+    "nets": {
+      "2": "GND",
+      "1": "INPUT_IMON_ADC"
+    },
+    "group": "06-led-output",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF1003T5E",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "225e168a-d09f-56cd-92db-ab6e33ce9d00",
+    "lcsc": "C25803",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R68",
+    "lib": "Device:R",
+    "value": "150k 1%",
+    "nets": {
+      "2": "LED_VOLT_SENSE",
+      "1": "LED_5V"
+    },
+    "group": "06-led-output",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF1503T5E",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "0adf443d-d3ed-5021-aee1-34f6732992fc",
+    "lcsc": "C22807",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R69",
+    "lib": "Device:R",
+    "value": "10k 1%",
+    "nets": {
+      "2": "GND",
+      "1": "LED_VOLT_SENSE"
+    },
+    "group": "06-led-output",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF1002T5E",
+    "note": "Accepted lower ADC voltage: powered ratio17.5,off ratio16 with100k ADCpulldown.",
+    "dnp": false,
+    "uuid": "795a5893-535c-5f27-87ec-3be57da98801",
+    "lcsc": "C25804",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R70",
+    "lib": "Device:R",
+    "value": "100k 1%",
+    "nets": {
+      "2": "GND",
+      "1": "LED_IMON_ADC"
+    },
+    "group": "06-led-output",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF1003T5E",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "982bf7f1-ea12-57d5-8cad-fc1f979c6560",
+    "lcsc": "C25803",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R71",
+    "lib": "Device:R",
+    "value": "100k 1%",
+    "nets": {
+      "2": "GND",
+      "1": "LED_VOLT_ADC"
+    },
+    "group": "06-led-output",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF1003T5E",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "d4d1e54f-cd0e-5e63-b38a-ad65ae6c0c1c",
+    "lcsc": "C25803",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "C61",
+    "lib": "Device:C",
+    "value": "100n 50V X7R",
+    "nets": {
+      "2": "GND",
+      "1": "+3V3"
+    },
+    "group": "06-led-output",
+    "fp": "DragonV2:Capacitor_SMD__C_0603_1608Metric",
+    "mpn": "CC0603KRX7R9BB104",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "7aac4ca9-96f4-5f94-8625-29eeb875661d",
+    "lcsc": "C14663",
+    "source_fp": "Capacitor_SMD:C_0603_1608Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "C62",
+    "lib": "Device:C",
+    "value": "100n 50V X7R",
+    "nets": {
+      "2": "GND",
+      "1": "LED_IMON_FILTERED"
+    },
+    "group": "06-led-output",
+    "fp": "DragonV2:Capacitor_SMD__C_0603_1608Metric",
+    "mpn": "CC0603KRX7R9BB104",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "f8bcfa23-d5c0-5c33-af0b-9a79e1ed548b",
+    "lcsc": "C14663",
+    "source_fp": "Capacitor_SMD:C_0603_1608Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "C63",
+    "lib": "Device:C",
+    "value": "100n 50V X7R",
+    "nets": {
+      "2": "GND",
+      "1": "LED_VOLT_SENSE"
+    },
+    "group": "06-led-output",
+    "fp": "DragonV2:Capacitor_SMD__C_0603_1608Metric",
+    "mpn": "CC0603KRX7R9BB104",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "4f5f23f8-583f-56aa-b336-815e36800ec9",
+    "lcsc": "C14663",
+    "source_fp": "Capacitor_SMD:C_0603_1608Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "C64",
+    "lib": "Device:C",
+    "value": "100n 50V X7R",
+    "nets": {
+      "2": "GND",
+      "1": "INPUT_IMON_FILTERED"
+    },
+    "group": "06-led-output",
+    "fp": "DragonV2:Capacitor_SMD__C_0603_1608Metric",
+    "mpn": "CC0603KRX7R9BB104",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "9537472e-0136-5e6c-bbf7-d7635e519370",
+    "lcsc": "C14663",
+    "source_fp": "Capacitor_SMD:C_0603_1608Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "U12",
+    "lib": "DragonV2:TLV803EA29VDBZR",
+    "value": "TLV803EA29VDBZR",
+    "nets": {
+      "2": "+3V3",
+      "1": "ESP_EN",
+      "3": "GND"
+    },
+    "group": "03-controller",
+    "fp": "DragonV2:Package_TO_SOT_SMD__SOT-23",
+    "mpn": "TLV803EA29VDBZR",
+    "note": "V pinout RESET1 VDD2 GND3. Open-drain2.93V nominal200ms reset; gates TMUX through ESP_EN. Remove oldC12; RESET timing50us max only at specified10pF/10%overdrive.",
+    "dnp": false,
+    "uuid": "0c22d925-161d-5609-b011-7cec84c372df",
+    "lcsc": "C5797611",
+    "source_fp": "Package_TO_SOT_SMD:SOT-23",
+    "local_lib": "DragonV2__TLV803EA29VDBZR"
+  },
+  {
+    "ref": "C65",
+    "lib": "Device:C",
+    "value": "100n 50V X7R",
+    "nets": {
+      "2": "GND",
+      "1": "+3V3"
+    },
+    "group": "03-controller",
+    "fp": "DragonV2:Capacitor_SMD__C_0603_1608Metric",
+    "mpn": "CC0603KRX7R9BB104",
+    "note": "See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.",
+    "dnp": false,
+    "uuid": "6e5ec789-c0c0-51f5-9958-28254d0b8f20",
+    "lcsc": "C14663",
+    "source_fp": "Capacitor_SMD:C_0603_1608Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "R32",
+    "lib": "Device:R",
+    "value": "0R",
+    "nets": {
+      "2": "BUCK_EN",
+      "1": "LED_ENABLE"
+    },
+    "group": "04-led-converter",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF0000T5E",
+    "note": "Shared default-OFF MCU request. V2 firmware must verify actual PD contract before assertion and latch faults OFF until deliberate recovery.",
+    "dnp": false,
+    "uuid": "be20545e-7943-52ce-84dc-f96125e9a3cc",
+    "lcsc": "C21189",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "U7",
+    "lib": "DragonV2:SN74LVC1T45DBVR",
+    "value": "SN74LVC1T45DBVR",
+    "nets": {
+      "2": "GND",
+      "5": "+3V3",
+      "6": "LED_5V",
+      "3": "LED_DATA_3V3",
+      "1": "+3V3",
+      "4": "LED_DATA_BUF"
+    },
+    "group": "06-led-output",
+    "fp": "DragonV2:Package_TO_SOT_SMD__SOT-23-6",
+    "mpn": "SN74LVC1T45DBVR",
+    "note": "Retained specifiedIoff/zero-rail isolation. DIN pulldown defines off state.",
+    "dnp": false,
+    "uuid": "8f828773-fec9-5634-b4b7-574cfba42819",
+    "lcsc": "C7843",
+    "source_fp": "Package_TO_SOT_SMD:SOT-23-6",
+    "local_lib": "DragonV2__SN74LVC1T45DBVR"
+  },
+  {
+    "ref": "C42",
+    "lib": "Device:C",
+    "value": "100n",
+    "nets": {
+      "2": "GND",
+      "1": "LED_5V"
+    },
+    "group": "06-led-output",
+    "fp": "DragonV2:Capacitor_SMD__C_0603_1608Metric",
+    "mpn": "CC0603KRX7R9BB104",
+    "note": "",
+    "dnp": false,
+    "uuid": "8a403d7e-4b5d-5095-b949-8c9d75ffa4a3",
+    "lcsc": "C14663",
+    "source_fp": "Capacitor_SMD:C_0603_1608Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "C51",
+    "lib": "Device:C",
+    "value": "100n",
+    "nets": {
+      "2": "GND",
+      "1": "+3V3"
+    },
+    "group": "06-led-output",
+    "fp": "DragonV2:Capacitor_SMD__C_0603_1608Metric",
+    "mpn": "CC0603KRX7R9BB104",
+    "note": "",
+    "dnp": false,
+    "uuid": "779d553f-6f32-5da6-9607-0a2b4166b62c",
+    "lcsc": "C14663",
+    "source_fp": "Capacitor_SMD:C_0603_1608Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "R38",
+    "lib": "Device:R",
+    "value": "330R",
+    "nets": {
+      "2": "LED_DIN",
+      "1": "LED_DATA_BUF"
+    },
+    "group": "06-led-output",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF3300T5E",
+    "note": "",
+    "dnp": false,
+    "uuid": "183fd977-f9c8-5b6d-a57d-6bb845c0f018",
+    "lcsc": "C23138",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R39",
+    "lib": "Device:R",
+    "value": "100k",
+    "nets": {
+      "2": "GND",
+      "1": "LED_DATA_3V3"
+    },
+    "group": "06-led-output",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF1003T5E",
+    "note": "",
+    "dnp": false,
+    "uuid": "f7d1a8bb-2b52-5c96-a5e2-243051ea67a9",
+    "lcsc": "C25803",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R56",
+    "lib": "Device:R",
+    "value": "100k",
+    "nets": {
+      "2": "GND",
+      "1": "LED_DIN"
+    },
+    "group": "06-led-output",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF1003T5E",
+    "note": "",
+    "dnp": false,
+    "uuid": "299411cd-99b2-58a5-a1c9-6aaac3d53f91",
+    "lcsc": "C25803",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "J3",
+    "lib": "Connector_Generic:Conn_01x02",
+    "value": "MATRIX POWER",
+    "nets": {
+      "2": "GND",
+      "1": "LED_5V"
+    },
+    "group": "06-led-output",
+    "fp": "DragonV2:Connector_JST__JST_VH_B2P-VH_1x02_P3.96mm_Vertical",
+    "mpn": "B2P-VH(LF)(SN)",
+    "note": "Single10A-ratedVH circuit with16AWG factory harness. FactoryYsplit to two matrix feeds;sample contact/temperature verification required.",
+    "dnp": false,
+    "uuid": "c0bca4e1-0257-5b9a-ad92-18d01f75fbce",
+    "lcsc": "C160315",
+    "source_fp": "Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical",
+    "local_lib": "Connector_Generic__Conn_01x02"
+  },
+  {
+    "ref": "J5",
+    "lib": "Connector_Generic:Conn_01x02",
+    "value": "MATRIX DATA",
+    "nets": {
+      "2": "GND",
+      "1": "LED_DIN"
+    },
+    "group": "06-led-output",
+    "fp": "DragonV2:Connector_JST__JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal",
+    "mpn": "S2B-PH-K-S(LF)(SN)",
+    "note": "Signal only;never carriesLEDpower.",
+    "dnp": false,
+    "uuid": "9d8fe377-d60d-5dae-8d6f-c804dafae90a",
+    "lcsc": "C173752",
+    "source_fp": "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal",
+    "local_lib": "Connector_Generic__Conn_01x02"
+  },
+  {
+    "ref": "LDR1",
+    "lib": "Device:R_Photo",
+    "value": "GL5528",
+    "nets": {
+      "2": "LIGHT_ADC",
+      "1": "+3V3"
+    },
+    "group": "07-peripherals",
+    "fp": "DragonV2:Local__JCHL_GL5528_P3.4mm",
+    "mpn": "GL5528(10-20)",
+    "note": "3.4mm leadpitch;factory forming/ambient calibration and matrix-light shielding required.",
+    "dnp": false,
+    "uuid": "a17af56b-477a-5c0e-b32d-7c8eb095a52e",
+    "lcsc": "C10081",
+    "source_fp": "Local:JCHL_GL5528_P3.4mm",
+    "local_lib": "Device__R_Photo"
+  },
+  {
+    "ref": "R40",
+    "lib": "Device:R",
+    "value": "10k 1%",
+    "nets": {
+      "2": "GND",
+      "1": "LIGHT_ADC"
+    },
+    "group": "07-peripherals",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF1002T5E",
+    "note": "",
+    "dnp": false,
+    "uuid": "97fb1660-234c-5c75-8f23-5f334a83aec7",
+    "lcsc": "C25804",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "C43",
+    "lib": "Device:C",
+    "value": "100n",
+    "nets": {
+      "2": "GND",
+      "1": "LIGHT_ADC"
+    },
+    "group": "07-peripherals",
+    "fp": "DragonV2:Capacitor_SMD__C_0603_1608Metric",
+    "mpn": "CC0603KRX7R9BB104",
+    "note": "",
+    "dnp": false,
+    "uuid": "fc1198f7-fe34-5966-8794-67dc7490b083",
+    "lcsc": "C14663",
+    "source_fp": "Capacitor_SMD:C_0603_1608Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "R37",
+    "lib": "Device:R",
+    "value": "10k 1%",
+    "nets": {
+      "2": "NTC_ADC",
+      "1": "+3V3"
+    },
+    "group": "07-peripherals",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF1002T5E",
+    "note": "",
+    "dnp": false,
+    "uuid": "49d09e5f-795a-5d3b-b4db-111b4087b9e6",
+    "lcsc": "C25804",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "TH1",
+    "lib": "Device:Thermistor_NTC",
+    "value": "10k B3950",
+    "nets": {
+      "2": "GND",
+      "1": "NTC_ADC"
+    },
+    "group": "07-peripherals",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "CMFA 103F3950",
+    "note": "Locate beside main converter;pilot determines thermal derating.",
+    "dnp": false,
+    "uuid": "63a4a269-47f3-5d92-afe3-5164aa12d48d",
+    "lcsc": "C2889049",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__Thermistor_NTC"
+  },
+  {
+    "ref": "C41",
+    "lib": "Device:C",
+    "value": "100n",
+    "nets": {
+      "2": "GND",
+      "1": "NTC_ADC"
+    },
+    "group": "07-peripherals",
+    "fp": "DragonV2:Capacitor_SMD__C_0603_1608Metric",
+    "mpn": "CC0603KRX7R9BB104",
+    "note": "",
+    "dnp": false,
+    "uuid": "f8dd5822-b620-5496-b96c-b18b871866d5",
+    "lcsc": "C14663",
+    "source_fp": "Capacitor_SMD:C_0603_1608Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "J6",
+    "lib": "Connector_Generic:Conn_01x06",
+    "value": "INMP441",
+    "nets": {
+      "2": "GND",
+      "5": "MIC_SD",
+      "6": "MIC_LR",
+      "3": "MIC_BCLK",
+      "1": "+3V3",
+      "4": "MIC_WS"
+    },
+    "group": "07-peripherals",
+    "fp": "DragonV2:Connector_JST__JST_GH_SM06B-GHS-TB_1x06-1MP_P1.25mm_Horizontal",
+    "mpn": "SM06B-GHS-TB(LF)(SN)",
+    "note": "FactoryGH-to-module harness;PCB pin order unchanged;local module bypass still required.",
+    "dnp": false,
+    "uuid": "4fe9a4ac-1365-5648-b415-1ba22e8c526d",
+    "lcsc": "C133065",
+    "source_fp": "Connector_JST:JST_GH_SM06B-GHS-TB_1x06-1MP_P1.25mm_Horizontal",
+    "local_lib": "Connector_Generic__Conn_01x06"
+  },
+  {
+    "ref": "R41",
+    "lib": "Device:R",
+    "value": "10k",
+    "nets": {
+      "2": "GND",
+      "1": "MIC_LR"
+    },
+    "group": "07-peripherals",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF1002T5E",
+    "note": "",
+    "dnp": false,
+    "uuid": "af8b66ea-f8df-5654-81a9-7b021f0df4ab",
+    "lcsc": "C25804",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "C44",
+    "lib": "Device:C",
+    "value": "100n",
+    "nets": {
+      "2": "GND",
+      "1": "+3V3"
+    },
+    "group": "07-peripherals",
+    "fp": "DragonV2:Capacitor_SMD__C_0603_1608Metric",
+    "mpn": "CC0603KRX7R9BB104",
+    "note": "",
+    "dnp": false,
+    "uuid": "dea82eb4-f092-58c6-b0fe-01cd4ee4e119",
+    "lcsc": "C14663",
+    "source_fp": "Capacitor_SMD:C_0603_1608Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "J7",
+    "lib": "Connector_Generic:Conn_01x08",
+    "value": "PN532 SPI",
+    "nets": {
+      "2": "GND",
+      "5": "NFC_MISO",
+      "6": "NFC_CS_N",
+      "3": "NFC_SCK",
+      "1": "+3V3",
+      "4": "NFC_MOSI",
+      "8": "NFC_RESET_N",
+      "7": "NFC_IRQ_N"
+    },
+    "group": "07-peripherals",
+    "fp": "DragonV2:Connector_JST__JST_GH_SM08B-GHS-TB_1x08-1MP_P1.25mm_Horizontal",
+    "mpn": "SM08B-GHS-TB(LF)(SN)",
+    "note": "Factoryharness includesauxiliaryRSTPD_N;never driveRSTOUT. SeeMODULE-HARNESSES.md.",
+    "dnp": false,
+    "uuid": "b55a7f0f-f71a-51de-ac0f-77dccd85392e",
+    "lcsc": "C265111",
+    "source_fp": "Connector_JST:JST_GH_SM08B-GHS-TB_1x08-1MP_P1.25mm_Horizontal",
+    "local_lib": "Connector_Generic__Conn_01x08"
+  },
+  {
+    "ref": "R42",
+    "lib": "Device:R",
+    "value": "10k",
+    "nets": {
+      "2": "+3V3",
+      "1": "NFC_CS_N"
+    },
+    "group": "07-peripherals",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF1002T5E",
+    "note": "",
+    "dnp": false,
+    "uuid": "26ced8b3-2a30-5986-913a-6d5a7d74e722",
+    "lcsc": "C25804",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R43",
+    "lib": "Device:R",
+    "value": "10k",
+    "nets": {
+      "2": "+3V3",
+      "1": "NFC_IRQ_N"
+    },
+    "group": "07-peripherals",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF1002T5E",
+    "note": "",
+    "dnp": false,
+    "uuid": "4ab2b2ec-5918-52c6-9c68-110918210172",
+    "lcsc": "C25804",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "R44",
+    "lib": "Device:R",
+    "value": "10k",
+    "nets": {
+      "2": "+3V3",
+      "1": "NFC_RESET_N"
+    },
+    "group": "07-peripherals",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF1002T5E",
+    "note": "",
+    "dnp": false,
+    "uuid": "101f0d2b-5395-5e47-9d02-e4a6bf7652eb",
+    "lcsc": "C25804",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "C45",
+    "lib": "Device:C",
+    "value": "10u 25V X5R",
+    "nets": {
+      "2": "GND",
+      "1": "+3V3"
+    },
+    "group": "07-peripherals",
+    "fp": "DragonV2:Capacitor_SMD__C_0805_2012Metric",
+    "mpn": "CL21A106KAYNNNE",
+    "note": "",
+    "dnp": false,
+    "uuid": "39631ad6-f0e0-5929-bb06-66d2489b3a5b",
+    "lcsc": "C15850",
+    "source_fp": "Capacitor_SMD:C_0805_2012Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "J8",
+    "lib": "Connector_Generic:Conn_01x03",
+    "value": "TTP223 SIDE",
+    "nets": {
+      "2": "TOUCH_OUT",
+      "1": "GND",
+      "3": "+3V3"
+    },
+    "group": "07-peripherals",
+    "fp": "DragonV2:Connector_JST__JST_GH_SM03B-GHS-TB_1x03-1MP_P1.25mm_Horizontal",
+    "mpn": "SM03B-GHS-TB(LF)(SN)",
+    "note": "FactoryGH-to-touchboard harness;side module is independently supported.",
+    "dnp": false,
+    "uuid": "c4d915e8-751d-5203-a434-467b0fa7c8d6",
+    "lcsc": "C514175",
+    "source_fp": "Connector_JST:JST_GH_SM03B-GHS-TB_1x03-1MP_P1.25mm_Horizontal",
+    "local_lib": "Connector_Generic__Conn_01x03"
+  },
+  {
+    "ref": "R45",
+    "lib": "Device:R",
+    "value": "100k",
+    "nets": {
+      "2": "GND",
+      "1": "TOUCH_OUT"
+    },
+    "group": "07-peripherals",
+    "fp": "DragonV2:Resistor_SMD__R_0603_1608Metric",
+    "mpn": "0603WAF1003T5E",
+    "note": "",
+    "dnp": false,
+    "uuid": "a0416db5-6527-58fd-8298-afcf76470b12",
+    "lcsc": "C25803",
+    "source_fp": "Resistor_SMD:R_0603_1608Metric",
+    "local_lib": "Device__R"
+  },
+  {
+    "ref": "C46",
+    "lib": "Device:C",
+    "value": "100n",
+    "nets": {
+      "2": "GND",
+      "1": "+3V3"
+    },
+    "group": "07-peripherals",
+    "fp": "DragonV2:Capacitor_SMD__C_0603_1608Metric",
+    "mpn": "CC0603KRX7R9BB104",
+    "note": "",
+    "dnp": false,
+    "uuid": "1e5091cd-bb74-5f77-92ed-e8277fb51cbd",
+    "lcsc": "C14663",
+    "source_fp": "Capacitor_SMD:C_0603_1608Metric",
+    "local_lib": "Device__C"
+  },
+  {
+    "ref": "TP1",
+    "lib": "Connector:TestPoint",
+    "value": "GND",
+    "nets": {
+      "1": "GND"
+    },
+    "group": "07-peripherals",
+    "fp": "DragonV2:Local__Factory_TestPoint_D1.5mm",
+    "mpn": "",
+    "note": "Factory1.0mm probe;1.5mm exposed pad. Confirm fixture alignment/access.",
+    "dnp": false,
+    "uuid": "52524a58-1881-5d4c-92a3-43d858e9f30b",
+    "lcsc": "",
+    "source_fp": "Local:Factory_TestPoint_D1.5mm",
+    "local_lib": "Connector__TestPoint"
+  },
+  {
+    "ref": "TP2",
+    "lib": "Connector:TestPoint",
+    "value": "VIN_PD",
+    "nets": {
+      "1": "VIN_PD"
+    },
+    "group": "07-peripherals",
+    "fp": "DragonV2:Local__Factory_TestPoint_D1.5mm",
+    "mpn": "",
+    "note": "Factory1.0mm probe;1.5mm exposed pad. Confirm fixture alignment/access.",
+    "dnp": false,
+    "uuid": "23c4d932-2d97-5e2e-bf54-265084a0151b",
+    "lcsc": "",
+    "source_fp": "Local:Factory_TestPoint_D1.5mm",
+    "local_lib": "Connector__TestPoint"
+  },
+  {
+    "ref": "TP3",
+    "lib": "Connector:TestPoint",
+    "value": "+3V3",
+    "nets": {
+      "1": "+3V3"
+    },
+    "group": "07-peripherals",
+    "fp": "DragonV2:Local__Factory_TestPoint_D1.5mm",
+    "mpn": "",
+    "note": "Factory1.0mm probe;1.5mm exposed pad. Confirm fixture alignment/access.",
+    "dnp": false,
+    "uuid": "3aa9dd53-8850-547c-9ef7-90665b135db8",
+    "lcsc": "",
+    "source_fp": "Local:Factory_TestPoint_D1.5mm",
+    "local_lib": "Connector__TestPoint"
+  },
+  {
+    "ref": "TP4",
+    "lib": "Connector:TestPoint",
+    "value": "LED_5V",
+    "nets": {
+      "1": "LED_5V"
+    },
+    "group": "07-peripherals",
+    "fp": "DragonV2:Local__Factory_TestPoint_D1.5mm",
+    "mpn": "",
+    "note": "Factory1.0mm probe;1.5mm exposed pad. Confirm fixture alignment/access.",
+    "dnp": false,
+    "uuid": "33909908-4823-505f-8847-71df105ff1ab",
+    "lcsc": "",
+    "source_fp": "Local:Factory_TestPoint_D1.5mm",
+    "local_lib": "Connector__TestPoint"
+  },
+  {
+    "ref": "TP5",
+    "lib": "Connector:TestPoint",
+    "value": "LED_ENABLE",
+    "nets": {
+      "1": "LED_ENABLE"
+    },
+    "group": "07-peripherals",
+    "fp": "DragonV2:Local__Factory_TestPoint_D1.5mm",
+    "mpn": "",
+    "note": "Factory1.0mm probe;1.5mm exposed pad. Confirm fixture alignment/access.",
+    "dnp": false,
+    "uuid": "5c2a087f-3d26-5bd2-893d-c43c73ef4349",
+    "lcsc": "",
+    "source_fp": "Local:Factory_TestPoint_D1.5mm",
+    "local_lib": "Connector__TestPoint"
+  },
+  {
+    "ref": "TP6",
+    "lib": "Connector:TestPoint",
+    "value": "I2C_SDA",
+    "nets": {
+      "1": "I2C_SDA"
+    },
+    "group": "07-peripherals",
+    "fp": "DragonV2:Local__Factory_TestPoint_D1.5mm",
+    "mpn": "",
+    "note": "Factory1.0mm probe;1.5mm exposed pad. Confirm fixture alignment/access.",
+    "dnp": false,
+    "uuid": "71e65878-6a1b-5e1c-b060-067269d0e00d",
+    "lcsc": "",
+    "source_fp": "Local:Factory_TestPoint_D1.5mm",
+    "local_lib": "Connector__TestPoint"
+  },
+  {
+    "ref": "TP7",
+    "lib": "Connector:TestPoint",
+    "value": "I2C_SCL",
+    "nets": {
+      "1": "I2C_SCL"
+    },
+    "group": "07-peripherals",
+    "fp": "DragonV2:Local__Factory_TestPoint_D1.5mm",
+    "mpn": "",
+    "note": "Factory1.0mm probe;1.5mm exposed pad. Confirm fixture alignment/access.",
+    "dnp": false,
+    "uuid": "1c2f442d-11d2-5242-8bf5-521bb4476d25",
+    "lcsc": "",
+    "source_fp": "Local:Factory_TestPoint_D1.5mm",
+    "local_lib": "Connector__TestPoint"
+  },
+  {
+    "ref": "TP8",
+    "lib": "Connector:TestPoint",
+    "value": "PD_OK3_N",
+    "nets": {
+      "1": "PD_OK3_N"
+    },
+    "group": "07-peripherals",
+    "fp": "DragonV2:Local__Factory_TestPoint_D1.5mm",
+    "mpn": "",
+    "note": "Factory1.0mm probe;1.5mm exposed pad. Confirm fixture alignment/access.",
+    "dnp": false,
+    "uuid": "afa7130e-21da-5b07-bdf0-339fc2a30a0e",
+    "lcsc": "",
+    "source_fp": "Local:Factory_TestPoint_D1.5mm",
+    "local_lib": "Connector__TestPoint"
+  },
+  {
+    "ref": "TP9",
+    "lib": "Connector:TestPoint",
+    "value": "NTC_ADC",
+    "nets": {
+      "1": "NTC_ADC"
+    },
+    "group": "07-peripherals",
+    "fp": "DragonV2:Local__Factory_TestPoint_D1.5mm",
+    "mpn": "",
+    "note": "Factory1.0mm probe;1.5mm exposed pad. Confirm fixture alignment/access.",
+    "dnp": false,
+    "uuid": "4087d671-05c7-54d4-bc34-1d2cc6d8d65e",
+    "lcsc": "",
+    "source_fp": "Local:Factory_TestPoint_D1.5mm",
+    "local_lib": "Connector__TestPoint"
+  }
+]

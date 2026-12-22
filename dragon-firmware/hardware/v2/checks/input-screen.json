@@ -1,0 +1,54 @@
+{
+  "scope": "DC and conditional charge only, not transient qualification",
+  "UVLO_initial_corners_V": [
+    4.046255049504951,
+    4.333330909090909
+  ],
+  "OVP_initial_corners_before_leakage_V": [
+    21.694289108910887,
+    23.451345454545457
+  ],
+  "OVP_max_150nA_leakage_sensitivity_V": 23.47804545454546,
+  "ILIM_scaled_3k_table_screen_A": [
+    4.992246212573065,
+    5.859802847754655
+  ],
+  "ILIM_not_strict_USB5A_limit": true,
+  "PGTH_grounded_disables_2x_pulse_support_per_TI_sections_8p3p2_8p3p7p1p2": true,
+  "MODE_open_latch_off": true,
+  "minimum_operating_voltage_V": 4.5,
+  "USB5V_cable_drop_boot_margin_not_qualified": true,
+  "protected_capacitance_sensitivity_min_F": 5.7600000000000004e-05,
+  "charge_sensitivities": [
+    {
+      "assumed_current_A": 5.859802847754655,
+      "assumed_delay_s": 1.4e-05,
+      "additional_charge_C": 8.203723986856517e-05,
+      "conditional_rail_V": 24.902303091152493
+    },
+    {
+      "assumed_current_A": 17.579408543263966,
+      "assumed_delay_s": 4.5e-06,
+      "additional_charge_C": 7.910733844468784e-05,
+      "conditional_rail_V": 24.851436746987957
+    }
+  ],
+  "charge_note": "14us OVP published endpoint is FLT low, not guaranteed zero current. Fasttrip3x threshold is not peak ceiling. No computed rail value is a guaranteed bound.",
+  "STUSB4500_absolute_VDD_limit_V": 28,
+  "discharge_20to5_s_at106p4uF_and1p5k": 0.22125258003475198,
+  "R7_R8_each_initial20V_dissipation_W": 0.13333333333333333,
+  "eFuse_5A_loss_at31mOhm_typ_W": 0.775,
+  "eFuse_5A_loss_at53mOhm_hot_screen_W": 1.325,
+  "release_gate_passed": false,
+  "remaining": [
+    "source surge waveform and complete cutoff time",
+    "PD downshift and detach discharge",
+    "USB5V minimum cable corner/inrush",
+    "hot copper and SOA"
+  ],
+  "sources": [
+    "https://www.ti.com/lit/ds/symlink/tps2663.pdf",
+    "https://www.ti.com/lit/ds/symlink/csd18540q5b.pdf",
+    "https://www.st.com/resource/en/datasheet/stusb4500.pdf"
+  ]
+}

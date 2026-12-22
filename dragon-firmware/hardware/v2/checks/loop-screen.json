@@ -1,0 +1,2616 @@
+{
+  "model": "ideal-amplifier averaged CCM; no signoff",
+  "inductance_note": "low sensitivity endpoint includes -20% initial tolerance and assumed further30% DC-bias drop; manufacturer45A Isat is30% drop, no operating-point curve yet",
+  "capacitor_values": "Samsung typical bias curve scaled +/-10% as sensitivity only, not guaranteed temperature/aging lower bound. Nichicon PCR bank initial/endurance C and cold ESR cases; ideal equal parallel sharing. ESR held constant across frequency as sensitivity approximation.",
+  "capacitor_primary_review": "COMPENSATION-REVIEW-A0-11.md; supersedes Panasonic output-bank proposal",
+  "controller": "LM5146-Q1; ideal15V/V feedforward, compensation unchanged pending screen",
+  "case_count": 200,
+  "cases_without_downward_crossing": 0,
+  "minimum_screened_phase_margin_deg": 66.90058773249876,
+  "crossover_range_Hz": [
+    5363.288729309818,
+    23906.16105398589
+  ],
+  "cases": [
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 17744.039253599385,
+          "phase_margin_deg": 68.80376274339227
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 17683.51345926806,
+          "phase_margin_deg": 72.30691303068325
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 17822.28440585489,
+          "phase_margin_deg": 77.17514969084992
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 17638.97014863214,
+          "phase_margin_deg": 80.67305887067498
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 18317.398968165562,
+          "phase_margin_deg": 85.82339911346472
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 17976.229542879508,
+          "phase_margin_deg": 89.17459159096718
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 20980.087744206125,
+          "phase_margin_deg": 99.71226549758131
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 20099.43506980319,
+          "phase_margin_deg": 102.66317738953349
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 23906.16105398589,
+          "phase_margin_deg": 104.17785158387653
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 22416.824132346297,
+          "phase_margin_deg": 107.24118265020998
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 15089.11574903412,
+          "phase_margin_deg": 70.71240489010687
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 15037.788683273808,
+          "phase_margin_deg": 74.1899341206157
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 15155.996850267824,
+          "phase_margin_deg": 80.13571221186355
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 14992.247637876546,
+          "phase_margin_deg": 83.577015504113
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 15610.639465617862,
+          "phase_margin_deg": 89.90817329682227
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 15300.42960476897,
+          "phase_margin_deg": 93.1393504455481
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 18156.612493085122,
+          "phase_margin_deg": 105.74164101523857
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 17312.71080160067,
+          "phase_margin_deg": 108.40377849655097
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 21145.001756856887,
+          "phase_margin_deg": 110.92797200273272
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 19628.152337950294,
+          "phase_margin_deg": 113.6764365972523
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 12808.837641230286,
+          "phase_margin_deg": 72.1812198734858
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 12764.865866224838,
+          "phase_margin_deg": 75.62990753241817
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 12861.377557863281,
+          "phase_margin_deg": 82.72637798581842
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 12715.87836772517,
+          "phase_margin_deg": 86.10703746126855
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 13267.596336708391,
+          "phase_margin_deg": 93.66802846873709
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 12988.327121071956,
+          "phase_margin_deg": 96.7737458429307
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 15642.217199262757,
+          "phase_margin_deg": 111.43958358938275
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 14847.006128364783,
+          "phase_margin_deg": 113.80290083370515
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 18619.714784042095,
+          "phase_margin_deg": 117.35675310788183
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 17100.749955703373,
+          "phase_margin_deg": 119.76800847387578
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 11199.688536790743,
+          "phase_margin_deg": 73.09173308929208
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 11160.556626273035,
+          "phase_margin_deg": 76.51333212884157
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 11238.89786825735,
+          "phase_margin_deg": 84.61695603645295
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 11107.087937636566,
+          "phase_margin_deg": 87.944917618931
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 11602.250560921202,
+          "phase_margin_deg": 96.54707182199742
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 11347.364270745371,
+          "phase_margin_deg": 99.54772508323815
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 13808.547770442081,
+          "phase_margin_deg": 115.8569790912824
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 13059.41963967024,
+          "phase_margin_deg": 117.97777767032245
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 16725.794494061123,
+          "phase_margin_deg": 122.35126720283733
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 15224.255060748283,
+          "phase_margin_deg": 124.48052588584352
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 9795.818825675562,
+          "phase_margin_deg": 73.78303258073994
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 9760.635818129897,
+          "phase_margin_deg": 77.17339343827715
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 9820.629907514085,
+          "phase_margin_deg": 86.35639570077244
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 9701.225238747662,
+          "phase_margin_deg": 89.62843862399416
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 10139.811948592293,
+          "phase_margin_deg": 99.30409377723048
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 9907.965570569391,
+          "phase_margin_deg": 102.19860003006997
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 12161.723463196065,
+          "phase_margin_deg": 120.07735595688088
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 11462.11790680638,
+          "phase_margin_deg": 121.96442425528308
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 14977.171712658208,
+          "phase_margin_deg": 127.1064375351797
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 13509.698955560576,
+          "phase_margin_deg": 128.956894849298
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 17165.807533439158,
+          "phase_margin_deg": 69.30436973899586
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 17106.36951577244,
+          "phase_margin_deg": 72.8029890713555
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 17232.152386656464,
+          "phase_margin_deg": 77.13918018536688
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 17062.7711413886,
+          "phase_margin_deg": 80.6322859317939
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 17667.75403343305,
+          "phase_margin_deg": 85.24291566595208
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 17358.758028437354,
+          "phase_margin_deg": 88.60812730483987
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 19954.939095949263,
+          "phase_margin_deg": 98.28652390741807
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 19195.7013343083,
+          "phase_margin_deg": 101.30075634360244
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 22337.716962102866,
+          "phase_margin_deg": 102.63065276149364
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 21118.15401827642,
+          "phase_margin_deg": 105.70235190118184
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 14687.045368445437,
+          "phase_margin_deg": 71.03554186636754
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 14636.51217379918,
+          "phase_margin_deg": 74.50878580959518
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 14745.462676920219,
+          "phase_margin_deg": 79.96032036538095
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 14592.275736232335,
+          "phase_margin_deg": 83.40019745158808
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 15155.746968417545,
+          "phase_margin_deg": 89.22070596136763
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 14870.260591671105,
+          "phase_margin_deg": 92.47316865695551
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 17402.193624947304,
+          "phase_margin_deg": 104.21434873642008
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 16659.383544500542,
+          "phase_margin_deg": 106.963090428898
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 19902.02045647003,
+          "phase_margin_deg": 109.22676494419765
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 18635.24509512769,
+          "phase_margin_deg": 112.01890441685167
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 12532.452620816426,
+          "phase_margin_deg": 72.38279094650807
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 12489.01259750124,
+          "phase_margin_deg": 75.82742275276193
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 12579.351198283059,
+          "phase_margin_deg": 82.47193617857235
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 12441.664224988504,
+          "phase_margin_deg": 85.85355309663593
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 12953.827947857979,
+          "phase_margin_deg": 92.94242602137874
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 12693.072491238096,
+          "phase_margin_deg": 96.07394058110542
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 15099.744915234609,
+          "phase_margin_deg": 109.90793521273606
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 14385.535908078886,
+          "phase_margin_deg": 112.37367083594805
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 17656.268840678094,
+          "phase_margin_deg": 115.6010598067386
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 16360.90510999624,
+          "phase_margin_deg": 118.0893253936886
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 10997.571403336971,
+          "phase_margin_deg": 73.22576943169732
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 10958.791104584277,
+          "phase_margin_deg": 76.64343175814803
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 11032.945100364177,
+          "phase_margin_deg": 84.33084118391417
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 10907.126637395102,
+          "phase_margin_deg": 87.66095910754822
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 11372.886941926583,
+          "phase_margin_deg": 95.8270396557916
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 11132.346076984008,
+          "phase_margin_deg": 98.85526649579371
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 13401.530520421637,
+          "phase_margin_deg": 114.37662575855926
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 12718.15229650851,
+          "phase_margin_deg": 116.60691336259733
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 15958.296216273138,
+          "phase_margin_deg": 120.6117278251113
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 14654.923315131997,
+          "phase_margin_deg": 122.84234506182624
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 9648.629140377354,
+          "phase_margin_deg": 73.8711597706873
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 9613.710218592616,
+          "phase_margin_deg": 77.25770008906802
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 9671.039675643284,
+          "phase_margin_deg": 86.05980791803913
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 9556.221530563844,
+          "phase_margin_deg": 89.33486495222076
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 9973.474991768107,
+          "phase_margin_deg": 98.61245579336257
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 9752.616061388064,
+          "phase_margin_deg": 101.5350357621865
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 11861.451780256239,
+          "phase_margin_deg": 118.68360157138146
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 11213.995628689734,
+          "phase_margin_deg": 120.68241220839376
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 14378.120906915101,
+          "phase_margin_deg": 125.42609049644314
+        }
+      ]
+    },
+    {
+      "L_H": 1.848e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 13081.19530219578,
+          "phase_margin_deg": 127.39869722960094
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 9457.075242249482,
+          "phase_margin_deg": 70.31637395890576
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 9350.920882718705,
+          "phase_margin_deg": 77.47979120103507
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 9435.749779587988,
+          "phase_margin_deg": 75.2777700650387
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 9266.686824546498,
+          "phase_margin_deg": 82.34719862935872
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 9459.436723233179,
+          "phase_margin_deg": 80.64251165362151
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 9219.585326121996,
+          "phase_margin_deg": 87.52235134049133
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 9648.311631192228,
+          "phase_margin_deg": 90.4676964231814
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 9257.072570231241,
+          "phase_margin_deg": 96.78571660517224
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 9821.79901590136,
+          "phase_margin_deg": 95.10639400386631
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 9340.026663138233,
+          "phase_margin_deg": 101.0757167589954
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 8183.1551703202285,
+          "phase_margin_deg": 69.77049290224475
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 8095.713733007406,
+          "phase_margin_deg": 76.80485664251596
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 8161.081167722596,
+          "phase_margin_deg": 75.47762737487099
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 8015.234381206073,
+          "phase_margin_deg": 82.39085008699213
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 8181.35240985549,
+          "phase_margin_deg": 81.63991081514399
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 7969.728734584307,
+          "phase_margin_deg": 88.31607471981216
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 8356.451862737184,
+          "phase_margin_deg": 92.86935341894667
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 8002.973784811824,
+          "phase_margin_deg": 98.85625073903304
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 8520.024404953245,
+          "phase_margin_deg": 98.1346794366858
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 8080.433842966889,
+          "phase_margin_deg": 103.69899819610474
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 7079.389090110475,
+          "phase_margin_deg": 68.91462053003005
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 7007.361603693576,
+          "phase_margin_deg": 75.79785994842865
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 7056.131606317857,
+          "phase_margin_deg": 75.44800819276465
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6930.540076664453,
+          "phase_margin_deg": 82.1830758286848
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 7072.086558542535,
+          "phase_margin_deg": 82.48322699747945
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6886.105449676333,
+          "phase_margin_deg": 88.93262433945577
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 7230.029172544455,
+          "phase_margin_deg": 95.20320104201058
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6912.965579466802,
+          "phase_margin_deg": 100.83592848980231
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 7380.813394059365,
+          "phase_margin_deg": 101.10690494523634
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6983.128382565969,
+          "phase_margin_deg": 106.2458515067918
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6292.574349073601,
+          "phase_margin_deg": 68.02524028934745
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6231.000661833295,
+          "phase_margin_deg": 74.76635771820905
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6268.033974031424,
+          "phase_margin_deg": 75.30221734552299
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6156.888292147411,
+          "phase_margin_deg": 81.8741678166233
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6279.946141965726,
+          "phase_margin_deg": 83.11174968666741
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6112.899838403239,
+          "phase_margin_deg": 89.35888855131834
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6422.2810498221315,
+          "phase_margin_deg": 97.10820179435574
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6133.315210534806,
+          "phase_margin_deg": 102.437831375962
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6561.298816043194,
+          "phase_margin_deg": 103.53315803608832
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6196.637386243335,
+          "phase_margin_deg": 108.31518979045006
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 5598.6375265153365,
+          "phase_margin_deg": 67.0079817227527
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 5545.848912737223,
+          "phase_margin_deg": 73.5890104310509
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 5572.513000507658,
+          "phase_margin_deg": 75.09775812013496
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 5474.027180479878,
+          "phase_margin_deg": 81.49008319778166
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 5580.019676287337,
+          "phase_margin_deg": 83.74003633045773
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 5430.03984767854,
+          "phase_margin_deg": 89.76971447717082
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 5705.936949468764,
+          "phase_margin_deg": 99.05770935210522
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 5443.182158566844,
+          "phase_margin_deg": 104.07485832895614
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 5832.518229363796,
+          "phase_margin_deg": 105.99386745609887
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 5.94909932463e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 5499.18358214255,
+          "phase_margin_deg": 110.41579298189157
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 9180.29771242662,
+          "phase_margin_deg": 70.27297895346094
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 9077.777649197646,
+          "phase_margin_deg": 77.41101793107035
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 9160.459760236292,
+          "phase_margin_deg": 74.93571123030367
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 9001.316100601201,
+          "phase_margin_deg": 81.9857456816042
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 9181.328401996308,
+          "phase_margin_deg": 79.98217976937539
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 8958.488558517376,
+          "phase_margin_deg": 86.86080416487826
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 9350.558904134688,
+          "phase_margin_deg": 89.2321785228039
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 8992.405619026154,
+          "phase_margin_deg": 95.61077690379716
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 9505.4823055572,
+          "phase_margin_deg": 93.59973226216661
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0002816,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 9067.457755829433,
+          "phase_margin_deg": 99.67083851323031
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 7989.240119581398,
+          "phase_margin_deg": 69.67989552572655
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 7904.264210048042,
+          "phase_margin_deg": 76.69050355754705
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 7968.513722811534,
+          "phase_margin_deg": 75.10496444914679
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 7829.952099236248,
+          "phase_margin_deg": 82.00164517457203
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 7986.962820025896,
+          "phase_margin_deg": 80.96730740964837
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 7788.096015435057,
+          "phase_margin_deg": 87.64669252543943
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 8148.0361125278805,
+          "phase_margin_deg": 91.65822655825795
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 7819.78223075003,
+          "phase_margin_deg": 97.7130474284232
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 8298.02032693376,
+          "phase_margin_deg": 96.67119958548535
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000352,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 7891.992232221628,
+          "phase_margin_deg": 102.34574610657037
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6944.770887231546,
+          "phase_margin_deg": 68.803467090176
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6874.384830823565,
+          "phase_margin_deg": 75.66450571657063
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6922.712987155822,
+          "phase_margin_deg": 75.07354056639684
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6802.422425464093,
+          "phase_margin_deg": 81.79455329194653
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6937.6850991811825,
+          "phase_margin_deg": 81.83022898618036
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6761.114003222935,
+          "phase_margin_deg": 88.28597828560743
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 7086.2685680222285,
+          "phase_margin_deg": 94.05595155773415
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6787.970293544396,
+          "phase_margin_deg": 99.7593018951605
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 7227.641889417987,
+          "phase_margin_deg": 99.73063945996002
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.00044,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6855.057142310782,
+          "phase_margin_deg": 104.9818540496656
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6193.144270988331,
+          "phase_margin_deg": 67.91157270975793
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6132.736127041935,
+          "phase_margin_deg": 74.63181632078997
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6169.712842333081,
+          "phase_margin_deg": 74.94137503515162
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6062.586052163948,
+          "phase_margin_deg": 81.5007108616375
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6181.143645652356,
+          "phase_margin_deg": 82.49077688147379
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6021.346807188194,
+          "phase_margin_deg": 88.74574780648835
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6317.199324305135,
+          "phase_margin_deg": 96.03276977081072
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6042.755184061039,
+          "phase_margin_deg": 101.43258741971044
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6449.583464165384,
+          "phase_margin_deg": 102.24984910220337
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.000528,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 6104.4013854656605,
+          "phase_margin_deg": 107.14212419067802
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 5525.388772021359,
+          "phase_margin_deg": 66.90058773249876
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 5473.418195243902,
+          "phase_margin_deg": 73.46210404924226
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 5500.275933129464,
+          "phase_margin_deg": 74.7592706865179
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.005,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 5404.828491012431,
+          "phase_margin_deg": 81.14030864358274
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 5507.710872072864,
+          "phase_margin_deg": 83.16034868802629
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.0105,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 5363.288729309818,
+          "phase_margin_deg": 89.19906434893124
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 5629.772939347107,
+          "phase_margin_deg": 98.06476502060555
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.021,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 5378.111555160866,
+          "phase_margin_deg": 103.14949134459243
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 5,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 5751.975582057913,
+          "phase_margin_deg": 104.81531499778085
+        }
+      ]
+    },
+    {
+      "L_H": 3.96e-06,
+      "ceramic_effective_F": 7.27112139677e-05,
+      "polymer_F": 0.0006336,
+      "polymer_ESR_ohm": 0.02625,
+      "load_A": 15,
+      "downward_crossings": [
+        {
+          "crossover_Hz": 5433.519811681415,
+          "phase_margin_deg": 109.34236596369665
+        }
+      ]
+    }
+  ]
+}

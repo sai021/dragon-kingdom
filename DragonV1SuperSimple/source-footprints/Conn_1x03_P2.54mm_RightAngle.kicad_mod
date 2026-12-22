@@ -1,0 +1,13 @@
+(footprint "Conn_1x03_P2.54mm_RightAngle"
+  (version 20241229)
+  (generator "dragon_v1_super_simple")
+  (layer "F.Cu")
+  (attr through_hole)
+  (property "Reference" "REF**" (at 0 -1.68 0) (layer "F.Fab") (uuid "59ce6629-1d6f-5453-bb7d-e87f501aee95") (effects (font (size 0.7 0.7) (thickness 0.12))))
+  (property "Value" "Conn_1x03_P2.54mm_RightAngle" (at 0 6.75 0) (layer "F.Fab") (uuid "12d54923-1a0f-5750-a396-51b57bc58b79") (effects (font (size 0.7 0.7) (thickness 0.12))))
+  (fp_rect (start -0.875 -0.875) (end 0.875 5.955) (stroke (width 0.1) (type solid)) (fill none) (layer "F.Fab") (uuid "7adc9ea2-eefc-5dca-b748-29bdf7365573"))
+  (fp_rect (start -0.875 -0.875) (end 0.875 5.955) (stroke (width 0.05) (type solid)) (fill none) (layer "F.CrtYd") (uuid "b3a77aee-9a37-5048-9cc5-319105130c76"))
+  (pad "1" thru_hole roundrect (at 0.0 0.0) (size 1.65 1.65) (drill 1.0) (layers "*.Cu" "*.Mask") (roundrect_rratio 0.25) (uuid "8b7151c0-087a-52ee-bbb5-f00952b5371b"))
+  (pad "2" thru_hole circle (at 0.0 2.54) (size 1.65 1.65) (drill 1.0) (layers "*.Cu" "*.Mask") (uuid "aa8947fc-e385-5fc3-b0d9-92504d3a1af5"))
+  (pad "3" thru_hole circle (at 0.0 5.08) (size 1.65 1.65) (drill 1.0) (layers "*.Cu" "*.Mask") (uuid "6b643208-b37b-501d-abcc-2f83aa18a7b2"))
+)

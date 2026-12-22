@@ -1,5 +1,253 @@
 # Project checkpoint — 26 October 2026
 
+## Dragon V2 Super Simple naming
+
+The owner selected `dragonV2ss` as the development branch name. The local
+branch has been renamed from the earlier `codex/shipping-reliability` branch.
+The PCB revision is Dragon V2 Super Simple within the same Dragon Kingdom
+product and firmware project. The owner confirms that the original product
+and this carrier use the exact same LED panel, so the measured panel current
+model applies to both configurations. Carrier power/thermal behavior and
+per-board voltage calibration retain their separate validation requirements.
+The owner authorized publishing the accumulated work on `dragonV2ss`.
+The hardware entry point is [Dragon V2 Super Simple](../dragon-firmware/hardware/dragonV2ss/README.md),
+with existing CAD paths retained. Baseplate/backplate and related printed
+enclosure parts need redesign, using the preserved Fusion/STL intake and
+carrier STEP references. Physical mounting, cutout alignment, antenna
+clearance and assembled thermal qualification remain pending.
+
+## First-batch product configuration — 21 December 2026
+
+The owner has selected a fixed configuration for each shipped item. The first
+batch uses the standard 8×8 Dragon firmware, with the matrix, touch sensor and
+ambient-light sensor. NFC and microphone modules are omitted. The carrier's
+J4/J5 headers may remain available in the PCB design; the standard firmware
+does not initialize them.
+
+Sound-reactive lighting and NFC dragon selection are a separate optional
+product pack, selected before compilation/programming for a future fitted
+variant. A shipped item's fitted hardware and installed firmware variant are
+fixed; there is no planned field expansion or runtime option-pack switch.
+Existing DragonPrototype release, update and saved-data behaviour remain the
+standard product path.
+
+The CarrierBench and CarrierLive sketches are experimental development tools.
+The C3 carrier has passed low-output 8×8 and 16×16 RGB checks, touch/light
+tests, PN532 UID reading and INMP441 sound-level tests. The combined 8×8 USB
+demo also demonstrated tag-driven dragon changes, touch start/stop and
+owner-confirmed sound response after ambient-noise tuning. Physical captures
+are retained in ignored local output. These results establish peripheral
+bring-up; the option pack requires a separately validated production firmware
+variant before it can be shipped. The latest external-power measurements are recorded below. Full-matrix 16×16
+load capacity and sustained thermal performance remain unqualified.
+
+
+### Completed carrier power tests and next firmware session
+
+[December 2026 physical bench record](HARDWARE-TEST-2026-12-20.md) contains the
+carrier bring-up, both matched current/voltage tables and the first-batch
+firmware handover. The normal 5 V / 3 A main-input charger drove 64 full-white
+pixels on the 16×16 test panel at 2.1214–2.1580 A matrix-only current in two
+matched sweeps. All nine stages from 60 through 92 pixels passed in the latest
+run. At 92, matrix-only current was 2.781 A, carrier ADC rail mean/minimum
+4.840/4.826 V from a 5.084 V baseline (5.07% minimum drop). Estimated total
+with a 200 mA controller allowance was 2.981 A. The owner deliberately removed
+power after the final reading; no voltage fault was recorded. Actual current
+of the separate 8×8 panel, controller current and sustained thermal behaviour
+remain to be validated. The production current/brightness policy has not yet
+been changed.
+
+Next session: focus on the standard 8×8 first-batch DragonPrototype firmware
+with touch, ambient light and voltage sensing. Future releases may introduce
+16×16 and fitted peripheral variants. The C3 currently runs RowLoadTester,
+with startup frame suppression and the external-only 92-pixel diagnostic cap.
+Check the connected board and wiring before flashing the product image.
+
+### First-batch firmware candidate — 22 December 2026
+
+The original DragonPrototype retains startup-only supply voltage sampling.
+The owner confirmed that the first-batch lamp uses a single power supply per
+session and restarts whenever that supply changes. A proposed 10 Hz runtime
+monitor was removed to keep the single-core C3 loop free of additional ADC
+work. Invalid divider or overvoltage readings inhibit LED output during
+startup, including after an earlier passing level. Computer USB retains the
+400 mA estimated ceiling; host detection also runs during the startup sweep
+and accepted indicator.
+
+The 2400 mA total ceiling, channel ceiling, radio reserve, preset IDs and saved
+settings remain as before. The measured 16×16 panel results initially could not
+calibrate the separate 8×8 panel or establish its production maximum.
+Startup voltage records remain available in serial diagnostics. See the
+[startup and power policy](../dragon-firmware/START-HERE.md).
+
+After removing runtime supply ADC reads, 72 Python tests and 18 native suites
+passed, including explicit checks for zero post-start voltage reads. Both
+pinned-toolchain board builds passed and their source and file checksums were
+verified.
+
+Brightness review: at 64 full-white pixels the larger test panel drew
+2.1214–2.1580 A, or an estimated 2.3214–2.3580 A with the provisional 200 mA
+controller allowance. This leaves approximately 0.64–0.68 A below the 3 A
+supply rating in the matched tests. The existing model assumes 20 mA per RGB
+channel, so a 2400 mA session with the radio reserve limits an all-white 8×8
+frame to 138/255 per channel at full ambient and user gain. The existing
+204/255 channel ceiling could be reached across all 64 white pixels if the
+actual panel supports a calibrated conservative model near 13 mA/channel.
+That model is a hypothetical comparison pending measurements of the actual
+8×8 panel and its controller. The candidate retains the original model.
+
+The [8×8 current calibration](HARDWARE-TEST-2026-12-22.md) completed all 15
+external-only stages. This panel drew 21.2 mA dark, 1.462 A at 64 white pixels
+and 204/255, and 1.733 A at 255/255. The latter minimum rail estimate was
+4.937 V from a 5.094 V baseline (3.08% drop). The owner observed little
+perceived brightness improvement near the top. Retain the normal 204/255
+channel ceiling and select 13 mA/channel for 500 mA and higher product-supply
+sessions. Keep the conservative 20 mA/channel model for the 300/400 mA
+levels, including computer USB. Panel idle and controller reserves remain
+unchanged. The first-batch product candidate now uses this measured-panel
+envelope both during startup and rendering; the native renderer tests reach
+the 204/255 ceiling on a full white frame at the 2400 mA setting. The C3
+candidate was installed with owner-confirmed USB-only power and verified
+VALID, with 400 mA USB ceiling, conservative channel model, initialized
+library and no runtime voltage sampling. External-only product UI/lighting
+acceptance, sustained Wi-Fi operation and final enclosure thermal endurance
+still need validation.
+
+Setup Wi-Fi follow-up: the owner reported a missing AP with the dragon lit,
+including on USB-only power. A minimal AP diagnostic was visible on the
+phone. The product now starts AP-only on channel 6 and applies the existing
+8.5 dBm radio setting after AP readiness; home-network joins enable STA
+through the existing path. Fresh laptop scanning, association and a live
+HTTP state response passed with the full product firmware. Both board builds
+pass. The precise contribution of channel, mode and transmit setting has not
+been isolated. Phone access and external-only acceptance remain pending.
+
+External product follow-up reached home-network HTTP with a 2400 mA ceiling
+and approximately 1.44 A measured matrix current on Snowfall under bright
+sensor illumination. The owner later reported the matrix hot, without
+flickering. Live Glow was set to zero and confirmed; main-power removal and
+cooling were requested. Surface temperature and enclosure condition remain
+unknown. The calibrated maximum has not passed sustained thermal acceptance.
+
+
+## New V2 hardware development — 28 October 2026
+
+Ambient curve revision follows the owner's request for selectable room-light
+behavior. Gentle is the default for devices without an explicit choice and
+uses exactly the preceding ambient curve. Bright (initially called Normal)
+uses gains 15/75/250/500/700/850/1000/1000/1000/1000 permille across the ten
+sensor bins. Parent settings → Room lighting saves the choice. Both retain
+the same 15-permille night floor. Saved values retain their curve on upgrade;
+the enum values remain 0 for Bright and 1 for Gentle. Backup/restore retains
+these values in a former reserved byte. Both board builds, targeted native
+sensor/settings tests and simulated phone controls pass. The updated C3 image
+is installed and VALID; live HTTP confirmed Gentle after restart, both choices
+and the new labels. The test lamp was left on Gentle at the owner's request.
+
+
+## New V2 hardware development — 28 October 2026
+
+**Economy layout ECO1 completed, 7 November 2026:** The user rejected the ENIG,
+filled-via and fine-drill surcharges. OSP is the supported flat-finish alternative.
+The promoted ECO1 layout enlarges twenty via lands to >=0.45mm, restores
+clearance, replaces U4 in-pad vias with two ordinary external ground vias, and
+moves four older power/bypass drills clear of paste. Native full-severity DRC0,
+unconnected0; 3,010 route objects. All footprints/placements, zones/keepouts and
+USB/CC route geometry are preserved. No filled/capped routing vias remain.
+JLC documents surcharge-free0.20/0.45mm multilayer vias; revised live cart fees
+and factory process acceptance remain unverified. Use the matching ECO1 uploads.
+See [economy manufacturing review](../dragon-firmware/hardware/v2/ECONOMY-MANUFACTURING-REVIEW.md).
+
+**JLC pilot cost/placement revision, 7 November 2026:** A0-12-L2R1 replaces
+L2 with Coilank APS0770M3R3F / C49261228 using its manufacturer land and local
+copper corrections. Finished outline remains 60 x 50 mm. Native ERC and DRC
+are zero with zero unconnected items; 2,936 tracks/vias are now promoted.
+The JLC exporter now applies documented package rotation conventions and
+pad-centre offsets to 11 references. All 116 fitted parts have a pad-coordinate
+reference. The revised JLC preview and final factory DFM have not been approved;
+custom-package rotations require particular attention. Replace previous
+Gerbers, BOM and CPL together. See
+[placement review](../dragon-firmware/hardware/v2/JLCPCB-PLACEMENT-REVIEW-L2R1.md)
+and [L2 review](../dragon-firmware/hardware/v2/L2-COST-REVIEW-A0-12.md).
+
+**CAD routing & logic-buck integration completed, 7 November 2026.** The
+60 x 50 mm / 45 W A0-12 design now integrates the 15-part 3.3 V logic-buck
+(`U2` AP63203) relayout, full-board signal and power routing, and ground island
+stitching, promoted to `dragon-firmware/hardware/v2/kicad/Dragon-V2.kicad_pcb`
+(`2,935` tracks/vias, protected by `checks/routed-candidate-promoted.json`).
+Latest native checks in `checks/pre-route-results.json`: **ERC 0, PCB DRC 0
+(0 errors, 0 warnings), and 0 unconnected items** (`cad_connectivity_gate_passed: true`).
+Pre-pilot manufacturing process confirmations (filled/capped `U4` PGND vias,
+`U9` PowerWCSP 75 um stencil, `J1` USB slot process, `U2` assembly stock
+allocation) and physical pilot qualification tests remain open; no order has
+been placed. See [manufacturing notes](../dragon-firmware/hardware/v2/MANUFACTURING-NOTES-A0-12.md)
+and [current compact checkpoint](../dragon-firmware/hardware/v2/COMPACT-CHECKPOINT-A0-12.md).
+Earlier counts below describe historical checkpoints, not current ordering readiness.
+
+**Resumed for the revised PCB brief, 29 October 2026.** Final PCB maximum is
+60 mm wide along the USB edge by 50 mm high; USB can be off-centre. Total
+USB-C input is 45 W, with an initial approximately 35 W / 7 A LED allocation
+for ambient lighting and a brighter morning mode. This supersedes the
+100 W input / 75 W LED architecture and the 85 mm trial outline. Existing
+The compact A0-12 circuit and 60 x 50 mm component placement are now generated;
+routing and pilot qualification remain unfinished. See the
+[current compact checkpoint](../dragon-firmware/hardware/v2/COMPACT-CHECKPOINT-A0-12.md).
+The previous
+[A0-10 paused checkpoint](../dragon-firmware/hardware/v2/PAUSED-CHECKPOINT-A0-10.md)
+is retained as history. Active work covers input protection, OVP fault response,
+component sourcing and CAD placement. The latch-package spacing and coarse
+placement collisions have been addressed in source; checks/ contains the latest
+executed CAD reports. The board remains unrouted and not ready to order.
+
+[A0-9 review of the supplied Gemini suggestions](../dragon-firmware/hardware/v2/EXTERNAL-REVIEW-A0-9.md)
+confirms and corrects D3's USB ESD pin swap, adds an independent pin assertion
+and makes OVP clamp-leakage/latch limitations explicit in the analytical report.
+The suggested mandatory USB 0-ohm change contradicts current Espressif S3
+guidance; 22 ohms are retained. Other proposed substitutions require review.
+Regenerated native ERC and net/pad checks pass; routing and release remain open.
+
+Latest scope direction: concentrate on the controller PCB; design the enclosure
+after the PCBs and other parts arrive. Do not hold circuit review or provisional
+placement for missing enclosure dimensions. Retain connector access, mounting
+provisions, antenna clearance and edge ambient sensing. Electrical ratings,
+pinouts, sourcing and fabrication review still gate PCB release.
+
+User authorised a native KiCad integrated controller for a new enclosure behind
+the 115 mm matrix, with an intended 100-board batch. N16R8, USB-C PD, WS2812B
+8x8/16x16 support, provisional 75 W LED output, touch/light sensing and plug-in
+INMP441/PN532 interfaces are the accepted brief.
+
+A nine-page circuit draft and initial four-layer PCB placement are in
+[hardware/v2](../dragon-firmware/hardware/v2/README.md). KiCad 10.0.7 ERC reports
+zero violations; an independent export comparison confirms 454 intended pin/net
+connections and PSRAM/USB reservations. The board is UNROUTED: native DRC records
+371 missing connections and 4 USB hole-clearance violations. These are CAD
+checks, not fabrication or physical validation. The 20 A-class eFuse, 5.20 V
+overvoltage supervisor and candidate fuses have been added; protection
+coordination, connector/module fit, routing, thermal/RF/USB
+checks and production outputs remain open. See the detailed
+[engineering review](../dragon-firmware/hardware/v2/DESIGN-REVIEW.md).
+V2 now uses the user-selected edge GL5528, an LCSC-listed 3.3 uH SHOUHAN main
+inductor, a 25 A Littelfuse456 output fuse and a 4.80 V setpoint. Exact LCSC
+identifiers are embedded for selected parts; the purchasing BOM remains open.
+See hardware/v2/POWER-REVISION-A0-7.md.
+The subsequent [A0-8 review](../dragon-firmware/hardware/v2/REVIEW-REVISION-A0-8.md)
+adds 21 exact resistor selections and four existing semiconductor-position
+matches. It records input TVS/MOSFET coordination, powered-off VBUS ADC and
+LED-buffer supply-margin holds. Topology and placement are unchanged; native
+ERC and all 454 pin-net / 491 physical-pad comparisons still pass. DRC remains
+four USB hole-clearance violations and 371 unconnected items. Sourcing,
+lifecycle, assembly and circuit gates remain open; no routing release.
+No hardware was ordered, powered or flashed; shipped firmware is unchanged.
+
+The owner subsequently indicated PCBWay as preferred pilot assembler, with
+JLCPCB possible, and supplied Elechouse PN532 V3 and INMP441 references.
+[Harness review](../dragon-firmware/hardware/v2/MODULE-HARNESSES.md) documents
+3.3 V SPI, the module-side header remap and auxiliary RSTPD_N reset connection.
+The main header's RSTO is an output and must not receive MCU reset drive.
+NFC drawing dimensions are recorded separately from still-missing matrix
+geometry. Supplier/sample matching and assembly process confirmation remain open.
+
 ## Current updater: Easy Update 1.7.0 - 26 October
 
 The owner reported 1.6.0 still rejected an unidentified board and asked for Fresh

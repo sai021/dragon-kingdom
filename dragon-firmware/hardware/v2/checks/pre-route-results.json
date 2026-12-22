@@ -1,0 +1,95 @@
+{
+  "purpose": "A0-12 compact prototype engineering check, not production qualification",
+  "design_revision": "A0-12",
+  "board_maximum_mm": [
+    60,
+    50
+  ],
+  "input_budget_W": 45,
+  "LED_initial_target_A": 7,
+  "commands": [
+    {
+      "name": "schematic_erc",
+      "command": "kicad-cli.exe",
+      "exit_code": 0,
+      "output": "Found 0 violations\nSaved ERC Report to C:/Users/sai02/Downloads/dragon/dragon-firmware/hardware/v2/checks/erc.rpt"
+    },
+    {
+      "name": "export_netlist",
+      "command": "kicad-cli.exe",
+      "exit_code": 0,
+      "output": ""
+    },
+    {
+      "name": "pin_net_comparison",
+      "command": "python.exe",
+      "exit_code": 0,
+      "output": "PASS: 370 native pin/net connections and independent compact safety/pin-map assertions.\nNot a circuit, routed-copper, assembly or physical qualification."
+    },
+    {
+      "name": "board_pad_mapping",
+      "command": "python.exe",
+      "exit_code": 0,
+      "output": "PASS: native outline 60 mm wide along USB edge x 50 mm high.\nPASS: 127 design footprints and 415 physical pads match intended PCB nets.\nThis checks pad mapping, not package dimensions, assembly rotation, routing or electrical function."
+    },
+    {
+      "name": "verify_compact_protection",
+      "command": "python.exe",
+      "exit_code": 0,
+      "output": "{\n  \"scope\": \"proposal topology/static corners/lossless fault sensitivity; not complete cutoff or physical validation\",\n  \"components\": 37,\n  \"all_exact_identities\": true,\n  \"output_OV_nominal_V\": 5.24988,\n  \"output_OV_initial_corners_including_assumed100nA_leak_V\": [\n    5.150467837262738,\n    5.393420815915915\n  ],\n  \"output_OV_100C_independent_TCR_corners_V\": [\n    5.130162479172895,\n    5.414779957701957\n  ],\n  \"normal_plus_assumed250mV_step_V\": 5.12,\n  \"input_OV_nominal_V\": 17.639999999999997,\n  \"input_UV_nominal_V\": 3.9839999999999995,\n  \"output_ILM_effective_ohm\": 600.7016021120394,\n  \"output_ADC_nominal_V_per_A\": 0.07263028461900113,\n  \"input_ILM_effective_ohm\": 1040.0720396217919,\n  \"input_ADC_nominal_V_per_A\": 0.17208464655560557,\n  \"output_limit_nominal_loaded_A\": 8.0472567128236,\n  \"input_limit_nominal_loaded_A\": 3.2055471861471867,\n  \"output_limit_uncharged_filter_sensitivity_A\": 8.486711258278145,\n  \"input_limit_uncharged_filter_sensitivity_A\": 3.508638095238095,\n  \"voltage_on_ratio\": 17.5,\n  \"voltage_off_ratio\": 16,\n  \"nominal_LED_voltage_ADC_V\": 0.2735657142857143,\n  \"max30V_off_ADC_source_1percent_divider_V\": 1.91046658259773,\n  \"static_poweroff_ADC_residual_max_V\": 0.20199999999999999,\n  \"mux_supervised_enable\": true,\n  \"large_filters_on_mux_source_side\": true,\n  \"remove_C12_required\": true,\n  \"ordinary_brownout_only\": \"TLV80350usmax given10percentoverdrive/10pFload; no abrupt-short guarantee\",\n  \"output_OV_recovery\": \"automatic; not a hardware fault latch\","
+    },
+    {
+      "name": "impedance_screen",
+      "command": "python.exe",
+      "exit_code": 0,
+      "output": "{\n  \"status\": \"proposal only - NOT approved routing geometry\",\n  \"source\": \"https://jlcpcb.com/impedance\",\n  \"candidate\": \"JLC04161H-3313 published 4-layer 1.6mm, 1oz outer / 0.5oz inner\",\n  \"published_copper_mm\": [\n    0.035,\n    0.0152,\n    0.0152,\n    0.035\n  ],\n  \"published_dielectric_mm\": [\n    0.0994,\n    1.265,\n    0.0994\n  ],\n  \"dielectric_Dk\": [\n    4.1,\n    4.6,\n    4.1\n  ],\n  \"suggested_layer_roles\": [\n    \"components/signals/power pours\",\n    \"continuous GND\",\n    \"power/low-speed\",\n    \"power pours/signals\"\n  ],\n  \"screen_geometry_mm\": {\n    \"width\": 0.15,\n    \"edge_gap\": 0.15,\n    \"copper\": 0.035,\n    \"height_to_GND\": 0.0994\n  },\n  \"estimated_single_ended_ohm\": 49.818471968310725,\n  \"estimated_differential_ohm\": 88.40376627165189,\n  \"target_differential_ohm\": 90,\n  \"target_tolerance_percent\": 10,\n  \"omissions\": [\n    \"soldermask\",\n    \"trapezoidal etched cross-section\",\n    \"frequency dependence\",\n    \"fabrication tolerance\",\n    \"connector/via discontinuities\"\n  ],\n  \"power_note\": \"One-ounce outer copper differs from earlier illustrative 70um example. Use wider/parallel pours and calculate vias; no 15A thermal approval.\",\n  \"next\": \"Confirm chosen construction and 90-ohm width/gap in fabricator field solver; then encode native stackup and route.\"\n}"
+    },
+    {
+      "name": "sourcing_report",
+      "command": "python.exe",
+      "exit_code": 0,
+      "output": "{\n  \"policy\": \"All fitted purchased parts must be easily available from LCSC\",\n  \"stock_evidence\": \"A0-12 reviewed public evidence; JLC warehouse/available snapshots are not retail stock or PCBWay allocation.\",\n  \"counts\": {\n    \"exact_identity_confirmed_JLC_snapshot\": 116,\n    \"not_fitted\": 1,\n    \"pcb_feature\": 10\n  },\n  \"sourcing_gate_passed\": false,\n  \"assembly_availability_verified\": false,\n  \"quantified_stock_rows\": 25,\n  \"lifecycle_verified\": false,\n  \"fresh_JLC_snapshot\": \"checks\\\\assembly-inventory-2026-11-05.json\",\n  \"fresh_JLC_below_allowance\": [\n    \"C780769\"\n  ],\n  \"reason\": \"Exact identities are selected; retail availability, lifecycle review, factory allocation and assembly quotation remain unverified. JLC snapshots are separate from LCSC retail and PCBWay sourcing.\"\n}"
+    },
+    {
+      "name": "compact_buck_screen",
+      "command": "python.exe",
+      "exit_code": 0,
+      "output": "{\n  \"scope\": \"A0-12 analytical and design-data screen; no physical qualification\",\n  \"selected_inductor\": {\n    \"L_H\": 3.3e-06,\n    \"initial_tolerance\": 0.2,\n    \"DCR_max_Ohm25C\": 0.00942,\n    \"Isat_A25C_40pct_drop_TYP\": 19.4,\n    \"Irms_A40K_rise_TYP\": 15.1,\n    \"body_max_mm\": [\n      7.85,\n      8.05,\n      7\n    ],\n    \"land_pad_mm\": [\n      2.5,\n      7.2\n    ],\n    \"land_centres_mm\": [\n      [\n        -2.65,\n        0\n      ],\n      [\n        2.65,\n        0\n      ]\n    ],\n    \"source\": \"Coilank APS-F manufacturer PDF APS0770 p2, APS0770M3R3F p7\",\n    \"qualification\": \"Hot bias inductance/core losses/fault behavior/assembled temperature unverified; previous Coilcraft Isat used30pct drop, not directly comparable.\"\n  },\n  \"old_75W_15A_screen_superseded\": true,\n  \"nominal_output_V\": 4.7874,\n  \"static_voltage_corners\": {\n    \"initial_R\": [\n      4.707348062937064,\n      4.867719930930931\n    ],\n    \"independent_R_TCR_100C_sensitivity\": [\n      4.686817576980568,\n      4.889066972905169\n    ]\n  },\n  \"independent_design_data_checks\": {\n    \"checked\": true,\n    \"passed\": true,\n    \"checks\": {\n      \"controller_exact\": true,\n      \"ten_pin_map\": true,\n      \"pin6_switch_to_L2\": true,\n      \"pin8_input\": true,\n      \"pin9_power_ground\": true,\n      \"pin3_analogue_ground\": true,\n      \"bootstrap_between7and6\": true,\n      \"no_external_buck_gate_drive\": true\n    },\n    \"observed_U4_mpn\": \"TPS56838RPAR\"\n  },\n  \"native_footprint_checks\": {\n    \"performed\": true,\n    \"passed\": true,\n  "
+    },
+    {
+      "name": "pcb_drc",
+      "command": "kicad-cli.exe",
+      "exit_code": 0,
+      "output": "Found 0 violations\nFound 0 unconnected items\nSaved DRC Report to C:/Users/sai02/Downloads/dragon/dragon-firmware/hardware/v2/checks/drc.rpt"
+    }
+  ],
+  "native_erc_violations": 0,
+  "native_pcb_drc_violations": 0,
+  "native_pcb_unconnected": 0,
+  "drc_types": {},
+  "automated_schematic_and_screen_checks_passed": true,
+  "circuit_review_gate_passed": false,
+  "sourcing_gate_passed": false,
+  "cad_connectivity_gate_passed": true,
+  "routing_gate_passed": false,
+  "pilot_manufacturing_release_passed": false,
+  "production_release_passed": false,
+  "physical_tests_performed": false,
+  "blocking_evidence": [
+    "exact matrix voltage/current and power-feed requirements",
+    "PCBWay acceptance of reviewed USB locator0.60mm NPTH slot process",
+    "input surge coordination,PD downshift and USB5V boot/inrush verification",
+    "complete LCSC BOM, adequate stock and factory assembly availability",
+    "purchased peripheral electrical pinouts and mating connectors",
+    "D-CAP3 stability including actual matrix capacitance;transient OVP nuisance margin",
+    "WCSP75umstencil and factory assembly acceptance",
+    "fault response,max LED voltage,cable energy,7A temperature and input budget pilot measurements",
+    "routed power geometry,USB/RF review and clean final DRC"
+  ],
+  "deferred_mechanical_work": [
+    "enclosure design after receipt of PCBs and parts",
+    "matrix/module mounting geometry and final harness lengths"
+  ],
+  "simulation_note": "Compact buck and protection reports are analytical sensitivity screens;no completed switching-level simulation or physical qualification.",
+  "historical_reports": "A0-11 power/loop/latch/input reports in checks are superseded and are not run as A0-12 checks."
+}

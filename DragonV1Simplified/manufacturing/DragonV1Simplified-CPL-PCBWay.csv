@@ -1,0 +1,38 @@
+Designator,Val,Package,Mid X (mm),Mid Y (mm),Rotation,Layer
+C1,1000uF 10V,Local__CP_Elec_8x10.2_Compact,114.85,81.3,90.0,Top
+C10,100nF,Capacitor_SMD__C_0603_1608Metric,114.85,69.0,0.0,Top
+C11,100nF,Capacitor_SMD__C_0603_1608Metric,114.85,70.2,0.0,Top
+C2,10uF 25V,Capacitor_SMD__C_0805_2012Metric,105.8,97.45,90.0,Top
+C3,22uF 25V,Capacitor_SMD__C_0805_2012Metric,94.2,97.45,90.0,Top
+C4,22uF 25V,Capacitor_SMD__C_0805_2012Metric,114.85,71.65,0.0,Top
+C5,100nF,Capacitor_SMD__C_0603_1608Metric,92.65,92.35,0.0,Top
+C6,1uF,Capacitor_SMD__C_0603_1608Metric,92.65,94.75,180.0,Top
+C7,100nF,Capacitor_SMD__C_0603_1608Metric,104.8,90.15,0.0,Top
+C8,100nF,Capacitor_SMD__C_0603_1608Metric,104.8,91.45,0.0,Top
+C9,100nF,Capacitor_SMD__C_0603_1608Metric,104.8,88.85,0.0,Top
+D1,USBLC6-2SC6,Package_TO_SOT_SMD__SOT-23-6,98.85,90.5,0.0,Top
+F1,3A PTC,Fuse__Fuse_1206_3216Metric,109.25,93.85,90.0,Top
+J1,TYPE-C-31-M-12,Connector_USB__USB_C_Receptacle_HRO_TYPE-C-31-M-12,100.0,98.0,0.0,Top
+J2,MATRIX_8X8,Local__Conn_1x03_P2.00mm_Vertical,117.75,71.2,0.0,Top
+J3,PN532_I2C_UART,Local__Conn_1x04_P2.00mm_Vertical,90.3,89.2,0.0,Top
+LDR1,GL5528,Local__LDR_GL5528_P3.00mm,113.9,86.55,0.0,Top
+M1,INMP441_MIC,Local__Conn_1x06_P2.54mm_Vertical,111.85,63.45,0.0,Top
+M2,TTP223_TOUCH,Local__Conn_1x03_P2.54mm_Vertical,117.75,63.6,0.0,Top
+R1,5.1k,Resistor_SMD__R_0603_1608Metric,95.55,91.45,180.0,Top
+R10,10k,Resistor_SMD__R_0603_1608Metric,114.85,75.55,0.0,Top
+R11,100k,Resistor_SMD__R_0603_1608Metric,114.85,73.15,0.0,Top
+R12,4.7k,Resistor_SMD__R_0603_1608Metric,92.65,88.75,0.0,Top
+R13,4.7k,Resistor_SMD__R_0603_1608Metric,92.65,89.95,0.0,Top
+R2,5.1k,Resistor_SMD__R_0603_1608Metric,102.05,91.45,0.0,Top
+R3,22R,Resistor_SMD__R_0603_1608Metric,95.55,88.85,180.0,Top
+R4,22R,Resistor_SMD__R_0603_1608Metric,95.55,90.15,180.0,Top
+R5,10k,Resistor_SMD__R_0603_1608Metric,92.65,93.55,0.0,Top
+R6,10k,Resistor_SMD__R_0603_1608Metric,92.65,91.15,0.0,Top
+R7,100k,Resistor_SMD__R_0603_1608Metric,102.05,88.85,0.0,Top
+R8,20k,Resistor_SMD__R_0603_1608Metric,102.05,90.15,0.0,Top
+R9,330R,Resistor_SMD__R_0603_1608Metric,114.85,74.35,0.0,Top
+SW1,RESET,Local__SW_SMD_3.0x2.6mm,114.85,64.0,0.0,Top
+SW2,BOOT,Local__SW_SMD_3.0x2.6mm,114.85,66.75,0.0,Top
+U1,ESP32-S3-WROOM-1-N16R8,Local__ESP32-S3-WROOM-1_2Layer,101.1,74.65,0.0,Top
+U2,AP2112K-3.3TRG1,Package_TO_SOT_SMD__SOT-23-5,106.45,93.95,90.0,Top
+U3,SN74LVC1T45DBVR,Package_TO_SOT_SMD__SOT-23-6,108.45,89.6,0.0,Top

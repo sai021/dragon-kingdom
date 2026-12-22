@@ -1,0 +1,2588 @@
+{
+  "checked_date": "2026-10-29",
+  "evidence_type": "Dated public retail and separate JLC assembly snapshots; no allocation or PCBWay procurement confirmation. See A0-11 research.",
+  "parts": {
+    "ESP32-S3-WROOM-1-N16R8": {
+      "lcsc": "C2913202",
+      "status": "stock_reported",
+      "note": "21,613 reported; assembly availability not yet checked"
+    },
+    "STUSB4500QTR": {
+      "lcsc": "C2678061",
+      "status": "stock_reported",
+      "note": "1,766 reported; requires factory PDO programming"
+    },
+    "LM5145RGYR": {
+      "lcsc": "C485912",
+      "status": "stock_reported",
+      "note": "2,316 reported"
+    },
+    "TPS259830LNRGER": {
+      "lcsc": "C20607218",
+      "status": "stock_reported",
+      "note": "2,308 reported; exact LN current-limiter variant required"
+    },
+    "AP63203WU-7": {
+      "lcsc": "C780769",
+      "status": "stock_reported",
+      "note": "8,165 reported"
+    },
+    "INA226AIDGSR": {
+      "lcsc": "C49851",
+      "status": "listing_found",
+      "note": "Recheck current stock and assembly availability"
+    },
+    "SN74AHCT1G125DBVR": {
+      "lcsc": "C7484",
+      "status": "listing_found",
+      "note": "AHCT TTL threshold required; AHC is not interchangeable here"
+    },
+    "USB4105-GF-A": {
+      "lcsc": "C3020560",
+      "status": "listing_found",
+      "note": "Exact suffix and footprint clearance still require review"
+    },
+    "0453010.MR": {
+      "lcsc": "C178995",
+      "status": "stock_reported",
+      "note": "Conflicting indexed stock counts; refresh before allocation"
+    },
+    "T520D227M010ATE018": {
+      "lcsc": "C116742",
+      "status": "stock_reported",
+      "note": "503 reported; compare stocked 25mohm C116743 only after electrical review"
+    },
+    "WSLP25125L000FEA": {
+      "lcsc": "C844913",
+      "status": "stock_conflict",
+      "note": "RetainexistingMPN if manufacturerlandadopted. Official30122rev09Sep2024p2renderverified. Generic2512landnotpresumedidentical. Low-sideRMSandfault/thermalderating mandatory. Element<20ppm isnot componentTCR.",
+      "manufacturer": "Vishay",
+      "primary_source": "https://www.vishay.com/docs/30122/wslp.pdf",
+      "source_url": "https://www.lcsc.com/product-detail/C844913.html",
+      "lifecycle": "manufacturer_current_product_document;explicit_lifecycle_status_unverified",
+      "assembly_availability": "JLC SMT extended catalog;stock_snapshot separate",
+      "specification": "5mohm1%;3W;componentTCR110ppm/C includingterminals;-65to170C;0.5to5nHfamily",
+      "recommended_land": {
+        "pad_length": 2.11,
+        "pad_width": 3.68,
+        "inner_gap": 3.18,
+        "center_distance": 5.29
+      }
+    },
+    "TL3342F160QG": {
+      "lcsc": "C2886898",
+      "status": "stock_reported",
+      "note": "2,181 reported; two per board. Common lower-cost switch alternative should be evaluated"
+    },
+    "BSC037N08NS5ATMA1": {
+      "lcsc": "C194555",
+      "status": "listing_found",
+      "note": "ChangeLCSCfromC6516247only;keepmanufacturerMPNandland. Manufacturerpageexplicitmappingmeansnoclonesubstitution.",
+      "manufacturer": "Infineon",
+      "primary_source": "https://www.infineon.com/part/BSC037N08NS5",
+      "source_url": "https://www.lcsc.com/product-detail/C194555.html",
+      "stock_reported": 6922,
+      "stock_evidence_kind": "LCSCretailproduct-imagequeried29Oct2026",
+      "stock_source": "https://www.lcsc.com/product-image/C194555.html?whichImg=0",
+      "lifecycle": "Active and preferred; exact full OPN mapped on manufacturer page",
+      "assembly_availability": "JLC SMTextended; API7066warehouse6920canPresale",
+      "specification": "SameexistingMOSFET;InfineonshortBSC037N08NS5 mapsOPNBSC037N08NS5ATMA1;PG-TDSON-8"
+    },
+    "LTR-303ALS-01": {
+      "lcsc": "C364577",
+      "status": "replace_nrnd",
+      "note": "LCSC marks not recommended for new designs despite remaining stock. Select active stocked alternative"
+    },
+    "GL5528": {
+      "lcsc": "C125627",
+      "status": "stock_reported",
+      "note": "Senba 3mm pitch, 8530 reported. Factory through-hole fit and lead forming required; confirm body/window geometry."
+    },
+    "0456025.ER": {
+      "lcsc": "C315877",
+      "status": "stock_reported",
+      "note": "2637 reported; footprint changed to456. Copper/thermal/fault validation pending."
+    },
+    "GRM32ER71H475KA88L": {
+      "lcsc": "C86052",
+      "status": "stock_reported",
+      "note": "1210 4.7uF50V X7R10%; current stock refresh and DC bias review pending"
+    },
+    "GRM32ER71A476KE15L": {
+      "lcsc": "C84494",
+      "status": "stock_reported",
+      "note": "1210 47uF10V X7R10%; current stock refresh and DC bias review pending"
+    },
+    "0603WAF1002T5E": {
+      "lcsc": "C25804",
+      "status": "stock_reported",
+      "note": "0603 10k1%100mW; common stock selection"
+    },
+    "0603WAF1003T5E": {
+      "lcsc": "C25803",
+      "status": "stock_reported",
+      "note": "0603 100k1%100mW; common stock selection"
+    },
+    "0603WAF4701T5E": {
+      "lcsc": "C23162",
+      "status": "stock_reported",
+      "note": "0603 4.7k1%100mW; common stock selection"
+    },
+    "CYA1265-3.3UH": {
+      "lcsc": "C19268665",
+      "status": "stock_reported",
+      "note": "9947 reported in brand listing. Manufacturer datasheet checked:3.3uH20%,25A heat45A saturation6.5mohm max. Hot/bias and engineering land review pending."
+    },
+    "0603WAF1912T5E": {
+      "lcsc": "C22897",
+      "status": "listing_found",
+      "note": "Standard19.1k1%0603 feedback resistor. Stock refresh pending."
+    },
+    "CC0603KRX7R9BB104": {
+      "lcsc": "C14663",
+      "status": "stock_reported",
+      "note": "0603 100nF50VX7R10%. Stock refresh required; selected for bypass/filter/compensation nominal value."
+    },
+    "CL21A226MAQNNNE": {
+      "lcsc": "C45783",
+      "status": "stock_reported",
+      "note": "0805 22uF25VX5R20%; higher voltage rating than original10V. Effective capacitance at3.3V and AP63203 loop review pending."
+    },
+    "CL21A106KAYNNNE": {
+      "lcsc": "C15850",
+      "status": "stock_reported",
+      "note": "0805 10uF25VX5R10%; higher voltage rating than original10V. Bias review pending."
+    },
+    "0603WAF2202T5E": {
+      "lcsc": "C31850",
+      "status": "listing_found",
+      "checked_date": "2026-10-28",
+      "stock_reported": null,
+      "stock_evidence_kind": "public/indexed listing; not live allocated inventory",
+      "source_url": "https://www.lcsc.com/product-detail/C31850.html",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "note": "Exact value, 1%, 0603, 100mW selection. Quantity not confirmed; listing does not approve sourcing."
+    },
+    "0603WAF1000T5E": {
+      "lcsc": "C22775",
+      "status": "listing_found",
+      "checked_date": "2026-10-28",
+      "stock_reported": null,
+      "stock_evidence_kind": "public/indexed listing; not live allocated inventory",
+      "source_url": "https://www.lcsc.com/product-detail/C22775.html",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "note": "Exact value, 1%, 0603, 100mW selection. Quantity not confirmed; listing does not approve sourcing."
+    },
+    "0603WAF220JT5E": {
+      "lcsc": "C23345",
+      "status": "listing_found",
+      "checked_date": "2026-10-28",
+      "stock_reported": null,
+      "stock_evidence_kind": "public/indexed listing; not live allocated inventory",
+      "source_url": "https://www.lcsc.com/product-detail/C23345.html",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "note": "Exact value, 1%, 0603, 100mW selection. Quantity not confirmed; listing does not approve sourcing."
+    },
+    "0603WAF4700T5E": {
+      "lcsc": "C23179",
+      "status": "stock_reported",
+      "checked_date": "2026-10-28",
+      "stock_reported": 5055200,
+      "stock_evidence_kind": "public/indexed listing; not live allocated inventory",
+      "source_url": "https://www.lcsc.com/es/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec_C23179.html",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "note": "Exact value, 1%, 0603, 100mW selection. Indexed quantity recorded; refresh before ordering."
+    },
+    "0603WAF1001T5E": {
+      "lcsc": "C21190",
+      "status": "listing_found",
+      "checked_date": "2026-10-29",
+      "stock_reported": null,
+      "stock_evidence_kind": "public/indexed listing; not live allocated inventory",
+      "source_url": "https://www.lcsc.com/product-detail/C21190.html",
+      "lifecycle": "unverified",
+      "assembly_availability": "snapshot, not allocated",
+      "note": "Exact precision divider or bleed resistor; engineering review separate from procurement."
+    },
+    "0603WAF0000T5E": {
+      "lcsc": "C21189",
+      "status": "stock_reported",
+      "checked_date": "2026-10-28",
+      "stock_reported": 13742900,
+      "stock_evidence_kind": "public/indexed listing; not live allocated inventory",
+      "source_url": "https://www.lcsc.com/product-detail/C21189.html",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "note": "Exact value, 1%, 0603, 100mW selection. Indexed quantity recorded; refresh before ordering."
+    },
+    "0603WAF2493T5E": {
+      "lcsc": "C22918",
+      "status": "out_of_stock_reported",
+      "checked_date": "2026-10-28",
+      "stock_reported": 0,
+      "stock_evidence_kind": "public/indexed listing; not live allocated inventory",
+      "source_url": "https://www.lcsc.com/product-detail/C22918.html",
+      "lifecycle": "unverified",
+      "assembly_availability": "JLC SMTextendedcatalog",
+      "note": "Exact nominal match; indexed domestic LCSC page reports zero stock. Provisional MPN only; sourcing hold remains.",
+      "manufacturer": "UNI-ROYAL",
+      "primary_source": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C23253",
+      "specification": "249kohm1%100mW0603;100ppm/C;75Vmax"
+    },
+    "0603WAF1822T5E": {
+      "lcsc": "C22892",
+      "status": "listing_found",
+      "checked_date": "2026-10-28",
+      "stock_reported": null,
+      "stock_evidence_kind": "public/indexed listing; not live allocated inventory",
+      "source_url": "https://www.lcsc.com/product-detail/C22892.html",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "note": "Exact value, 1%, 0603, 100mW selection. Quantity not confirmed; listing does not approve sourcing."
+    },
+    "RC0603FR-0746K4L": {
+      "lcsc": "C165747",
+      "status": "stock_reported",
+      "checked_date": "2026-10-28",
+      "stock_reported": 79200,
+      "stock_evidence_kind": "public/indexed listing; not live allocated inventory",
+      "source_url": "https://www.lcsc.com/product-detail/C165747.html",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "note": "Exact value, 1%, 0603, 100mW selection. Indexed quantity recorded; refresh before ordering."
+    },
+    "0603WAF1501T5E": {
+      "lcsc": "C22843",
+      "status": "stock_reported",
+      "checked_date": "2026-10-28",
+      "stock_reported": 4170900,
+      "stock_evidence_kind": "public/indexed listing; not live allocated inventory",
+      "source_url": "https://www.lcsc.com/product-detail/C22843.html",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "note": "Exact value, 1%, 0603, 100mW selection. Indexed quantity recorded; refresh before ordering."
+    },
+    "ERJ3EKF3831V": {
+      "lcsc": "C403194",
+      "status": "stock_reported",
+      "checked_date": "2026-10-28",
+      "stock_reported": 4900,
+      "stock_evidence_kind": "public/indexed listing; not live allocated inventory",
+      "source_url": "https://www.lcsc.com/zh-TW/product-detail/chip-resistor-surface-mount_panasonic-erj3ekf3831v_C403194.html",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "note": "Exact value, 1%, 0603, 100mW selection. Indexed quantity recorded; refresh before ordering."
+    },
+    "0603WAF499JT5E": {
+      "lcsc": "C23185",
+      "status": "stock_reported",
+      "checked_date": "2026-10-28",
+      "stock_reported": 1176400,
+      "stock_evidence_kind": "public/indexed listing; not live allocated inventory",
+      "source_url": "https://www.lcsc.com/product-detail/C23185.html",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "note": "Exact value, 1%, 0603, 100mW selection. Indexed quantity recorded; refresh before ordering."
+    },
+    "0603WAF2200T5E": {
+      "lcsc": "C22962",
+      "status": "listing_found",
+      "checked_date": "2026-10-28",
+      "stock_reported": null,
+      "stock_evidence_kind": "public/indexed listing; not live allocated inventory",
+      "source_url": "https://www.lcsc.com/product-detail/C22962.html",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "note": "Exact value, 1%, 0603, 100mW selection. Quantity not confirmed; listing does not approve sourcing."
+    },
+    "0603WAF4702T5E": {
+      "lcsc": "C25819",
+      "status": "stock_reported",
+      "checked_date": "2026-10-28",
+      "stock_reported": 753100,
+      "stock_evidence_kind": "public/indexed listing; not live allocated inventory",
+      "source_url": "https://www.lcsc.com/product-detail/C25819.html",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "note": "Exact value, 1%, 0603, 100mW selection. Indexed quantity recorded; refresh before ordering."
+    },
+    "0603WAF100JT5E": {
+      "lcsc": "C22859",
+      "status": "stock_reported",
+      "checked_date": "2026-10-28",
+      "stock_reported": 6119940,
+      "stock_evidence_kind": "public/indexed listing; not live allocated inventory",
+      "source_url": "https://www.lcsc.com/product-detail/C22859.html",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "note": "Exact value, 1%, 0603, 100mW selection. Indexed quantity recorded; refresh before ordering."
+    },
+    "0603WAF3300T5E": {
+      "lcsc": "C23138",
+      "status": "listing_found",
+      "checked_date": "2026-10-28",
+      "stock_reported": null,
+      "stock_evidence_kind": "public/indexed listing; not live allocated inventory",
+      "source_url": "https://www.lcsc.com/product-detail/C23138.html",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "note": "Exact value, 1%, 0603, 100mW selection. Quantity not confirmed; listing does not approve sourcing."
+    },
+    "0603WAF820JT5E": {
+      "lcsc": "C23255",
+      "status": "listing_found",
+      "checked_date": "2026-10-28",
+      "stock_reported": null,
+      "stock_evidence_kind": "public/indexed listing; not live allocated inventory",
+      "source_url": "https://www.lcsc.com/product-detail/C23255.html",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "note": "Exact value, 1%, 0603, 100mW selection. Quantity not confirmed; listing does not approve sourcing."
+    },
+    "0603WAF8200T5E": {
+      "lcsc": "C23253",
+      "status": "stock_reported",
+      "checked_date": "2026-10-28",
+      "stock_reported": 886700,
+      "stock_evidence_kind": "public/indexed listing; not live allocated inventory",
+      "source_url": "https://www.lcsc.com/product-detail/C23253.html",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "note": "Exact value, 1%, 0603, 100mW selection. Indexed quantity recorded; refresh before ordering."
+    },
+    "0603WAF3922T5E": {
+      "lcsc": "C23037",
+      "status": "stock_reported",
+      "checked_date": "2026-10-28",
+      "stock_reported": 33000,
+      "stock_evidence_kind": "public/indexed listing; not live allocated inventory",
+      "source_url": "https://www.lcsc.com/product-detail/C23037.html",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "note": "Exact value, 1%, 0603, 100mW selection. Indexed quantity recorded; refresh before ordering."
+    },
+    "AO4407A": {
+      "lcsc": "C16072",
+      "status": "listing_found",
+      "manufacturer": "AOS",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C16072.html",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "note": "Exact manufacturer match; do not substitute same-marked clone. Quantity and assembly not confirmed; electrical protection review remains open."
+    },
+    "TPD2EUSB30DRTR": {
+      "lcsc": "C97502",
+      "status": "listing_found",
+      "manufacturer": "TI",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C97502.html",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "note": "Exact manufacturer match; do not substitute same-marked clone. Quantity and assembly not confirmed; electrical protection review remains open."
+    },
+    "ESDA25P35-1U1M": {
+      "lcsc": "C1974707",
+      "status": "listing_found",
+      "manufacturer": "ST",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C1974707.html",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "note": "Exact manufacturer match; do not substitute same-marked clone. Quantity and assembly not confirmed; electrical protection review remains open."
+    },
+    "SN74LVC1T45DBVR": {
+      "lcsc": "C7843",
+      "status": "stock_reported",
+      "manufacturer": "TI",
+      "stock_reported": 406330,
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C7843.html",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "note": "Dual-supply translator; Ioff and VCC isolation per TI Rev N. Public indexed quantity not allocated inventory."
+    },
+    "CL21B104KBFNNNE": {
+      "lcsc": "C136621",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "status": "listing_found",
+      "stock_reported": null,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C136621.html",
+      "primary_source": "https://atta.szlcsc.com/upload/public/pdf/source/20230905/8EE8CE2B5B4A93CC6C2F28E795D9FE16.pdf",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "100nF 50V10%X7R0805",
+      "note": "Fits existing0805. Input slew compensation unchanged nominal; bias and timing review still required."
+    },
+    "CL21B105KBFNNNE": {
+      "lcsc": "C28323",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "status": "stock_reported",
+      "stock_reported": 1313460,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C28323.html",
+      "primary_source": "https://datasheet.lcsc.com/datasheet/pdf/e6f167828c2f320d3e9140106dd46bab.pdf?productCode=C16195091",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "1uF50V10%X7R0805",
+      "note": "Primary sheet is exact E suffix even though C16195091 listing is F suffix; use C28323 E part. Indexed qty last-month evidence. Effective capacitance under20V still requires review."
+    },
+    "CL10B105KA8NNNC": {
+      "lcsc": "C29936",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "status": "stock_reported",
+      "stock_reported": 1177750,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C29936.html",
+      "primary_source": "https://product.samsungsem.com/mlcc/CL10B105KA8NNN.do",
+      "lifecycle": "Mass Production manufacturer page checked",
+      "assembly_availability": "unverified",
+      "specification": "1uF25V10%X7R0603",
+      "note": "Same package, higher rating. Old indexed quantity (>1 year), not current allocated stock. STUSB4500 regulator capacitance range/bias still needs check."
+    },
+    "CL32B106KBJNNNE": {
+      "lcsc": "C138687",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "status": "stock_reported",
+      "stock_reported": 331987,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C138687.html",
+      "primary_source": "https://product.samsungsem.com/mlcc/CL32B106KBJNNN.do",
+      "lifecycle": "Mass Production manufacturer page checked",
+      "assembly_availability": "unverified",
+      "specification": "10uF50V10%X7R1210",
+      "note": "Old indexed qty. Verify effective capacitance at21V and AP63203 input ripple."
+    },
+    "CL10B103KB8NNNC": {
+      "lcsc": "C1589",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "status": "stock_reported",
+      "stock_reported": 5209750,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C1589.html",
+      "primary_source": "https://product.samsungsem.com/mlcc/CL10B103KB8NNN.do",
+      "lifecycle": "Mass Production manufacturer page checked",
+      "assembly_availability": "unverified",
+      "specification": "10nF50V10%X7R0603",
+      "note": "Old indexed qty. Nominal values unchanged; eFuse ramp review needed for C47."
+    },
+    "GRM188R61C225KE15D": {
+      "lcsc": "C77183",
+      "manufacturer": "Murata",
+      "status": "listing_found",
+      "stock_reported": null,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C77183.html",
+      "primary_source": "https://www.lcsc.com/datasheet/C77183.pdf",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "2.2uF16V10%X5R0603",
+      "note": "JLC lists34158 and SMT assembly extended; LCSC retail qty unknown. Original value does not specify dielectric; effective capacitance at7.5V must satisfy LM5145. JLC assembly listing is conditional, PCBWay unknown."
+    },
+    "GRM1885C1H8R2BA01D": {
+      "lcsc": "C162252",
+      "manufacturer": "Murata",
+      "status": "listing_found",
+      "stock_reported": null,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C162252.html",
+      "primary_source": "https://www.lcsc.com/datasheet/C162252.pdf",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "8.2pF50V C0G \u00b10.1pF0603",
+      "note": "Exact value/package candidate; current stock unverified. Vendor nominal tolerance must be checked from orderable sheet before final selection."
+    },
+    "CL10B473KB8NNNC": {
+      "lcsc": "C1622",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "status": "stock_reported",
+      "stock_reported": 101900,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C1622.html",
+      "primary_source": "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL10B473KB8NNNC_Spec.pdf",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "47nF50V10%X7R0603",
+      "note": "Old indexed stock; nominal soft-start cap unchanged."
+    },
+    "GRM1885C1H151JA01D": {
+      "lcsc": "C85975",
+      "manufacturer": "Murata",
+      "status": "listing_found",
+      "stock_reported": null,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C85975.html",
+      "primary_source": "https://www.lcsc.com/datasheet/C85975.pdf",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "150pF50V5%C0G0603",
+      "note": "Listing/image exists but direct product page inaccessible; quantity unknown. C0G preferred for compensation."
+    },
+    "CGA3E2C0G1H272JT0Y0N": {
+      "lcsc": "C694497",
+      "manufacturer": "TDK",
+      "status": "stock_reported",
+      "stock_reported": 760,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C694497.html",
+      "primary_source": "https://www.lcsc.com/datasheet/C694497.pdf",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "2.7nF50V5%C0G0603",
+      "note": "Direct page qty760, enough110-unit requirement but no allocation. Verify body thickness and compensation using selected effective value."
+    },
+    "RC2010FK-071KL": {
+      "lcsc": "C723477",
+      "manufacturer": "YAGEO",
+      "status": "stock_reported",
+      "stock_reported": 4520,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C723477.html",
+      "primary_source": "https://www.lcsc.com/datasheet/C723477.pdf",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "1k1%750mW200V2010",
+      "note": "Same package and value; rating exceeds0.5W requirement. Old indexed quantity2months. Pulse, derating and fault energy still require review."
+    },
+    "BZT52C12-7-F": {
+      "lcsc": "C124196",
+      "manufacturer": "Diodes Incorporated",
+      "status": "stock_reported",
+      "stock_reported": 5160,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C124196.html",
+      "primary_source": "https://www.diodes.com/_files/datasheets/ds18004.pdf",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "12V SOD123 zener 11.4\u201312.7V at5mA",
+      "note": "Exact manufacturer selection. Old indexed quantity; low-current clamp and gate dynamics must be verified."
+    },
+    "BAT54WS-7-F": {
+      "lcsc": "C124205",
+      "manufacturer": "Diodes Incorporated",
+      "status": "stock_reported",
+      "stock_reported": 173280,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C124205.html",
+      "primary_source": "https://www.diodes.com/datasheet/download/BAT54WS.pdf",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "30V100mA Schottky SOD323",
+      "note": "Exact manufacturer; same footprint and polarity. Old indexed quantity; forward drop at controller startup load still needs review."
+    },
+    "BZT52C5V1-7-F": {
+      "lcsc": "C151588",
+      "manufacturer": "Diodes Incorporated",
+      "status": "stock_reported",
+      "stock_reported": 20200,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C151588.html",
+      "primary_source": "https://www.diodes.com/_files/datasheets/ds18004.pdf",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "5.1V SOD123 zener4.8\u20135.4V at5mA",
+      "note": "Exact manufacturer. At existing47k feed operating current is far below5mA; gate-clamp low-current behavior still needs screening."
+    },
+    "2N7002,215": {
+      "lcsc": "C65189",
+      "manufacturer": "Nexperia",
+      "status": "stock_reported",
+      "stock_reported": 385840,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C65189.html",
+      "primary_source": "https://www.nexperia.com/product/2N7002",
+      "lifecycle": "Production manufacturer page checked",
+      "assembly_availability": "unverified",
+      "specification": "60V300mA SOT23 NMOS G1 S2 D3",
+      "note": "Exact manufacturer and tape suffix; pinout same. Ensure gate drive/minimum-current clamping under3V3 low corner."
+    },
+    "39281043": {
+      "lcsc": "C293502",
+      "manufacturer": "Molex",
+      "status": "stock_reported",
+      "stock_reported": 65100,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C293502.html",
+      "primary_source": "https://www.molex.com/en-us/products/part-detail/39281043",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "Mini-Fit Jr2x2 4.2mm vertical TH",
+      "note": "Molex page confirms alternate names39-28-1043/0039281043,1.6mm recommended board,9A maximum/contact. Old indexed stock. Do not use9A as hot multi-circuit rating; contact/wire derating and parallel sharing needed."
+    },
+    "S2B-PH-K-S(LF)(SN)": {
+      "lcsc": "C173752",
+      "manufacturer": "JST",
+      "status": "listing_found",
+      "stock_reported": null,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C173752.html",
+      "primary_source": "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "PH2way2mm right-angle TH",
+      "note": "Exact part matches existing KiCad family. Stock unknown; quote TH factory assembly. Signal only."
+    },
+    "S6B-PH-K-S(LF)(SN)": {
+      "lcsc": "C157920",
+      "manufacturer": "JST",
+      "status": "stock_reported",
+      "stock_reported": 116890,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C157920.html",
+      "primary_source": "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "PH6way2mm right-angle TH",
+      "note": "Current public page quantity, no allocation; quote TH assembly. Existing KiCad PH family needs pin1/dimension comparison."
+    },
+    "S8B-PH-K-S(LF)(SN)": {
+      "lcsc": "C157915",
+      "manufacturer": "JST",
+      "status": "stock_reported",
+      "stock_reported": 3125,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C157915.html",
+      "primary_source": "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "PH8way2mm right-angle TH",
+      "note": "Correct complete suffix, unlike C20423605 unsuffixed unavailable. Old indexed quantity; quote TH assembly."
+    },
+    "CMFA 103F3950": {
+      "lcsc": "C2889049",
+      "manufacturer": "Nanjing Shiheng Elec",
+      "status": "stock_reported",
+      "stock_reported": 90920,
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C2889049.html",
+      "primary_source": "https://atta.szlcsc.com/upload/public/pdf/source/20210906/B03A8E165737D41272F439C17FAA3AAF.pdf",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "0603 10k at25\u00b0C1%, B25/50=3950K; B25/85=3987K; -40to125\u00b0C;100mW",
+      "note": "Exact orderable MPN includes space. Current direct LCSC page90920; family manufacturer spec supports. V2 firmware must use matching temperature model and pilot calibration."
+    },
+    "TPS3700DDCR": {
+      "lcsc": "C33002",
+      "status": "listing_found",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C33002.html",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "note": "Exact safety-latch circuit selection; manufacturer pin/package checks recorded in OVP-ENGINEERING-A0-10.md. Stock refresh required."
+    },
+    "SN74LVC1G74DCUR": {
+      "lcsc": "C70285",
+      "status": "listing_found",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C70285.html",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "note": "Exact safety-latch circuit selection; manufacturer pin/package checks recorded in OVP-ENGINEERING-A0-10.md. Stock refresh required."
+    },
+    "TLV803EA29VDBZR": {
+      "lcsc": "C5797611",
+      "status": "listing_found",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C5797611.html",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "note": "Exact safety-latch circuit selection; manufacturer pin/package checks recorded in OVP-ENGINEERING-A0-10.md. Stock refresh required."
+    },
+    "SN74LVC1G08DBVR": {
+      "lcsc": "C7666",
+      "status": "listing_found",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C7666.html",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "note": "Exact safety-latch circuit selection; manufacturer pin/package checks recorded in OVP-ENGINEERING-A0-10.md. Stock refresh required."
+    },
+    "RT0603BRD07120KL": {
+      "lcsc": "C705720",
+      "status": "listing_found",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C705720.html",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "note": "Exact safety-latch circuit selection; manufacturer pin/package checks recorded in OVP-ENGINEERING-A0-10.md. Stock refresh required."
+    },
+    "RT0603BRD0710KL": {
+      "lcsc": "C95204",
+      "status": "listing_found",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C95204.html",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "note": "Exact safety-latch circuit selection; manufacturer pin/package checks recorded in OVP-ENGINEERING-A0-10.md. Stock refresh required."
+    },
+    "DX07S016JA1R1500": {
+      "lcsc": "C3197885",
+      "manufacturer": "JAE",
+      "status": "stock_reported",
+      "stock_reported": 4679,
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C3197885.html",
+      "lifecycle": "Current manufacturer specification/product API checked",
+      "assembly_availability": "unverified",
+      "note": "5A collectively VBUS; SJ121836 drawing matches exact KiCad land. 0.60mm NPTH slot needs process acceptance; internal clearance0.266mm exceeds0.25 target. Indexed stock not allocated."
+    },
+    "SN74LVC1G74DCTR": {
+      "lcsc": "C840104",
+      "manufacturer": "TI",
+      "status": "stock_reported",
+      "stock_reported": 611,
+      "checked_date": "2026-10-29",
+      "source_url": "https://www.lcsc.com/product-detail/C840104.html",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "note": "DCT SM8 package with TI DCT0008A local land,0.25mm pad gaps; indexed stock notallocated."
+    },
+    "HoJLR2512-3W-1mR-1%": {
+      "checked_date": "2026-10-28",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "mpn": "HoJLR2512-3W-1mR-1%",
+      "lcsc": "C2903470",
+      "manufacturer": "Milliohm",
+      "stock_reported": 55760,
+      "stock_evidence_kind": "direct_public_product_page_observed",
+      "source_url": "https://www.lcsc.com/product-detail/C2903470.html",
+      "primary_source": "https://datasheet.lcsc.com/datasheet/pdf/749b40b0a6de242e019389d2ec03c097.pdf?productCode=C2903470",
+      "specification": "1mohm1%;3W;standard small electrode2512;TCR250ppm/C at1mohm;-55to170C;fullpower70C linearlytozero170C",
+      "recommended_land": {
+        "pad_length": 2.1,
+        "pad_width": 4.0,
+        "inner_gap": 4.1,
+        "tolerance": 0.1
+      },
+      "note": "Manufacturer Ho-A8 2025-09-05 verified. Body6.4x3.2x0.9mm,small electrode0.9mm. Recommended lands each2.1x4.0mm,4.1mminnergap,centres6.2mm; Kelvin sense inner pad edges. At15A nominal0.225W. TCR up to2.5% at100Cdelta must be included in telemetry accuracy/calibration. Qualification5x3Wfor5s,not arbitraryI2t guarantee. Original RALEC C312481 directoutstock. Reject tempting C2908363-15ppm because linked genericfamily sheet does not substantiate15ppm at1mohm."
+    },
+    "PM254-1-03-W-8.5": {
+      "checked_date": "2026-10-28",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "mpn": "PM254-1-03-W-8.5",
+      "lcsc": "C2897385",
+      "manufacturer": "HCTL",
+      "stock_reported": 25416,
+      "stock_evidence_kind": "public_category_index_lastmonth_freshdirect_quantity_unexposed",
+      "source_url": "https://www.lcsc.com/product-detail/C2897385.html",
+      "primary_source": "https://datasheet.lcsc.com/datasheet/pdf/257354a5e367715fc15840c0c48ae88f.pdf?productCode=C2897385",
+      "specification": "THrightangle1x3female2.54pitch;3A;20mohmcontact;1000VAC/DCwithstand;-40to105C;260+/-5C5sprocess",
+      "recommended_land": "Manufacturer1.02mmdrill2.54pitch;PCBtol+/-0.05mm;checkplatedfinishedholeinterpretationwithfactory",
+      "note": "DrawingPM254-1-N-W-8.5-XX(L10.2)renderverified. Bodywidth2.54N+0.40=8.02+/-0.30mm,depth8.5+/-0.15mm,height2.50+/-0.15mm;tail3.20+/-0.25mm;axis10.20+/-0.25mm. GenericKiCad1.0mmdrillneedsengineeringcheck/customfootprint. Moduleheader/pinorder/mechanicalfitremainsphysicalverification; enclosuredelayedperuser."
+    },
+    "RMC06032.21%N": {
+      "checked_date": "2026-10-28",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "lcsc": "C269422",
+      "manufacturer": "TyoHM",
+      "status": "listed_stock_not_allocated",
+      "stock_reported": 1700,
+      "stock_evidence_kind": "direct_public_product_page_observed",
+      "source_url": "https://www.lcsc.com/product-detail/C269422.html",
+      "primary_source": "https://datasheet.lcsc.com/datasheet/pdf/3bb3f9b94f3bcc877b2aad8b4e0eb075.pdf?productCode=C269422",
+      "specification": "RMC0603;2.2ohm1%;100mW;50Vmax;400ppm/C below10ohm;-55to155C;derate above70C",
+      "note": "Exact order syntax RMC06032.21%N confirmed by manufacturer how-to-order; family primary downloaded C269422-agent.pdf. Datasheet RCWV is min(sqrt(PR),50V); 2.2ohm0.1W thus0.469V continuous maximum from power, not50V across resistor. Existing nominal/package maintained. Public stock1700 not allocated."
+    },
+    "SPM6530T-4R7M": {
+      "manufacturer": "TDK",
+      "lcsc": "C76857",
+      "source_url": "https://www.lcsc.com/product-detail/C76857.html",
+      "primary_source": "https://product.tdk.com/en/search/inductor/inductor/smd/info?part_no=SPM6530T-4R7M",
+      "lifecycle": "Production onmanufacturerpage_checked29Oct2026",
+      "assembly_availability": "JLC SMTextendedcatalog",
+      "specification": "4.7uH20%;6.2Atyp20%Ldrop;5.6Atyp40Crise;35.8typ39.4maxmohmDCR;-40to125C includingselfheat;7.1+/-0.3x6.5+/-0.3x3maxmm",
+      "recommended_land_dimensions_labeled_by_TDK": {
+        "A": 1.85,
+        "B": 3.7,
+        "C": 3.4
+      },
+      "note": "Officialcatalog20260423page3recommendedlands1.85x3.4mm,innergap3.7mm;engineeringfootprintreplacesXAL4020. Check AP63203peaklimit,Lmin,temperature andoutputcapnetwork beforeapprove.",
+      "primary_drawing": "https://product.tdk.com/system/files/dam/doc/product/inductor/inductor/smd/catalog/inductor_commercial_power_spm6530_en.pdf",
+      "recommended_land": {
+        "pad_length": 1.85,
+        "pad_width": 3.4,
+        "inner_gap": 3.7,
+        "center_distance": 5.55
+      }
+    },
+    "CL21A226MAYNNNE": {
+      "manufacturer": "Samsung Electro-Mechanics",
+      "lcsc": "C602037",
+      "source_url": "https://www.lcsc.com/product-detail/C602037.html",
+      "primary_source": "https://product.samsungsem.com/mlcc/CL21A226MAYNNN.do",
+      "lifecycle": "Mass Production;exactEpackaging listed29Oct2026",
+      "assembly_availability": "JLC SMTextendedcatalog",
+      "specification": "22uF20%25VX5R0805(2012),2.0x1.25x1.25mmnominal",
+      "note": "ReplacesNRNDCL21A226MAQNNNE;effectivecapacitance/DCbias/loopreviewindependent andnotcompletedbysourcing."
+    },
+    "0603WAF8660T5E": {
+      "manufacturer": "UNI-ROYAL",
+      "lcsc": "C23123",
+      "primary_source": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C23253",
+      "source_url": "https://www.lcsc.com/product-detail/C23123.html",
+      "specification": "866ohm1%100mW0603;100ppm/C;75Vmax;-55to155C",
+      "lifecycle": "unverified",
+      "assembly_availability": "JLC SMTextended;stock_snapshot separate",
+      "note": "Samevalue/package maintained. ExactJLCmodelstock3094canPresale3010resolvesoldoutstockpage;no820+47seriesneeded. Manufacturerpartnumberdecoderconfirms8660,F1%,WA100mW."
+    },
+    "LM5146QRGYTQ1": {
+      "manufacturer": "Texas Instruments",
+      "lcsc": "C2876733",
+      "source_url": "https://www.lcsc.com/product-detail/C2876733.html",
+      "primary_source": "https://www.ti.com/lit/ds/symlink/lm5146-q1.pdf",
+      "lifecycle_source": "https://www.ti.com/product/LM5146-Q1/part-details/LM5146QRGYTQ1",
+      "lifecycle": "ACTIVE",
+      "retail_stock": 21,
+      "retail_source": "https://www.lcsc.com/product-image/C2876733.html?whichImg=0",
+      "retail_checked": "2026-10-29",
+      "assembly_availability": "JLC SMT extended snapshot309warehouse174canPresale;PCBWay110allocationunknown",
+      "specification": "100Vmaxoperating,5.5Vmin,0.8Vreference1%,7.5Vgatebias;RGY20wettableflank;250reel",
+      "note": "Supports110boardallowanceviaJLCsnapshotonly. Retail21insufficient;PCBWayrequiresprocurementconfirmation. MSL2/260C1year;factorymoisturehandlingrequired. Do notraiseboardinputratingto100V:downstreamcomponentlimitsunchanged."
+    },
+    "GL5528(10-20)": {
+      "manufacturer": "JCHL (Shenzhen Jingchuangheli Technology Co., Ltd.)",
+      "lcsc": "C10081",
+      "source_url": "https://www.lcsc.com/product-detail/C10081.html",
+      "primary_source": "https://datasheet.lcsc.com/datasheet/pdf/0ac3d43edf3703d98e2e4a16b4a936c8.pdf?productCode=C10081",
+      "lifecycle": "unverified;manufactureridentifiedprimarysheetandcurrentcataloglisting",
+      "assembly_availability": "JLC THT extended snapshot23904warehouse23725canPresale",
+      "retail_stock_aged": 20690,
+      "retail_source": "https://www.lcsc.com/product-image/C10081.html?whichImg=0",
+      "retail_evidence_age": "2monthcachedpublicpagequeried29Oct2026;donottreatasfreshallocation",
+      "specification": "GL5528row8..20kohm10lux;dark1Mohm;gamma0.65;540nm;90mW;150V;-30to70C;30msresponse",
+      "body": {
+        "face_height": 5.1,
+        "face_height_tol": 0.2,
+        "face_width": 4.3,
+        "face_width_tol": 0.2,
+        "thickness_max": 2.4,
+        "lead_diameter": 0.5,
+        "pitch": 3.4,
+        "lead_length": 36,
+        "lead_length_tol": 2
+      },
+      "note": "ControlledmanufacturerchangefromSenba,notmarking-onlyclone. PrimaryPDFp1visuallyverifiedJCHLnameanddimensions;use3.4mmfootprintorapprovedleadformingdrawingratherthanforcing3mmholes. At3.3Vand10kbottomdivider,10luxADCnominal1.1..1.833V(8..20k),safeinputrange. Gamma/response/absolute-luxcalibrationdiffersfromSenba;ambientbrightnesspilotcalibrationandmatrixshieldingremain."
+    },
+    "EEHZK1V221UP": {
+      "lcsc": "C454287",
+      "status": "listing_found",
+      "manufacturer": "Panasonic",
+      "checked_date": "2026-10-29",
+      "primary_source": "https://industrial.panasonic.com/cdbs/www-data/pdf/RDD0000/RDD0000C1248.pdf",
+      "source_url": "https://www.lcsc.com/product-detail/C454287.html",
+      "stock_reported": 997,
+      "stock_evidence_kind": "indexed_4months_old_not_current_allocation",
+      "assembly_availability": "unverified",
+      "lifecycle": "current manufacturer catalog; explicit lifecycle unverified",
+      "note": "Two perboard;27mohm20C100kHz each,2Arms125C each; see OUTPUT-CAPACITOR-REVISION-A0-11.md. Procurement quantity still needs confirmation."
+    },
+    "TPS26631PWPR": {
+      "lcsc": "C2866319",
+      "manufacturer": "Texas Instruments",
+      "status": "listing_found",
+      "checked_date": "2026-10-29",
+      "stock_reported": 679,
+      "stock_evidence_kind": "public/indexed evidence; allocation unverified",
+      "source_url": "https://www.lcsc.com/product-detail/C2866319.html",
+      "assembly_availability": "unverified",
+      "lifecycle": "unverified",
+      "note": "See INPUT-ENGINEERING-A0-11.md; PCBWay procurement and physical qualification pending."
+    },
+    "CSD18540Q5B": {
+      "lcsc": "C86513",
+      "manufacturer": "Texas Instruments",
+      "status": "listing_found",
+      "checked_date": "2026-10-29",
+      "stock_reported": 4418,
+      "stock_evidence_kind": "public/indexed evidence; allocation unverified",
+      "source_url": "https://www.lcsc.com/product-detail/C86513.html",
+      "assembly_availability": "unverified",
+      "lifecycle": "unverified",
+      "note": "See INPUT-ENGINEERING-A0-11.md; PCBWay procurement and physical qualification pending."
+    },
+    "2N7002-7-F": {
+      "lcsc": "C85049",
+      "manufacturer": "Diodes",
+      "status": "listing_found",
+      "checked_date": "2026-10-29",
+      "stock_reported": 252840,
+      "stock_evidence_kind": "public/indexed evidence; allocation unverified",
+      "source_url": "https://www.lcsc.com/product-detail/C85049.html",
+      "assembly_availability": "unverified",
+      "lifecycle": "unverified",
+      "note": "See INPUT-ENGINEERING-A0-11.md; PCBWay procurement and physical qualification pending."
+    },
+    "EEHZA1H470P": {
+      "lcsc": "C454653",
+      "manufacturer": "Panasonic",
+      "status": "listing_found",
+      "checked_date": "2026-10-29",
+      "stock_reported": null,
+      "stock_evidence_kind": "public/indexed evidence; allocation unverified",
+      "source_url": "https://www.lcsc.com/product-detail/C454653.html",
+      "assembly_availability": "unverified",
+      "lifecycle": "unverified",
+      "note": "See INPUT-ENGINEERING-A0-11.md; PCBWay procurement and physical qualification pending."
+    },
+    "RC0603FR-07178KL": {
+      "lcsc": "C185366",
+      "manufacturer": "Yageo",
+      "status": "listing_found",
+      "checked_date": "2026-10-29",
+      "assembly_stock_snapshot": 4796,
+      "assembly_availability": "JLC warehouse snapshot; not PCBWay allocation",
+      "source_url": "https://www.lcsc.com/product-detail/C185366.html",
+      "primary_source": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-07178KL",
+      "lifecycle": "unverified",
+      "note": "Frontend divider/currentlimit;JLC snapshot distinct fromretail. R65 selected0.5% while analytical1%cornerconservative."
+    },
+    "0603WAD3321T5E": {
+      "lcsc": "C407591",
+      "manufacturer": "UNI-ROYAL",
+      "status": "listing_found",
+      "checked_date": "2026-10-29",
+      "assembly_stock_snapshot": 4341,
+      "assembly_availability": "JLC warehouse snapshot; not PCBWay allocation",
+      "source_url": "https://www.lcsc.com/product-detail/C407591.html",
+      "primary_source": "https://www.lcsc.com/product-detail/C407591.html",
+      "lifecycle": "unverified",
+      "note": "Frontend divider/currentlimit;JLC snapshot distinct fromretail. R65 selected0.5% while analytical1%cornerconservative."
+    },
+    "RC1206FR-073KL": {
+      "lcsc": "C132648",
+      "manufacturer": "Yageo",
+      "status": "listing_found",
+      "checked_date": "2026-10-29",
+      "assembly_stock_snapshot": 251056,
+      "assembly_available_snapshot": 234865,
+      "assembly_availability": "JLC snapshot, not allocated",
+      "source_url": "https://www.lcsc.com/product-detail/C132648.html",
+      "primary_source": "https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-073KL",
+      "lifecycle": "unverified",
+      "note": "Two3k1206quarterwattparallel PDdischarge; initial20V0.133Weach. Stock retail separate."
+    },
+    "PCR1V221MCL1GS": {
+      "lcsc": "C6949282",
+      "manufacturer": "Nichicon",
+      "status": "listing_found",
+      "checked_date": "2026-10-29",
+      "assembly_stock_snapshot": 364,
+      "assembly_available_snapshot": 358,
+      "assembly_availability": "JLC snapshot sufficient220;notallocated",
+      "lifecycle": "Mass Production manufacturerpage",
+      "source_url": "https://www.lcsc.com/product-detail/C6949282.html",
+      "primary_source": "https://www.nichicon.com/en-us/part/pcr1v221mcl1gs/774/",
+      "note": "Two220u35Vpolymer perboard; max21mohm eachinitial20C,42mohmcoldendurance each. ManufacturerlandD8verified,12.2mmmaxheight. See COMPENSATION-REVIEW-A0-11.md."
+    },
+    "TLV3201AIDBVR": {
+      "lcsc": "C105188",
+      "status": "listing_found",
+      "checked_date": "2026-10-29",
+      "assembly_availability": "unallocated; LTC7001 quantity insufficient100boardLCSC batch",
+      "lifecycle": "unverified",
+      "source_url": "https://www.lcsc.com/product-detail/C105188.html",
+      "note": "Exact reviewed fast-cutoff part; see OVP-FAST-REVIEW-A0-11.md. Supplier stock and complete fault response remain release holds."
+    },
+    "REF3312AIDBZR": {
+      "lcsc": "C183104",
+      "status": "listing_found",
+      "checked_date": "2026-10-29",
+      "assembly_availability": "unallocated; LTC7001 quantity insufficient100boardLCSC batch",
+      "lifecycle": "unverified",
+      "source_url": "https://www.lcsc.com/product-detail/C183104.html",
+      "note": "Exact reviewed fast-cutoff part; see OVP-FAST-REVIEW-A0-11.md. Supplier stock and complete fault response remain release holds."
+    },
+    "SN74LVC1G07DBVR": {
+      "lcsc": "C7829",
+      "status": "listing_found",
+      "checked_date": "2026-10-29",
+      "assembly_availability": "unallocated; LTC7001 quantity insufficient100boardLCSC batch",
+      "lifecycle": "unverified",
+      "source_url": "https://www.lcsc.com/product-detail/C7829.html",
+      "note": "Exact reviewed fast-cutoff part; see OVP-FAST-REVIEW-A0-11.md. Supplier stock and complete fault response remain release holds."
+    },
+    "LTC7001IMSE#PBF": {
+      "lcsc": "C581062",
+      "status": "listing_found",
+      "checked_date": "2026-10-29",
+      "assembly_availability": "unallocated; LTC7001 quantity insufficient100boardLCSC batch",
+      "lifecycle": "unverified",
+      "source_url": "https://www.lcsc.com/product-detail/C581062.html",
+      "note": "Exact reviewed fast-cutoff part; see OVP-FAST-REVIEW-A0-11.md. Supplier stock and complete fault response remain release holds."
+    },
+    "TLV76012DBZR": {
+      "lcsc": "C2872732",
+      "status": "listing_found",
+      "checked_date": "2026-10-29",
+      "assembly_availability": "unallocated; LTC7001 quantity insufficient100boardLCSC batch",
+      "lifecycle": "unverified",
+      "source_url": "https://www.lcsc.com/product-detail/C2872732.html",
+      "note": "Exact reviewed fast-cutoff part; see OVP-FAST-REVIEW-A0-11.md. Supplier stock and complete fault response remain release holds."
+    },
+    "BAV199,215": {
+      "lcsc": "C40919",
+      "status": "listing_found",
+      "checked_date": "2026-10-29",
+      "assembly_availability": "unallocated; LTC7001 quantity insufficient100boardLCSC batch",
+      "lifecycle": "unverified",
+      "source_url": "https://www.lcsc.com/product-detail/C40919.html",
+      "note": "Exact reviewed fast-cutoff part; see OVP-FAST-REVIEW-A0-11.md. Supplier stock and complete fault response remain release holds."
+    },
+    "RT0805BRD0731K2L": {
+      "lcsc": "C865399",
+      "status": "listing_found",
+      "checked_date": "2026-10-29",
+      "source_url": "https://www.lcsc.com/product-detail/C865399.html",
+      "assembly_availability": "snapshot, not allocated",
+      "lifecycle": "unverified",
+      "note": "Exact precision divider or bleed resistor; engineering review separate from procurement."
+    },
+    "0603WAF2204T5E": {
+      "lcsc": "C22938",
+      "status": "listing_found",
+      "checked_date": "2026-10-29",
+      "source_url": "https://www.lcsc.com/product-detail/C22938.html",
+      "assembly_availability": "snapshot, not allocated",
+      "lifecycle": "unverified",
+      "note": "Exact precision divider or bleed resistor; engineering review separate from procurement."
+    }
+  },
+  "candidates": {
+    "BSC117N08NS5": {
+      "lcsc": "C3278730",
+      "replaces": "BSC117N08NS5ATMA1",
+      "status": "candidate_only",
+      "note": "LCSC shorter MPN listing reports 1,370; verify manufacturer ordering suffix before linking to exact BOM"
+    },
+    "0603WAF8660T5E": {
+      "lcsc": "C23123",
+      "status": "out_of_stock_reported",
+      "note": "866R 1% 0603 exact nominal match, but indexed LCSC page reports out of stock. Not selected for R22."
+    },
+    "0603WAF220KT5E": {
+      "lcsc": "C22939",
+      "status": "out_of_stock_reported",
+      "note": "2.2R 1% 0603; indexed LCSC page reports out of stock. Not selected for R20."
+    },
+    "S6B-PH-K-S(LF)(SN)": {
+      "lcsc": "C157920",
+      "status": "candidate_only",
+      "note": "J6 exact family listing; quantity, assembly, drawing and mating harness review required."
+    },
+    "S8B-PH-K-S": {
+      "lcsc": "C20423605",
+      "status": "candidate_only",
+      "note": "J7 family listing; complete suffix, stock, assembly and harness review required."
+    }
+  },
+  "reference_selections": {
+    "R5": {
+      "mpn": "0603WAF220JT5E",
+      "expected_value": "22R",
+      "expected_footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "R6": {
+      "mpn": "0603WAF220JT5E",
+      "expected_value": "22R",
+      "expected_footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "R21": {
+      "mpn": "0603WAF0000T5E",
+      "expected_value": "0R",
+      "expected_footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "R24": {
+      "mpn": "0603WAF2493T5E",
+      "expected_value": "249k",
+      "expected_footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "R25": {
+      "mpn": "0603WAF1822T5E",
+      "expected_value": "18.2k",
+      "expected_footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "R26": {
+      "mpn": "RC0603FR-0746K4L",
+      "expected_value": "46.4k",
+      "expected_footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "R27": {
+      "mpn": "0603WAF1501T5E",
+      "expected_value": "1.5k",
+      "expected_footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "R28": {
+      "mpn": "ERJ3EKF3831V",
+      "expected_value": "3.83k",
+      "expected_footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "R30": {
+      "mpn": "0603WAF499JT5E",
+      "expected_value": "49.9R",
+      "expected_footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "R31": {
+      "mpn": "0603WAF499JT5E",
+      "expected_value": "49.9R",
+      "expected_footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "R46": {
+      "mpn": "0603WAF4702T5E",
+      "expected_value": "47k",
+      "expected_footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "R34": {
+      "mpn": "0603WAF100JT5E",
+      "expected_value": "10R",
+      "expected_footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "R35": {
+      "mpn": "0603WAF100JT5E",
+      "expected_value": "10R",
+      "expected_footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "R38": {
+      "mpn": "0603WAF3300T5E",
+      "expected_value": "330R",
+      "expected_footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "R48": {
+      "mpn": "0603WAF820JT5E",
+      "expected_value": "82R 1%",
+      "expected_footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "R51": {
+      "mpn": "0603WAF8200T5E",
+      "expected_value": "820R",
+      "expected_footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "R53": {
+      "mpn": "0603WAF3922T5E",
+      "expected_value": "39.2k 1%",
+      "expected_footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "C3": {
+      "mpn": "CL21B105KBFNNNE",
+      "expected_value": "1u 50V X7R",
+      "expected_footprint": "Capacitor_SMD:C_0805_2012Metric"
+    },
+    "C4": {
+      "mpn": "CL21B105KBFNNNE",
+      "expected_value": "1u 50V",
+      "expected_footprint": "Capacitor_SMD:C_0805_2012Metric"
+    },
+    "C5": {
+      "mpn": "CL10B105KA8NNNC",
+      "expected_value": "1u 10V",
+      "expected_footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "C6": {
+      "mpn": "CL10B105KA8NNNC",
+      "expected_value": "1u 10V",
+      "expected_footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "C12": {
+      "mpn": "CL10B105KA8NNNC",
+      "expected_value": "1u",
+      "expected_footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "C48": {
+      "mpn": "CL21B105KBFNNNE",
+      "expected_value": "1u 50V",
+      "expected_footprint": "Capacitor_SMD:C_0805_2012Metric"
+    },
+    "C49": {
+      "expected_value": "1u 50V",
+      "expected_footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "mpn": "CL21B105KBFNNNE"
+    },
+    "C9": {
+      "mpn": "CL32B106KBJNNNE",
+      "expected_value": "10u 50V",
+      "expected_footprint": "Capacitor_SMD:C_1210_3225Metric"
+    },
+    "C21": {
+      "mpn": "CL10B103KB8NNNC",
+      "expected_value": "10n 50V",
+      "expected_footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "C47": {
+      "mpn": "CL10B103KB8NNNC",
+      "expected_value": "10n",
+      "expected_footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "C24": {
+      "expected_value": "4.7u 50V X7R",
+      "expected_footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "mpn": "GRM32ER71H475KA88L"
+    },
+    "C25": {
+      "mpn": "GRM1885C1H8R2BA01D",
+      "expected_value": "8.2p 50V C0G",
+      "expected_footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "C26": {
+      "mpn": "CL10B473KB8NNNC",
+      "expected_value": "47n",
+      "expected_footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "C28": {
+      "mpn": "GRM1885C1H151JA01D",
+      "expected_value": "150p",
+      "expected_footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "C29": {
+      "mpn": "CGA3E2C0G1H272JT0Y0N",
+      "expected_value": "2.7n",
+      "expected_footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "R4": {
+      "mpn": "RC2010FK-071KL",
+      "expected_value": "1k 0.5W",
+      "expected_footprint": "Resistor_SMD:R_2010_5025Metric"
+    },
+    "D4": {
+      "mpn": "BAT54WS-7-F",
+      "expected_value": "BAT54WS",
+      "expected_footprint": "Diode_SMD:D_SOD-323"
+    },
+    "D5": {
+      "mpn": "BZT52C5V1-7-F",
+      "expected_value": "5.1V zener",
+      "expected_footprint": "Diode_SMD:D_SOD-123"
+    },
+    "Q5": {
+      "mpn": "2N7002,215",
+      "expected_value": "2N7002",
+      "expected_footprint": "Package_TO_SOT_SMD:SOT-23"
+    },
+    "Q6": {
+      "mpn": "2N7002,215",
+      "expected_value": "2N7002",
+      "expected_footprint": "Package_TO_SOT_SMD:SOT-23"
+    },
+    "J3": {
+      "mpn": "39281043",
+      "expected_value": "MATRIX POWER",
+      "expected_footprint": "Connector_Molex:Molex_Mini-Fit_Jr_5566-04A2_2x02_P4.20mm_Vertical"
+    },
+    "J4": {
+      "mpn": "39281043",
+      "expected_value": "MATRIX POWER",
+      "expected_footprint": "Connector_Molex:Molex_Mini-Fit_Jr_5566-04A2_2x02_P4.20mm_Vertical"
+    },
+    "J5": {
+      "mpn": "S2B-PH-K-S(LF)(SN)",
+      "expected_value": "MATRIX DATA",
+      "expected_footprint": "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
+    },
+    "J6": {
+      "mpn": "S6B-PH-K-S(LF)(SN)",
+      "expected_value": "INMP441",
+      "expected_footprint": "Connector_JST:JST_PH_S6B-PH-K_1x06_P2.00mm_Horizontal"
+    },
+    "J7": {
+      "mpn": "S8B-PH-K-S(LF)(SN)",
+      "expected_value": "PN532 SPI",
+      "expected_footprint": "Connector_JST:JST_PH_S8B-PH-K_1x08_P2.00mm_Horizontal"
+    },
+    "TH1": {
+      "mpn": "CMFA 103F3950",
+      "expected_value": "10k B3950",
+      "expected_footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "R20": {
+      "mpn": "RMC06032.21%N",
+      "expected_value": "2.2R",
+      "expected_footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "R33": {
+      "expected_value": "1mR 1% >=1W",
+      "expected_footprint": "Local:Milliohm_HoJLR2512_1mR",
+      "mpn": "HoJLR2512-3W-1mR-1%"
+    },
+    "R47": {
+      "expected_value": "5mR 1% 3W",
+      "expected_footprint": "Local:Vishay_WSLP2512_5mR",
+      "mpn": "WSLP25125L000FEA"
+    },
+    "J8": {
+      "expected_value": "TTP223 SIDE",
+      "expected_footprint": "Local:HCTL_PM254_1x03_RightAngle",
+      "mpn": "PM254-1-03-W-8.5"
+    },
+    "L1": {
+      "expected_value": "4.7uH >=3A",
+      "expected_footprint": "Local:TDK_SPM6530T",
+      "mpn": "SPM6530T-4R7M"
+    },
+    "C10": {
+      "mpn": "CL21A226MAYNNNE",
+      "expected_value": "22u 25V X5R",
+      "expected_footprint": "Capacitor_SMD:C_0805_2012Metric"
+    },
+    "C11": {
+      "mpn": "CL21A226MAYNNNE",
+      "expected_value": "22u 25V X5R",
+      "expected_footprint": "Capacitor_SMD:C_0805_2012Metric"
+    },
+    "R22": {
+      "mpn": "0603WAF8660T5E",
+      "expected_value": "866R 1%",
+      "expected_footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "Q4": {
+      "mpn": "BSC037N08NS5ATMA1",
+      "expected_value": "BSC037N08NS5",
+      "expected_footprint": "Package_TO_SOT_SMD:TDSON-8-1"
+    },
+    "U4": {
+      "expected_value": "LM5146QRGYTQ1",
+      "expected_footprint": "Local:TI_RGY0020_LM514x_EP1.7x2.7",
+      "mpn": "LM5146QRGYTQ1"
+    },
+    "LDR1": {
+      "expected_value": "GL5528",
+      "expected_footprint": "Local:JCHL_GL5528_P3.4mm",
+      "mpn": "GL5528(10-20)"
+    },
+    "R61": {
+      "mpn": "0603WAF2493T5E",
+      "expected_value": "249k",
+      "expected_footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "C60": {
+      "mpn": "CL10B473KB8NNNC",
+      "expected_value": "47n",
+      "expected_footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "R63": {
+      "mpn": "RC0603FR-07178KL",
+      "expected_value": "178k",
+      "expected_footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "R65": {
+      "mpn": "0603WAD3321T5E",
+      "expected_value": "3.32k",
+      "expected_footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "C27": {
+      "mpn": "CL10B105KA8NNNC",
+      "expected_value": "1u",
+      "expected_footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "R55": {
+      "expected_value": "31.2k 0.1% 25ppm",
+      "expected_footprint": "Resistor_SMD:R_0805_2012Metric",
+      "mpn": "RT0805BRD0731K2L"
+    },
+    "C62": {
+      "expected_value": "1u 50V",
+      "expected_footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "mpn": "CL21B105KBFNNNE"
+    },
+    "C64": {
+      "expected_value": "1u 50V",
+      "expected_footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "mpn": "CL21B105KBFNNNE"
+    },
+    "C65": {
+      "expected_value": "1u 50V",
+      "expected_footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "mpn": "CL21B105KBFNNNE"
+    },
+    "C66": {
+      "expected_value": "1u 50V",
+      "expected_footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "mpn": "CL21B105KBFNNNE"
+    },
+    "C67": {
+      "expected_value": "1u 50V",
+      "expected_footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "mpn": "CL21B105KBFNNNE"
+    },
+    "R67": {
+      "expected_value": "2.2M",
+      "expected_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "mpn": "0603WAF2204T5E"
+    },
+    "R70": {
+      "expected_value": "1k",
+      "expected_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "mpn": "0603WAF1001T5E"
+    }
+  },
+  "inventory_snapshots": {
+    "SOURCING-CANDIDATES-A0-11.json": {
+      "C1850276": {
+        "componentCode": "C1850276",
+        "componentModelEn": "TPS26630RGER",
+        "stockCount": 0,
+        "overseasStockCount": 0,
+        "canPresaleNumber": 0,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C1850276",
+        "checked_utc": "2026-10-28T15:20:14.522512+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;warehouseandcanPresalefieldsreportedseparately;notallocatedandnotPCBWayquote"
+      },
+      "C602037": {
+        "componentCode": "C602037",
+        "componentModelEn": "CL21A226MAYNNNE",
+        "stockCount": 160472,
+        "overseasStockCount": 160472,
+        "canPresaleNumber": 101653,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C602037",
+        "checked_utc": "2026-10-28T15:20:15.139070+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;warehouseandcanPresalefieldsreportedseparately;notallocatedandnotPCBWayquote"
+      },
+      "C2903470": {
+        "componentCode": "C2903470",
+        "componentModelEn": "HoJLR2512-3W-1mR-1%",
+        "stockCount": 182699,
+        "overseasStockCount": 182699,
+        "canPresaleNumber": 179836,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2903470",
+        "checked_utc": "2026-10-28T15:20:15.708132+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;warehouseandcanPresalefieldsreportedseparately;notallocatedandnotPCBWayquote"
+      },
+      "C844913": {
+        "componentCode": "C844913",
+        "componentModelEn": "WSLP25125L000FEA",
+        "stockCount": 300,
+        "overseasStockCount": 300,
+        "canPresaleNumber": 244,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C844913",
+        "checked_utc": "2026-10-28T15:20:16.284030+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;warehouseandcanPresalefieldsreportedseparately;notallocatedandnotPCBWayquote"
+      },
+      "C840612": {
+        "componentCode": "C840612",
+        "componentModelEn": "CRE2512-FZ-R005E-3",
+        "stockCount": 701,
+        "overseasStockCount": 701,
+        "canPresaleNumber": 613,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C840612",
+        "checked_utc": "2026-10-28T15:20:16.858382+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;warehouseandcanPresalefieldsreportedseparately;notallocatedandnotPCBWayquote"
+      },
+      "C76857": {
+        "componentCode": "C76857",
+        "componentModelEn": "SPM6530T-4R7M",
+        "stockCount": 12488,
+        "overseasStockCount": 12488,
+        "canPresaleNumber": 12375,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C76857",
+        "checked_utc": "2026-10-28T15:20:17.437134+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;warehouseandcanPresalefieldsreportedseparately;notallocatedandnotPCBWayquote"
+      },
+      "C269422": {
+        "componentCode": "C269422",
+        "componentModelEn": "RMC06032.21%N",
+        "stockCount": 16458,
+        "overseasStockCount": 16458,
+        "canPresaleNumber": 16022,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C269422",
+        "checked_utc": "2026-10-28T15:20:18.029574+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;warehouseandcanPresalefieldsreportedseparately;notallocatedandnotPCBWayquote"
+      },
+      "C2897385": {
+        "componentCode": "C2897385",
+        "componentModelEn": "PM254-1-03-W-8.5",
+        "stockCount": 19710,
+        "overseasStockCount": 19710,
+        "canPresaleNumber": 18868,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "THT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2897385",
+        "checked_utc": "2026-10-28T15:20:18.617391+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;warehouseandcanPresalefieldsreportedseparately;notallocatedandnotPCBWayquote"
+      },
+      "C403379": {
+        "componentCode": "C403379",
+        "componentModelEn": "ERJ3EKF8660V",
+        "stockCount": 2,
+        "overseasStockCount": 2,
+        "canPresaleNumber": 2,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C403379",
+        "checked_utc": "2026-10-28T15:20:19.209985+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;warehouseandcanPresalefieldsreportedseparately;notallocatedandnotPCBWayquote"
+      },
+      "C23253": {
+        "componentCode": "C23253",
+        "componentModelEn": "0603WAF8200T5E",
+        "stockCount": 836978,
+        "overseasStockCount": 836978,
+        "canPresaleNumber": 754138,
+        "componentLibraryType": "base",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C23253",
+        "checked_utc": "2026-10-28T15:20:19.815219+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;warehouseandcanPresalefieldsreportedseparately;notallocatedandnotPCBWayquote"
+      },
+      "C23182": {
+        "componentCode": "C23182",
+        "componentModelEn": "0603WAF470JT5E",
+        "stockCount": 1674271,
+        "overseasStockCount": 1674271,
+        "canPresaleNumber": 1434760,
+        "componentLibraryType": "base",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C23182",
+        "checked_utc": "2026-10-28T15:20:20.355128+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;warehouseandcanPresalefieldsreportedseparately;notallocatedandnotPCBWayquote"
+      },
+      "C22918": {
+        "componentCode": "C22918",
+        "componentModelEn": "0603WAF2493T5E",
+        "stockCount": 174586,
+        "overseasStockCount": 174586,
+        "canPresaleNumber": 164663,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C22918",
+        "checked_utc": "2026-10-28T15:20:20.953522+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;warehouseandcanPresalefieldsreportedseparately;notallocatedandnotPCBWayquote"
+      },
+      "C23123": {
+        "componentCode": "C23123",
+        "componentModelEn": "0603WAF8660T5E",
+        "stockCount": 3094,
+        "overseasStockCount": 3094,
+        "canPresaleNumber": 3010,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C23123",
+        "checked_utc": "2026-10-28T15:20:21.537502+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;warehouseandcanPresalefieldsreportedseparately;notallocatedandnotPCBWayquote"
+      },
+      "C185308": {
+        "componentCode": "C185308",
+        "componentModelEn": "RC0603FR-07866RL",
+        "stockCount": 12636,
+        "overseasStockCount": 12636,
+        "canPresaleNumber": 12623,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C185308",
+        "checked_utc": "2026-10-28T15:20:22.116822+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;warehouseandcanPresalefieldsreportedseparately;notallocatedandnotPCBWayquote"
+      },
+      "C277696": {
+        "componentCode": "C277696",
+        "componentModelEn": "39012040",
+        "stockCount": 47882,
+        "overseasStockCount": 47882,
+        "canPresaleNumber": 47882,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "THT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C277696",
+        "checked_utc": "2026-10-28T15:20:22.677598+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;warehouseandcanPresalefieldsreportedseparately;notallocatedandnotPCBWayquote"
+      },
+      "C164166": {
+        "componentCode": "C164166",
+        "componentModelEn": "39000038",
+        "stockCount": 671361,
+        "overseasStockCount": 671361,
+        "canPresaleNumber": 671361,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "THT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C164166",
+        "checked_utc": "2026-10-28T15:20:23.217472+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;warehouseandcanPresalefieldsreportedseparately;notallocatedandnotPCBWayquote"
+      },
+      "C500875": {
+        "componentCode": "C500875",
+        "componentModelEn": "39000039",
+        "stockCount": 15734,
+        "overseasStockCount": 15734,
+        "canPresaleNumber": 15734,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "THT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C500875",
+        "checked_utc": "2026-10-28T15:20:23.771838+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;warehouseandcanPresalefieldsreportedseparately;notallocatedandnotPCBWayquote"
+      },
+      "C116742": {
+        "componentCode": "C116742",
+        "componentModelEn": "T520D227M010ATE018",
+        "stockCount": 560,
+        "overseasStockCount": 560,
+        "canPresaleNumber": 536,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C116742",
+        "checked_utc": "2026-10-28T15:20:57.196193+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C124196": {
+        "componentCode": "C124196",
+        "componentModelEn": "BZT52C12-7-F",
+        "stockCount": 22925,
+        "overseasStockCount": 22925,
+        "canPresaleNumber": 22758,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C124196",
+        "checked_utc": "2026-10-28T15:20:57.185189+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C124205": {
+        "componentCode": "C124205",
+        "componentModelEn": "BAT54WS-7-F",
+        "stockCount": 109449,
+        "overseasStockCount": 109449,
+        "canPresaleNumber": 108164,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C124205",
+        "checked_utc": "2026-10-28T15:20:57.147357+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C125627": {
+        "componentCode": "C125627",
+        "componentModelEn": "GL5528",
+        "stockCount": 0,
+        "overseasStockCount": 0,
+        "canPresaleNumber": 0,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "THT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C125627",
+        "checked_utc": "2026-10-28T15:20:57.292133+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C136621": {
+        "componentCode": "C136621",
+        "componentModelEn": "CL21B104KBFNNNE",
+        "stockCount": 711126,
+        "overseasStockCount": 711126,
+        "canPresaleNumber": 696881,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C136621",
+        "checked_utc": "2026-10-28T15:20:57.225363+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C138687": {
+        "componentCode": "C138687",
+        "componentModelEn": "CL32B106KBJNNNE",
+        "stockCount": 82139,
+        "overseasStockCount": 82139,
+        "canPresaleNumber": 36145,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C138687",
+        "checked_utc": "2026-10-28T15:20:57.153423+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C14663": {
+        "componentCode": "C14663",
+        "componentModelEn": "CC0603KRX7R9BB104",
+        "stockCount": 39991372,
+        "overseasStockCount": 39991372,
+        "canPresaleNumber": 28836077,
+        "componentLibraryType": "base",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C14663",
+        "checked_utc": "2026-10-28T15:20:57.695286+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C151588": {
+        "componentCode": "C151588",
+        "componentModelEn": "BZT52C5V1-7-F",
+        "stockCount": 26615,
+        "overseasStockCount": 26615,
+        "canPresaleNumber": 26391,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C151588",
+        "checked_utc": "2026-10-28T15:20:57.716468+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C157915": {
+        "componentCode": "C157915",
+        "componentModelEn": "S8B-PH-K-S(LF)(SN)",
+        "stockCount": 14092,
+        "overseasStockCount": 14092,
+        "canPresaleNumber": 13996,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "THT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C157915",
+        "checked_utc": "2026-10-28T15:20:57.766484+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C157920": {
+        "componentCode": "C157920",
+        "componentModelEn": "S6B-PH-K-S(LF)(SN)",
+        "stockCount": 79032,
+        "overseasStockCount": 79032,
+        "canPresaleNumber": 78425,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "THT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C157920",
+        "checked_utc": "2026-10-28T15:20:57.766484+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C15850": {
+        "componentCode": "C15850",
+        "componentModelEn": "CL21A106KAYNNNE",
+        "stockCount": 8611181,
+        "overseasStockCount": 8611181,
+        "canPresaleNumber": 6816130,
+        "componentLibraryType": "base",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C15850",
+        "checked_utc": "2026-10-28T15:20:57.822259+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C1589": {
+        "componentCode": "C1589",
+        "componentModelEn": "CL10B103KB8NNNC",
+        "stockCount": 2107259,
+        "overseasStockCount": 2107259,
+        "canPresaleNumber": 1974444,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C1589",
+        "checked_utc": "2026-10-28T15:20:57.870345+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C16072": {
+        "componentCode": "C16072",
+        "componentModelEn": "AO4407A",
+        "stockCount": 8805,
+        "overseasStockCount": 8805,
+        "canPresaleNumber": 8650,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C16072",
+        "checked_utc": "2026-10-28T15:20:58.322632+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C1622": {
+        "componentCode": "C1622",
+        "componentModelEn": "CL10B473KB8NNNC",
+        "stockCount": 955011,
+        "overseasStockCount": 955011,
+        "canPresaleNumber": 619371,
+        "componentLibraryType": "base",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C1622",
+        "checked_utc": "2026-10-28T15:20:58.309239+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C162252": {
+        "componentCode": "C162252",
+        "componentModelEn": "GRM1885C1H8R2BA01D",
+        "stockCount": 8564,
+        "overseasStockCount": 8564,
+        "canPresaleNumber": 8534,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C162252",
+        "checked_utc": "2026-10-28T15:20:58.333947+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C165747": {
+        "componentCode": "C165747",
+        "componentModelEn": "RC0603FR-0746K4L",
+        "stockCount": 79457,
+        "overseasStockCount": 79457,
+        "canPresaleNumber": 79211,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C165747",
+        "checked_utc": "2026-10-28T15:20:58.349190+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C173752": {
+        "componentCode": "C173752",
+        "componentModelEn": "S2B-PH-K-S(LF)(SN)",
+        "stockCount": 200067,
+        "overseasStockCount": 200067,
+        "canPresaleNumber": 199156,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "THT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C173752",
+        "checked_utc": "2026-10-28T15:20:58.404849+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C178995": {
+        "componentCode": "C178995",
+        "componentModelEn": "0453010.MR",
+        "stockCount": 750,
+        "overseasStockCount": 750,
+        "canPresaleNumber": 736,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C178995",
+        "checked_utc": "2026-10-28T15:20:58.494119+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C19268665": {
+        "componentCode": "C19268665",
+        "componentModelEn": "CYA1265-3.3UH",
+        "stockCount": 19434,
+        "overseasStockCount": 19434,
+        "canPresaleNumber": 18917,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C19268665",
+        "checked_utc": "2026-10-28T15:20:58.874817+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C1974707": {
+        "componentCode": "C1974707",
+        "componentModelEn": "ESDA25P35-1U1M",
+        "stockCount": 8984,
+        "overseasStockCount": 8984,
+        "canPresaleNumber": 8289,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C1974707",
+        "checked_utc": "2026-10-28T15:20:58.947419+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C20607218": {
+        "componentCode": "C20607218",
+        "componentModelEn": "TPS259830LNRGER",
+        "stockCount": 3411,
+        "overseasStockCount": 3411,
+        "canPresaleNumber": 3199,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C20607218",
+        "checked_utc": "2026-10-28T15:20:58.870949+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C21189": {
+        "componentCode": "C21189",
+        "componentModelEn": "0603WAF0000T5E",
+        "stockCount": 21431627,
+        "overseasStockCount": 21431627,
+        "canPresaleNumber": 18997589,
+        "componentLibraryType": "base",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C21189",
+        "checked_utc": "2026-10-28T15:20:58.964840+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C21190": {
+        "componentCode": "C21190",
+        "componentModelEn": "0603WAF1001T5E",
+        "stockCount": 32909017,
+        "overseasStockCount": 32909017,
+        "canPresaleNumber": 26208074,
+        "componentLibraryType": "base",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C21190",
+        "checked_utc": "2026-10-28T15:20:59.033624+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C22775": {
+        "componentCode": "C22775",
+        "componentModelEn": "0603WAF1000T5E",
+        "stockCount": 10117897,
+        "overseasStockCount": 10117897,
+        "canPresaleNumber": 7899203,
+        "componentLibraryType": "base",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C22775",
+        "checked_utc": "2026-10-28T15:20:59.097725+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C22843": {
+        "componentCode": "C22843",
+        "componentModelEn": "0603WAF1501T5E",
+        "stockCount": 3746054,
+        "overseasStockCount": 3746054,
+        "canPresaleNumber": 3368418,
+        "componentLibraryType": "base",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C22843",
+        "checked_utc": "2026-10-28T15:20:59.474864+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C22859": {
+        "componentCode": "C22859",
+        "componentModelEn": "0603WAF100JT5E",
+        "stockCount": 6685549,
+        "overseasStockCount": 6685549,
+        "canPresaleNumber": 5429075,
+        "componentLibraryType": "base",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C22859",
+        "checked_utc": "2026-10-28T15:20:59.431481+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C22892": {
+        "componentCode": "C22892",
+        "componentModelEn": "0603WAF1822T5E",
+        "stockCount": 133376,
+        "overseasStockCount": 133376,
+        "canPresaleNumber": 125797,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C22892",
+        "checked_utc": "2026-10-28T15:20:59.538066+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C22897": {
+        "componentCode": "C22897",
+        "componentModelEn": "0603WAF1912T5E",
+        "stockCount": 35010,
+        "overseasStockCount": 35010,
+        "canPresaleNumber": 21160,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C22897",
+        "checked_utc": "2026-10-28T15:20:59.516907+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C22962": {
+        "componentCode": "C22962",
+        "componentModelEn": "0603WAF2200T5E",
+        "stockCount": 3148674,
+        "overseasStockCount": 3148674,
+        "canPresaleNumber": 2735835,
+        "componentLibraryType": "base",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C22962",
+        "checked_utc": "2026-10-28T15:20:59.616964+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C23037": {
+        "componentCode": "C23037",
+        "componentModelEn": "0603WAF3922T5E",
+        "stockCount": 23385,
+        "overseasStockCount": 23385,
+        "canPresaleNumber": 23101,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C23037",
+        "checked_utc": "2026-10-28T15:20:59.672681+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C23138": {
+        "componentCode": "C23138",
+        "componentModelEn": "0603WAF3300T5E",
+        "stockCount": 3589285,
+        "overseasStockCount": 3589285,
+        "canPresaleNumber": 3011323,
+        "componentLibraryType": "base",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C23138",
+        "checked_utc": "2026-10-28T15:21:00.006126+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C23162": {
+        "componentCode": "C23162",
+        "componentModelEn": "0603WAF4701T5E",
+        "stockCount": 16239626,
+        "overseasStockCount": 16239626,
+        "canPresaleNumber": 12969733,
+        "componentLibraryType": "base",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C23162",
+        "checked_utc": "2026-10-28T15:21:00.070465+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C23179": {
+        "componentCode": "C23179",
+        "componentModelEn": "0603WAF4700T5E",
+        "stockCount": 4765446,
+        "overseasStockCount": 4765446,
+        "canPresaleNumber": 4073585,
+        "componentLibraryType": "base",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C23179",
+        "checked_utc": "2026-10-28T15:21:00.326433+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C23185": {
+        "componentCode": "C23185",
+        "componentModelEn": "0603WAF499JT5E",
+        "stockCount": 1525357,
+        "overseasStockCount": 1525357,
+        "canPresaleNumber": 1258239,
+        "componentLibraryType": "base",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C23185",
+        "checked_utc": "2026-10-28T15:21:00.337882+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C23255": {
+        "componentCode": "C23255",
+        "componentModelEn": "0603WAF820JT5E",
+        "stockCount": 407962,
+        "overseasStockCount": 407962,
+        "canPresaleNumber": 370049,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C23255",
+        "checked_utc": "2026-10-28T15:21:00.319142+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C23345": {
+        "componentCode": "C23345",
+        "componentModelEn": "0603WAF220JT5E",
+        "stockCount": 6897293,
+        "overseasStockCount": 6897293,
+        "canPresaleNumber": 5944366,
+        "componentLibraryType": "base",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C23345",
+        "checked_utc": "2026-10-28T15:21:00.316679+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C25803": {
+        "componentCode": "C25803",
+        "componentModelEn": "0603WAF1003T5E",
+        "stockCount": 17340628,
+        "overseasStockCount": 17340628,
+        "canPresaleNumber": 15009619,
+        "componentLibraryType": "base",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C25803",
+        "checked_utc": "2026-10-28T15:21:00.594437+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C25804": {
+        "componentCode": "C25804",
+        "componentModelEn": "0603WAF1002T5E",
+        "stockCount": 38093371,
+        "overseasStockCount": 38093371,
+        "canPresaleNumber": 27840018,
+        "componentLibraryType": "base",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C25804",
+        "checked_utc": "2026-10-28T15:21:00.702589+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C25819": {
+        "componentCode": "C25819",
+        "componentModelEn": "0603WAF4702T5E",
+        "stockCount": 3299690,
+        "overseasStockCount": 3299690,
+        "canPresaleNumber": 2604470,
+        "componentLibraryType": "base",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C25819",
+        "checked_utc": "2026-10-28T15:21:00.914407+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C2678061": {
+        "componentCode": "C2678061",
+        "componentModelEn": "STUSB4500QTR",
+        "stockCount": 4811,
+        "overseasStockCount": 4811,
+        "canPresaleNumber": 4631,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2678061",
+        "checked_utc": "2026-10-28T15:21:01.008531+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C28323": {
+        "componentCode": "C28323",
+        "componentModelEn": "CL21B105KBFNNNE",
+        "stockCount": 1705000,
+        "overseasStockCount": 1705000,
+        "canPresaleNumber": 781553,
+        "componentLibraryType": "base",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C28323",
+        "checked_utc": "2026-10-28T15:21:00.907864+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C2886898": {
+        "componentCode": "C2886898",
+        "componentModelEn": "TL3342F160QG",
+        "stockCount": 390,
+        "overseasStockCount": 390,
+        "canPresaleNumber": 220,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2886898",
+        "checked_utc": "2026-10-28T15:21:00.922589+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C2889049": {
+        "componentCode": "C2889049",
+        "componentModelEn": "CMFA 103F3950",
+        "stockCount": 86166,
+        "overseasStockCount": 86166,
+        "canPresaleNumber": 85619,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2889049",
+        "checked_utc": "2026-10-28T15:21:01.181507+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C2913202": {
+        "componentCode": "C2913202",
+        "componentModelEn": "ESP32-S3-WROOM-1-N16R8",
+        "stockCount": 38647,
+        "overseasStockCount": 38647,
+        "canPresaleNumber": 34718,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2913202",
+        "checked_utc": "2026-10-28T15:21:01.312420+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C293502": {
+        "componentCode": "C293502",
+        "componentModelEn": "39281043",
+        "stockCount": 27351,
+        "overseasStockCount": 27351,
+        "canPresaleNumber": 26481,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "THT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C293502",
+        "checked_utc": "2026-10-28T15:21:01.458519+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C29936": {
+        "componentCode": "C29936",
+        "componentModelEn": "CL10B105KA8NNNC",
+        "stockCount": 816533,
+        "overseasStockCount": 816533,
+        "canPresaleNumber": 658443,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C29936",
+        "checked_utc": "2026-10-28T15:21:01.518720+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C315877": {
+        "componentCode": "C315877",
+        "componentModelEn": "0456025.ER",
+        "stockCount": 2446,
+        "overseasStockCount": 2446,
+        "canPresaleNumber": 2438,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C315877",
+        "checked_utc": "2026-10-28T15:21:01.529601+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C31850": {
+        "componentCode": "C31850",
+        "componentModelEn": "0603WAF2202T5E",
+        "stockCount": 3027399,
+        "overseasStockCount": 3027399,
+        "canPresaleNumber": 2716160,
+        "componentLibraryType": "base",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C31850",
+        "checked_utc": "2026-10-28T15:21:01.557042+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C3197885": {
+        "componentCode": "C3197885",
+        "componentModelEn": "DX07S016JA1R1500",
+        "stockCount": 3182,
+        "overseasStockCount": 3182,
+        "canPresaleNumber": 3121,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C3197885",
+        "checked_utc": "2026-10-28T15:21:01.772461+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C33002": {
+        "componentCode": "C33002",
+        "componentModelEn": "TPS3700DDCR",
+        "stockCount": 9566,
+        "overseasStockCount": 9566,
+        "canPresaleNumber": 9281,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C33002",
+        "checked_utc": "2026-10-28T15:21:01.941332+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C403194": {
+        "componentCode": "C403194",
+        "componentModelEn": "ERJ3EKF3831V",
+        "stockCount": 4743,
+        "overseasStockCount": 4743,
+        "canPresaleNumber": 4731,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C403194",
+        "checked_utc": "2026-10-28T15:21:02.042981+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C45783": {
+        "componentCode": "C45783",
+        "componentModelEn": "CL21A226MAQNNNE",
+        "stockCount": 3970641,
+        "overseasStockCount": 3970641,
+        "canPresaleNumber": 3025321,
+        "componentLibraryType": "base",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C45783",
+        "checked_utc": "2026-10-28T15:21:02.103267+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C485912": {
+        "componentCode": "C485912",
+        "componentModelEn": "LM5145RGYR",
+        "stockCount": 0,
+        "overseasStockCount": 0,
+        "canPresaleNumber": 0,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C485912",
+        "checked_utc": "2026-10-28T15:21:02.053281+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C49851": {
+        "componentCode": "C49851",
+        "componentModelEn": "INA226AIDGSR",
+        "stockCount": 46776,
+        "overseasStockCount": 46776,
+        "canPresaleNumber": 43404,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C49851",
+        "checked_utc": "2026-10-28T15:21:02.157327+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C5797611": {
+        "componentCode": "C5797611",
+        "componentModelEn": "TLV803EA29VDBZR",
+        "stockCount": 223,
+        "overseasStockCount": 223,
+        "canPresaleNumber": 223,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C5797611",
+        "checked_utc": "2026-10-28T15:21:02.354096+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C6516247": {
+        "componentCode": "C6516247",
+        "componentModelEn": "BSC037N08NS5ATMA1",
+        "stockCount": 0,
+        "overseasStockCount": 0,
+        "canPresaleNumber": 0,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C6516247",
+        "checked_utc": "2026-10-28T15:21:02.475451+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C65189": {
+        "componentCode": "C65189",
+        "componentModelEn": "2N7002,215",
+        "stockCount": 648118,
+        "overseasStockCount": 648118,
+        "canPresaleNumber": 645221,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C65189",
+        "checked_utc": "2026-10-28T15:21:02.695982+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C694497": {
+        "componentCode": "C694497",
+        "componentModelEn": "CGA3E2C0G1H272JT0Y0N",
+        "stockCount": 581,
+        "overseasStockCount": 581,
+        "canPresaleNumber": 0,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C694497",
+        "checked_utc": "2026-10-28T15:21:02.639533+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C705720": {
+        "componentCode": "C705720",
+        "componentModelEn": "RT0603BRD07120KL",
+        "stockCount": 136384,
+        "overseasStockCount": 136384,
+        "canPresaleNumber": 130374,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C705720",
+        "checked_utc": "2026-10-28T15:21:02.680975+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C723477": {
+        "componentCode": "C723477",
+        "componentModelEn": "RC2010FK-071KL",
+        "stockCount": 2647,
+        "overseasStockCount": 2647,
+        "canPresaleNumber": 2566,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C723477",
+        "checked_utc": "2026-10-28T15:21:02.769908+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C7666": {
+        "componentCode": "C7666",
+        "componentModelEn": "SN74LVC1G08DBVR",
+        "stockCount": 224821,
+        "overseasStockCount": 224821,
+        "canPresaleNumber": 224722,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C7666",
+        "checked_utc": "2026-10-28T15:21:02.925963+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C77183": {
+        "componentCode": "C77183",
+        "componentModelEn": "GRM188R61C225KE15D",
+        "stockCount": 11626,
+        "overseasStockCount": 11626,
+        "canPresaleNumber": 10416,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C77183",
+        "checked_utc": "2026-10-28T15:21:03.106176+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C780769": {
+        "componentCode": "C780769",
+        "componentModelEn": "AP63203WU-7",
+        "stockCount": 5090,
+        "overseasStockCount": 5090,
+        "canPresaleNumber": 1838,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C780769",
+        "checked_utc": "2026-10-28T15:21:03.217726+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C7843": {
+        "componentCode": "C7843",
+        "componentModelEn": "SN74LVC1T45DBVR",
+        "stockCount": 270515,
+        "overseasStockCount": 270515,
+        "canPresaleNumber": 268275,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C7843",
+        "checked_utc": "2026-10-28T15:21:03.246835+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C840104": {
+        "componentCode": "C840104",
+        "componentModelEn": "SN74LVC1G74DCTR",
+        "stockCount": 863,
+        "overseasStockCount": 863,
+        "canPresaleNumber": 799,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C840104",
+        "checked_utc": "2026-10-28T15:21:03.255414+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C84494": {
+        "componentCode": "C84494",
+        "componentModelEn": "GRM32ER71A476KE15L",
+        "stockCount": 5117,
+        "overseasStockCount": 5117,
+        "canPresaleNumber": 0,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C84494",
+        "checked_utc": "2026-10-28T15:21:03.390672+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C85975": {
+        "componentCode": "C85975",
+        "componentModelEn": "GRM1885C1H151JA01D",
+        "stockCount": 0,
+        "overseasStockCount": 0,
+        "canPresaleNumber": 0,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C85975",
+        "checked_utc": "2026-10-28T15:21:03.511236+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C86052": {
+        "componentCode": "C86052",
+        "componentModelEn": "GRM32ER71H475KA88L",
+        "stockCount": 48884,
+        "overseasStockCount": 48884,
+        "canPresaleNumber": 43841,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C86052",
+        "checked_utc": "2026-10-28T15:21:03.689794+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C95204": {
+        "componentCode": "C95204",
+        "componentModelEn": "RT0603BRD0710KL",
+        "stockCount": 1886435,
+        "overseasStockCount": 1886435,
+        "canPresaleNumber": 1135598,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C95204",
+        "checked_utc": "2026-10-28T15:21:03.844647+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C97502": {
+        "componentCode": "C97502",
+        "componentModelEn": "TPD2EUSB30DRTR",
+        "stockCount": 15134,
+        "overseasStockCount": 15134,
+        "canPresaleNumber": 8304,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C97502",
+        "checked_utc": "2026-10-28T15:21:03.850190+00:00",
+        "interpretation": "JLCpubliccatalogsnapshot;notallocated;notPCBWayquote"
+      },
+      "C194555": {
+        "componentCode": "C194555",
+        "componentModelEn": "BSC037N08NS5",
+        "stockCount": 7066,
+        "overseasStockCount": 7066,
+        "canPresaleNumber": 6920,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C194555",
+        "checked_utc": "2026-10-28T15:22:38.822176+00:00",
+        "interpretation": "JLC assembly catalog only; distinct from retail"
+      },
+      "C2650259": {
+        "componentCode": "C2650259",
+        "componentModelEn": "LM5145RGYT",
+        "stockCount": 0,
+        "overseasStockCount": 0,
+        "canPresaleNumber": 0,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2650259",
+        "checked_utc": "2026-10-28T15:22:39.381644+00:00",
+        "interpretation": "JLC assembly catalog only; distinct from retail"
+      }
+    },
+    "PROCUREMENT-ALTERNATIVES-A0-11.json": {
+      "C2876733": {
+        "componentCode": "C2876733",
+        "componentModelEn": "LM5146QRGYTQ1",
+        "stockCount": 309,
+        "overseasStockCount": 309,
+        "canPresaleNumber": 174,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2876733",
+        "checked_utc": "2026-10-28T15:27:54.334078+00:00",
+        "interpretation": "JLCcatalogsnapshotseparatefromretailandPCBWayquote;notallocated"
+      },
+      "C3188679": {
+        "componentCode": "C3188679",
+        "componentModelEn": "LM5146RGYR",
+        "stockCount": 0,
+        "overseasStockCount": 0,
+        "canPresaleNumber": 0,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C3188679",
+        "checked_utc": "2026-10-28T15:27:55.376626+00:00",
+        "interpretation": "JLCcatalogsnapshotseparatefromretailandPCBWayquote;notallocated"
+      },
+      "C3188678": {
+        "componentCode": "C3188678",
+        "componentModelEn": "LM5145QRGYRQ1",
+        "stockCount": 14,
+        "overseasStockCount": 14,
+        "canPresaleNumber": 11,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C3188678",
+        "checked_utc": "2026-10-28T15:27:55.923837+00:00",
+        "interpretation": "JLCcatalogsnapshotseparatefromretailandPCBWayquote;notallocated"
+      },
+      "C1850329": {
+        "componentCode": "C1850329",
+        "componentModelEn": "LM5146QRGYRQ1",
+        "stockCount": 60,
+        "overseasStockCount": 60,
+        "canPresaleNumber": 20,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "SMT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C1850329",
+        "checked_utc": "2026-10-28T15:27:56.527002+00:00",
+        "interpretation": "JLCcatalogsnapshotseparatefromretailandPCBWayquote;notallocated"
+      },
+      "C10081": {
+        "componentCode": "C10081",
+        "componentModelEn": "GL5528(10-20)",
+        "stockCount": 23904,
+        "overseasStockCount": 23904,
+        "canPresaleNumber": 23725,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "THT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C10081",
+        "checked_utc": "2026-10-28T15:27:57.062314+00:00",
+        "interpretation": "JLCcatalogsnapshotseparatefromretailandPCBWayquote;notallocated"
+      },
+      "C520869": {
+        "componentCode": "C520869",
+        "componentModelEn": "GL5528(10-20)",
+        "stockCount": 0,
+        "overseasStockCount": 0,
+        "canPresaleNumber": 0,
+        "componentLibraryType": "expand",
+        "assemblyProcess": "THT",
+        "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C520869",
+        "checked_utc": "2026-10-28T15:27:57.596199+00:00",
+        "interpretation": "JLCcatalogsnapshotseparatefromretailandPCBWayquote;notallocated"
+      }
+    }
+  }
+}

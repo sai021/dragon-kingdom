@@ -1,0 +1,22 @@
+[
+  {
+    "file": "manufacturing\\antenna-clearance-candidate-2026-11-11\\gerbers\\DragonV1SuperSimple-F_Cu.gtl",
+    "sha256": "db83b36f5a699cb4663422bb387dd9bd6a36b2bad683be9ea7f6f1b931fdc37f",
+    "parsed_objects": 305,
+    "parsed_primitives": 825,
+    "intersection_empty": true,
+    "intersection_area_mm2": 0.0,
+    "minimum_copper_gap_mm": 0.03142135623730334,
+    "passes_1um_conservative_contact_check": true
+  },
+  {
+    "file": "manufacturing\\antenna-clearance-candidate-2026-11-11\\gerbers\\DragonV1SuperSimple-B_Cu.gbl",
+    "sha256": "ffeb0316e35d85cf2e58796350d400d67e9ead8f5cdd74c131854b2716978ffe",
+    "parsed_objects": 122,
+    "parsed_primitives": 162,
+    "intersection_empty": true,
+    "intersection_area_mm2": 0.0,
+    "minimum_copper_gap_mm": 0.0031370849898418973,
+    "passes_1um_conservative_contact_check": true
+  }
+]

@@ -1,0 +1,56 @@
+JLCPCB production CAM review - 27 November 2026
+
+Outcome: clarification required before unconditional production-file approval.
+No input, PCB, schematic, manufacturing source or supplier files were edited.
+
+Input: Gerbers-and-Drill-12-Nov_Y11.zip supplied by customer.
+Reviewed production layers: ok/tl, bl, ts, bs, drl, ko and vcut.
+Archived source: all 11 files in yg match manufacturing/assembly-reviewed-2026-11-12/gerbers byte-for-byte (SHA-256).
+
+PANEL
+Five columns by two rows, unrotated, single board 38.5 x 40 mm.
+Panel envelope approximately 192.5 x 90 mm with 5 mm top/bottom rails.
+Board pitch is 38.5 x 40 mm: no routed gap between boards. V-cut layer supplied.
+Tooling/fiducial features were added to the rails.
+
+COPPER AND CONNECTIVITY
+Gerbonara parses actual CAM copper, Shapely evaluates dark/clear polarity geometry.
+All 10 front antenna rectangles have zero copper intersection. Minimum gap approximately 0.02388 mm.
+All 10 back antenna rectangles have a tiny triangular copper intrusion at the top-right corner in top-view orientation.
+First lower-left board: triangle vertices (22.88378014,26.95), (22.89,26.95), (22.89,26.94378014), millimetres in panel Gerber coordinates.
+Axis intrusion approximately 0.00622 mm; area 0.00001934 mm2. Other copies differ only by coordinate rounding.
+Original single-board back Gerber has only 0.003137 mm clearance at this corner.
+This is consistent with manufacturing etch compensation, but the cause and finished result have not been confirmed by JLCPCB.
+This is NOT evidence of an electrical short or a demonstrated RF problem. It does fail the customer's strict zero-copper-inside-rectangle CAM criterion.
+Ask CAM engineering whether this is pre-etch compensation and require the final copper to preserve the original exact antenna rectangle: KiCad X95.30..107.94, Y78.60..87.20 mm.
+Equivalent lower-left panel copy: X10.25..22.89, Y18.35..26.95 mm; repeat +38.5 X and +40 Y.
+
+Compared polygon geometry is not byte-identical: board-edge copper is set back and pads/traces have small CAM changes. Large-area differences are predominantly perimeter setbacks. No assertion of unchanged geometry is made.
+Connectivity check: parsed copper islands, joined through original plated pads/vias, labelled with saved KiCad pad nets. No absent pad-centre copper, split named nets or mixed named-net islands in any of 10 boards; 26 GND pads connected per board.
+The current native board is used for net names/pad positions; the 12 November archived Gerbers are used for source geometry. Native board placement/copper was previously preserved in the later silkscreen revision.
+This is an independent Gerber connectivity check, not a new native DRC or ERC run and not a complete manufacturing-tolerance or annular-ring certification. Native schematic/ERC and PCB/DRC are not applicable to this CAM-only package.
+
+DRILL COMPARISON
+67 source holes/slots per board; all 670 locations and slot endpoints found within 0.001 mm location / 0.002 mm summed endpoint tolerance.
+Source -> CAM nominal tool geometry (mm):
+0.30 -> 0.30 via; 0.35 -> 0.35001 via.
+0.85 -> 1.00; 0.95 -> 1.10; 1.00 -> 1.15001; 1.70 -> 1.85001 plated component holes.
+0.60 USB slot -> 0.75100, same slot endpoints.
+0.65 -> 0.70 and 2.95 -> 2.99999 non-plated holes.
+These are CAM tool sizes, not confirmed finished-hole sizes. Plated +0.15 mm changes are consistent with drill/plating compensation; ask factory to preserve required finished fits. Non-plated changes are real nominal +0.05 mm enlargement.
+
+MASK / VISUAL REVIEW
+All original mask openings remain covered by production mask openings within 0.002 mm. Production adds/enlarges openings; it is not identical to source.
+Actual front/back CAM copper rendered and visually reviewed, both individual-board and panel views. Yellow outline marks the exact antenna rectangle; drilling is not subtracted from copper previews.
+Solder-paste/stencil and final assembly placement data are not supplied as processed production layers here. This package cannot certify selected parts, C1 polarity, J3 orientation, or the factory's final assembly process.
+
+ASSEMBLY / DEPANELING QUESTION
+The zero-gap V-score layout must be accepted by the assembly team with actual overhanging J3 right-angle pins (left edge) and J1 USB body (bottom edge). The supplied placement preview visibly shows those overhangs; their physical vertical clearance and cutter access are not established by bare-board Gerbers.
+Do not assume a proven collision, but ask how the populated panels will be assembled and separated safely without damage, while retaining requested unseparated delivery. This panel-specific issue was not resolved by the earlier single-board visual review.
+
+EXISTING LIMITS
+The intentional 12 November artwork retains misleading C3:FLIP silk; fit the actual module by its 5V/GND/3V3 markings. No silkscreen change requested.
+Shared unisolated +5V, actual matrix data threshold, module fit, high-current voltage-drop/thermal behavior remain physical-validation matters.
+No hardware operated. Never connect laptop USB and external/main power simultaneously.
+
+Evidence: results.json, connectivity.json, drill-comparison.json; tl-panel.png, bl-panel.png, tl-board.png, bl-board.png.

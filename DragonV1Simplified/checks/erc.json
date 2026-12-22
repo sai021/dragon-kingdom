@@ -1,0 +1,52 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-08T00:54:30",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/c94ddeea-cbce-5a5c-a2f4-74bd82c1f528",
+            "violations": []
+        },
+        {
+            "path": "/01-power-usb/",
+            "uuid_path": "/c94ddeea-cbce-5a5c-a2f4-74bd82c1f528/6ad8c9ee-590f-5007-92cd-585580954230",
+            "violations": []
+        },
+        {
+            "path": "/02-controller/",
+            "uuid_path": "/c94ddeea-cbce-5a5c-a2f4-74bd82c1f528/b364ed5f-4afc-5816-a09e-7f97d142c6cd",
+            "violations": []
+        },
+        {
+            "path": "/03-peripherals/",
+            "uuid_path": "/c94ddeea-cbce-5a5c-a2f4-74bd82c1f528/21f7c0be-6053-53a2-b0d4-600425058ea2",
+            "violations": []
+        }
+    ],
+    "source": "DragonV1Simplified.kicad_sch"
+}

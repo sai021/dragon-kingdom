@@ -1,0 +1,14 @@
+[
+  {
+    "layer": "F.Cu",
+    "holes": 0,
+    "rule_area": false,
+    "antenna_center_contains_copper": true
+  },
+  {
+    "layer": "B.Cu",
+    "holes": 0,
+    "rule_area": false,
+    "antenna_center_contains_copper": true
+  }
+]

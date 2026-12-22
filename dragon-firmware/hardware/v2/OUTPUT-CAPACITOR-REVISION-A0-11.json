@@ -1,0 +1,193 @@
+{
+  "review": "A0-11",
+  "date": "2026-10-29",
+  "status": "recommended_component_revision_no_CAD_edit_no_signoff",
+  "raw_fault_target_V": 26,
+  "led_isolation_still_required": true,
+  "ceramic_bank": {
+    "refs": [
+      "C31",
+      "C32",
+      "C33",
+      "C34",
+      "C35",
+      "C36",
+      "C37"
+    ],
+    "quantity": 7,
+    "mpn": "CL32B106KBJNNNE",
+    "lcsc": "C138687",
+    "manufacturer": "Samsung Electro-Mechanics",
+    "voltage_rating_V": 50,
+    "nominal_each_F": 1e-05,
+    "initial_tolerance_fraction": 0.1,
+    "dielectric": "X7R",
+    "package": "1210",
+    "lifecycle": "Mass Production on primary page",
+    "source": "https://product.samsungsem.com/mlcc/CL32B106KBJNNN.do",
+    "bias_curve_condition": {
+      "temperature_C": 25,
+      "frequency_Hz": 1000,
+      "excitation_Vrms": 1
+    },
+    "typical_each_F_at4_8V": 9.44301480100141e-06,
+    "typical_bank_F_at4_8V": 6.610110360700988e-05,
+    "guaranteed_combined_bias_temp_aging_bound_F": null,
+    "footprint": "Capacitor_SMD:C_1210_3225Metric; existing C9 land reuse"
+  },
+  "hybrid_bank": {
+    "refs": [
+      "C38",
+      "C57"
+    ],
+    "quantity": 2,
+    "mpn": "EEHZK1V221UP",
+    "lcsc": "C454287",
+    "manufacturer": "Panasonic",
+    "rated_voltage_V": 35,
+    "nominal_each_F": 0.00022,
+    "nominal_bank_F": 0.00044,
+    "initial_tolerance_fraction": 0.2,
+    "initial_bank_F": [
+      0.000352,
+      0.000528
+    ],
+    "endurance_cap_change_relative_initial_fraction": 0.3,
+    "initial_plus_endurance_bank_F": [
+      0.0002464,
+      0.0006864
+    ],
+    "endurance_conditions": "4000h125C ratedripple without exceedingratedvoltage; recoveryconditionsasmanufacturer",
+    "ESR_initial_each_max_Ohm_at20C_100kHz": 0.027,
+    "ESR_initial_bank_max_Ohm_at20C_100kHz_ASSUMED_parallel": 0.0135,
+    "ESR_endurance_each_max_Ohm_at20C_100kHz": 0.054,
+    "ESR_endurance_bank_max_Ohm_at20C_100kHz_ASSUMED_parallel": 0.027,
+    "ESR_endurance_each_max_Ohm_at_minus40C_100kHz": 0.4,
+    "ESR_endurance_bank_max_Ohm_at_minus40C_100kHz_ASSUMED_parallel": 0.2,
+    "ESR_any_temperature_guaranteed_max_Ohm": null,
+    "rated_ripple_each_Arms_at125C_100kHz": 2,
+    "aggregate_ripple_rating_Arms_ASSUMED_equal_sharing": 4,
+    "height_max_mm": 10.5,
+    "base_mm": [
+      8.3,
+      8.3
+    ],
+    "base_tolerance_mm": 0.2,
+    "body_diameter_mm": 8,
+    "standard_land": {
+      "pad1_positive_net": "LED_5V_RAW",
+      "pad2_negative_net": "GND",
+      "horizontal_pad_size_mm": [
+        4,
+        2
+      ],
+      "horizontal_pad_centers_mm": [
+        [
+          -3.55,
+          0
+        ],
+        [
+          3.55,
+          0
+        ]
+      ],
+      "inner_gap_mm": 3.1,
+      "outer_span_mm": 11.1,
+      "negative_mark": "black can stripe",
+      "courtyard": "derive from11.1mmcopper span and8.5mmbasemax pluschosenassemblymargin; not8.3mmonly"
+    },
+    "source": "https://industrial.panasonic.com/cdbs/www-data/pdf/RDD0000/RDD0000C1248.pdf",
+    "land_source": "https://industrial.panasonic.com/cdbs/www-data/pdf/RDD0000/DMD0000COL4.pdf",
+    "lifecycle": "Current Panasonic product catalogue; no explicit MassProduction lifecycle field retrieved",
+    "typical_frequency_curve_each_ESR_Ohm": {
+      "100000": 0.018878237245870125,
+      "215517.241379": 0.017230902221349147
+    },
+    "temperature_ESR_curve_note": "Separate TESR graph frequency unspecified. Do not call it100kHz or merge with frequencycurve."
+  },
+  "typical_total_F_at4_8V_with_nominal_bulk": 0.0005061011036070099,
+  "loop_screen_required_cases": {
+    "polymer_bank_F": [
+      0.0002464,
+      0.000352,
+      0.00044,
+      0.000528,
+      0.0006864
+    ],
+    "polymer_bank_ESR_Ohm": [
+      0.009439118622935063,
+      0.0135,
+      0.027,
+      0.2
+    ],
+    "ESR_case_note": "0.009439118622935 is one half of manufacturer typical100kHz frequencycurve percan; other three are specified100kHz initial/endurance limits. None is a global frequency or alltemperature bound. Separate TESR temperaturegraph measurementfrequency not identified.",
+    "ceramic_effective_F_nominal_curve": 6.610110360700988e-05,
+    "ceramic_scaled_curve_F_engineering_sensitivity_only": [
+      5.949099324630889e-05,
+      7.271121396771087e-05
+    ],
+    "minimum_phase_margin_guaranteed": null
+  },
+  "ripple_division": {
+    "model": "200harmonics asymmetric triangular CCM; lumpedcapacitors,2mOhmceramicbankESRASSUMED,noESL/noPCBparasitics; noqualification",
+    "cases": [
+      {
+        "Cpoly_F": 0.00044,
+        "ESRpolybank_Ohm": 0.0135,
+        "total_ripple_Arms": 2.7611776064127436,
+        "polybank_Arms": 1.48440102112642,
+        "each_poly_Arms_ASSUMED_equal": 0.74220051056321,
+        "ceramic_bank_Arms": 1.9236582448017718
+      },
+      {
+        "Cpoly_F": 0.00044,
+        "ESRpolybank_Ohm": 0.008181,
+        "total_ripple_Arms": 2.7611776064127436,
+        "polybank_Arms": 1.8384097541749522,
+        "each_poly_Arms_ASSUMED_equal": 0.9192048770874761,
+        "ceramic_bank_Arms": 1.489477730901084
+      },
+      {
+        "Cpoly_F": 0.0002464,
+        "ESRpolybank_Ohm": 0.027,
+        "total_ripple_Arms": 2.7611776064127436,
+        "polybank_Arms": 0.9208937828386295,
+        "each_poly_Arms_ASSUMED_equal": 0.4604468914193148,
+        "ceramic_bank_Arms": 2.350967534288476
+      },
+      {
+        "Cpoly_F": 0.0002464,
+        "ESRpolybank_Ohm": 0.2,
+        "total_ripple_Arms": 2.7611776064127436,
+        "polybank_Arms": 0.14629122584048343,
+        "each_poly_Arms_ASSUMED_equal": 0.07314561292024171,
+        "ceramic_bank_Arms": 2.7281479723221453
+      }
+    ]
+  },
+  "stock_evidence": {
+    "C454287": {
+      "indexed_retail_count": 997,
+      "indexed_page_age": "4months atfirstretrieval",
+      "live_page_29Oct": "identityconfirmed; noquantityexposedinextractedpage",
+      "allocated_assembly_quantity": null
+    },
+    "C138687": {
+      "indexed_retail_counts": [
+        24989,
+        40976
+      ],
+      "indexed_page_age": "lastmonth atfirstretrieval",
+      "live_page_29Oct": "identityconfirmed; noquantityexposedinextractedpage",
+      "allocated_assembly_quantity": null
+    }
+  },
+  "validation_limits": [
+    "Typicalcurvesnotguaranteedminima",
+    "NoalltemperatureESRbound",
+    "Parallelripplecurrentbalanceunverified",
+    "NoPCBESL/layoutthermalmodel",
+    "35Vratingdoesnotprovefrontcutovershootbelow35V",
+    "LoopandfaultscreensmustberegeneratedafterCADchange"
+  ]
+}

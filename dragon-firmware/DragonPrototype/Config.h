@@ -32,6 +32,11 @@ constexpr int8_t WIFI_TX_QUARTER_DBM = 34;
 constexpr uint16_t ESP_RESERVE_MA = 200;
 constexpr uint16_t WIFI_RESERVE_MA = 50;
 constexpr uint16_t PANEL_IDLE_MA = MATRIX_COUNT;
+// First-batch 8x8 panel: measured 10.68–11.24 mA/channel equivalent
+// across the primary-colour tests. Keep the legacy conservative estimate
+// for computer USB and the lowest startup/fallback levels.
+constexpr uint8_t PRODUCT_CHANNEL_MA = 13;
+constexpr uint8_t CONSERVATIVE_CHANNEL_MA = 20;
 constexpr uint16_t MIN_TOTAL_MA = 300;
 constexpr uint16_t DEFAULT_MAX_TOTAL_MA = 2400;
 constexpr uint32_t FRAME_MS = 33;

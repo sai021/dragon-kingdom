@@ -1,0 +1,13 @@
+ANTENNA CLEARANCE CORRECTED CANDIDATE - 2026-11-11
+CAD candidate only; not production approval. Exact both-layer rule area:
+X=95.30..107.94, Y=78.60..87.20 mm. Pours have an additional 0.20 mm setback.
+Three LIGHT_ADC segments moved, one connecting segment added. No parts changed.
+Existing BOM and CPL copied byte-for-byte for reference, not assembly approval.
+UNRESOLVED: C1 README KNSCHA C5246577 vs BOM Honor C72498;
+J3 README right-angle C492411 vs BOM vertical C492401. Confirm ordered parts
+and footprint compatibility before assembly. SuperMini orientation/antenna fit
+and actual matrix LED revision remain unverified. Shared unisolated +5V rail:
+never connect laptop USB and external/main power simultaneously.
+CC pulldowns do not establish USB 5 A capability. Direct 3.3 V LED data and
+high-current voltage-drop/temperature performance require physical validation.
+J2.1=GND; J2.2=LED_DIN; J2.3=+5V.

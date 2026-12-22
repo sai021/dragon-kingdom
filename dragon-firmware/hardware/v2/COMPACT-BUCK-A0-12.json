@@ -1,0 +1,785 @@
+{
+  "revision": "A0-12-L2R1",
+  "date": "2026-10-30",
+  "board_mm": [
+    60,
+    50
+  ],
+  "scope": "45WtotalUSBinput,preferred15V3A;~35WLED7A. Supersedes75W15Aconverter",
+  "status": "integration-readyproposal_noCADmutation_nohardwarevalidation",
+  "selected_controller": "TPS56838RPAR",
+  "alternative_if_input_voltage_margin_unresolved": "LM61495QRPHRQ1/C3188410 36V10A;differentRPH16landandmorebypassparts",
+  "switch_frequency_Hz": 500000,
+  "mode_resistor_Ohm": 30100,
+  "low_side_valley_limit_A": [
+    8,
+    9.6,
+    11.1
+  ],
+  "high_side_peak_limit_A": [
+    12.75,
+    15,
+    17.25
+  ],
+  "output_target_without_injection_V": 4.7874,
+  "output_target_with49R9_injection_V": 4.790394,
+  "initial_divider_fulltemp_reference_corners_V_without_injection": [
+    4.707348062937064,
+    4.867719930930931
+  ],
+  "feedback_corner_note": "Selectedtopis68.1k+1.69k,both0.1%25ppm. Bottom10k0.1%25ppm. TCRsensitivityusespessimisticindependent100Cexcursions. Optional49.9Rinjectionadds~3mV;bias,aging,noiseandtransientsadditional.",
+  "soft_start_typical_ms": 4.7,
+  "input_bank_typical_F_at15V": 1.9659171046203293e-05,
+  "input_bank_typical_F_at15_75V": 1.9031748262097145e-05,
+  "capacitor_curve_conditions": "Samsung25C1kHz1VrmsDCbiascurve;notguaranteedminimumoverAC,temp,aging",
+  "output_capacitance_compatibility": "Sixraw10u50VMLCC~56.68utypicalat4.7874VunderSamsung25C1kHz1Vrmscondition. CountmatrixandcablecapacitancebehindoutputeFuseagainstD-CAP3validation;12mOhmpathnotcapisolator. TI5Vtablemax10reference22u25Vparts(~175ueffat5Vexample),not220unominaluniversalguarantee. LargerCcanbeallowedwithfeedforwardtuningandphysicalqualification.",
+  "pinout_primary": "https://www.ti.com/lit/ds/symlink/tps56837.pdf Table4-1",
+  "parts": [
+    {
+      "ref": "U_BUCK",
+      "mpn": "TPS56838RPAR",
+      "lcsc": "C37533416",
+      "footprint": "Local:TI_RPA0010A_TPS5683x",
+      "pin_nets": {
+        "1": "BUCK_EN",
+        "2": "BUCK_FB",
+        "3": "AGND",
+        "4": "BUCK_PGOOD",
+        "5": "BUCK_SS",
+        "6": "BUCK_SW",
+        "7": "BUCK_BOOT",
+        "8": "VIN_PD",
+        "9": "GND",
+        "10": "BUCK_MODE"
+      }
+    },
+    {
+      "ref": "L_BUCK",
+      "mpn": "APS0770M3R3F",
+      "lcsc": "C49261228",
+      "value": "3.3uH",
+      "footprint": "Local:Coilank_APS0770",
+      "pin_nets": {
+        "1": "BUCK_SW",
+        "2": "LED_5V_RAW"
+      }
+    },
+    {
+      "ref": "C_BUCK_IN1",
+      "value": "10u50V",
+      "mpn": "CL32B106KBJNNNE",
+      "lcsc": "C138687",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "pin_nets": {
+        "1": "VIN_PD",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C_BUCK_IN2",
+      "value": "10u50V",
+      "mpn": "CL32B106KBJNNNE",
+      "lcsc": "C138687",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "pin_nets": {
+        "1": "VIN_PD",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C_BUCK_IN3",
+      "value": "10u50V",
+      "mpn": "CL32B106KBJNNNE",
+      "lcsc": "C138687",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "pin_nets": {
+        "1": "VIN_PD",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C_BUCK_OUT1",
+      "value": "10u50V",
+      "mpn": "CL32B106KBJNNNE",
+      "lcsc": "C138687",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "pin_nets": {
+        "1": "LED_5V_RAW",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C_BUCK_OUT2",
+      "value": "10u50V",
+      "mpn": "CL32B106KBJNNNE",
+      "lcsc": "C138687",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "pin_nets": {
+        "1": "LED_5V_RAW",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C_BUCK_OUT3",
+      "value": "10u50V",
+      "mpn": "CL32B106KBJNNNE",
+      "lcsc": "C138687",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "pin_nets": {
+        "1": "LED_5V_RAW",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C_BUCK_OUT4",
+      "value": "10u50V",
+      "mpn": "CL32B106KBJNNNE",
+      "lcsc": "C138687",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "pin_nets": {
+        "1": "LED_5V_RAW",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C_BUCK_HF",
+      "value": "100n50V",
+      "mpn": "CC0603KRX7R9BB104",
+      "lcsc": "C14663",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pin_nets": {
+        "1": "VIN_PD",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C_BUCK_BOOT",
+      "value": "100n50V",
+      "mpn": "CC0603KRX7R9BB104",
+      "lcsc": "C14663",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pin_nets": {
+        "1": "BUCK_BOOT",
+        "2": "BUCK_SW"
+      }
+    },
+    {
+      "ref": "C_BUCK_SS",
+      "value": "47n50V",
+      "mpn": "CL10B473KB8NNNC",
+      "lcsc": "C1622",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pin_nets": {
+        "1": "BUCK_SS",
+        "2": "AGND"
+      }
+    },
+    {
+      "ref": "C_BUCK_FF",
+      "value": "150p50VC0G",
+      "mpn": "CL10C151JB8NNNC",
+      "lcsc": "C37298",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pin_nets": {
+        "1": "BUCK_SENSE",
+        "2": "BUCK_FB"
+      }
+    },
+    {
+      "ref": "R_BUCK_MODE",
+      "value": "30.1k1%",
+      "mpn": "0603WAF3012T5E",
+      "lcsc": "C23000",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pin_nets": {
+        "1": "BUCK_MODE",
+        "2": "AGND"
+      }
+    },
+    {
+      "ref": "R_BUCK_TOP_A",
+      "value": "68.1k0.1%",
+      "mpn": "RT0603BRD0768K1L",
+      "lcsc": "C861521",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pin_nets": {
+        "1": "BUCK_SENSE",
+        "2": "BUCK_TOP_MID"
+      }
+    },
+    {
+      "ref": "R_BUCK_BOTTOM",
+      "value": "10k0.1%",
+      "mpn": "RT0603BRD0710KL",
+      "lcsc": "C95204",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pin_nets": {
+        "1": "BUCK_FB",
+        "2": "AGND"
+      }
+    },
+    {
+      "ref": "R_BUCK_INJECT",
+      "value": "0R",
+      "mpn": "0603WAF0000T5E",
+      "lcsc": "C21189",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pin_nets": {
+        "1": "LED_5V_RAW",
+        "2": "BUCK_SENSE"
+      },
+      "note": "Default0R alignsrootR30. Substitute49.9onlyforloopinjection;recalculateDCsetpoint."
+    },
+    {
+      "ref": "R_BUCK_EN_PD",
+      "value": "10k1%",
+      "mpn": "0603WAF1002T5E",
+      "lcsc": "C25804",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pin_nets": {
+        "1": "BUCK_EN",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R_BUCK_PG",
+      "value": "10k1%",
+      "mpn": "0603WAF1002T5E",
+      "lcsc": "C25804",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pin_nets": {
+        "1": "BUCK_PGOOD",
+        "2": "+3V3"
+      }
+    },
+    {
+      "ref": "R_BUCK_TOP_B",
+      "preferred_design_ref": "R26",
+      "value": "1.69k0.1%",
+      "mpn": "RT0603BRD071K69L",
+      "lcsc": "C861204",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pin_nets": {
+        "1": "BUCK_TOP_MID",
+        "2": "BUCK_FB"
+      },
+      "factory_tuning": "0R alternative only after panelminimumvoltagequalification; selects4.686Vnominal"
+    },
+    {
+      "ref": "C_BUCK_OUT5",
+      "value": "10u50V",
+      "mpn": "CL32B106KBJNNNE",
+      "lcsc": "C138687",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "pin_nets": {
+        "1": "LED_5V_RAW",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C_BUCK_OUT6",
+      "value": "10u50V",
+      "mpn": "CL32B106KBJNNNE",
+      "lcsc": "C138687",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "pin_nets": {
+        "1": "LED_5V_RAW",
+        "2": "GND"
+      }
+    }
+  ],
+  "inductor": {
+    "L_H": 3.3e-06,
+    "initial_tolerance": 0.2,
+    "DCR_max_Ohm25C": 0.00942,
+    "Isat_A25C_40pct_drop_TYP": 19.4,
+    "Irms_A40K_rise_TYP": 15.1,
+    "body_max_mm": [
+      7.85,
+      8.05,
+      7
+    ],
+    "land_pad_mm": [
+      2.5,
+      7.2
+    ],
+    "land_centres_mm": [
+      [
+        -2.65,
+        0
+      ],
+      [
+        2.65,
+        0
+      ]
+    ],
+    "source": "Coilank APS-F manufacturer PDF APS0770 p2, APS0770M3R3F p7",
+    "qualification": "Hot bias inductance/core losses/fault behavior/assembled temperature unverified; previous Coilcraft Isat used30pct drop, not directly comparable."
+  },
+  "footprint_tool": "tools/make_compact_buck_footprints.py",
+  "footprint_sources": {
+    "TI_RPA0010A_TPS5683x": "TI RPA0010A4224047/A copperp32,stencilp33;pad8customVINcomb;pad6SWand9PGNDsplitpaste",
+    "Coilcraft_XAL7070_Exact": "CoilcraftDoc856-1Rev02/25/26;nativeKiCadwidth1.92vsmanufacturer1.93corrected",
+    "Coilank_APS0770": "Coilank APS-F APS0770 p2: a2.8 b7.8 c7.2; exact land2.50x7.20 at+/-2.65; maxbody7.85x8.05"
+  },
+  "analytical_screen": [
+    {
+      "VIN_V": 13.5,
+      "VOUT_V": 4.7874,
+      "L_H": 3.3e-06,
+      "ripple_App": 1.8725342868686867,
+      "peak_A": 7.9362671434343435,
+      "valley_A": 6.0637328565656565,
+      "inductor_rms_A": 7.020840314470311,
+      "inductor_DCRmax_loss_W25C": 0.46433251195456665,
+      "input_capacitor_ripple_Arms": 3.3487907944049535,
+      "output_capacitor_ripple_Arms": 0.5405540872952201
+    },
+    {
+      "VIN_V": 13.5,
+      "VOUT_V": 4.7874,
+      "L_H": 2.64e-06,
+      "ripple_App": 2.3406678585858587,
+      "peak_A": 8.17033392929293,
+      "valley_A": 5.829666070707071,
+      "inductor_rms_A": 7.032535851456292,
+      "inductor_DCRmax_loss_W25C": 0.46588079992901027,
+      "input_capacitor_ripple_Arms": 3.3487907944049535,
+      "output_capacitor_ripple_Arms": 0.6756926091190253
+    },
+    {
+      "VIN_V": 13.5,
+      "VOUT_V": 5.0,
+      "L_H": 3.3e-06,
+      "ripple_App": 1.9079685746352413,
+      "peak_A": 7.9539842873176205,
+      "valley_A": 6.0460157126823795,
+      "inductor_rms_A": 7.021635280105077,
+      "inductor_DCRmax_loss_W25C": 0.46443767010420955,
+      "input_capacitor_ripple_Arms": 3.38032717306804,
+      "output_capacitor_ripple_Arms": 0.5507830850855016
+    },
+    {
+      "VIN_V": 13.5,
+      "VOUT_V": 5.0,
+      "L_H": 2.64e-06,
+      "ripple_App": 2.3849607182940518,
+      "peak_A": 8.192480359147027,
+      "valley_A": 5.807519640852974,
+      "inductor_rms_A": 7.033775880396707,
+      "inductor_DCRmax_loss_W25C": 0.4660451095378274,
+      "input_capacitor_ripple_Arms": 3.38032717306804,
+      "output_capacitor_ripple_Arms": 0.688478856356877
+    },
+    {
+      "VIN_V": 15,
+      "VOUT_V": 4.7874,
+      "L_H": 3.3e-06,
+      "ripple_App": 1.9754263127272724,
+      "peak_A": 7.987713156363636,
+      "valley_A": 6.012286843636364,
+      "inductor_rms_A": 7.023189619141572,
+      "inductor_DCRmax_loss_W25C": 0.464643312656857,
+      "input_capacitor_ripple_Arms": 3.2630580481505382,
+      "output_capacitor_ripple_Arms": 0.5702564567086803
+    },
+    {
+      "VIN_V": 15,
+      "VOUT_V": 4.7874,
+      "L_H": 2.64e-06,
+      "ripple_App": 2.4692828909090907,
+      "peak_A": 8.234641445454546,
+      "valley_A": 5.765358554545455,
+      "inductor_rms_A": 7.036200193732269,
+      "inductor_DCRmax_loss_W25C": 0.46636642602633893,
+      "input_capacitor_ripple_Arms": 3.2630580481505382,
+      "output_capacitor_ripple_Arms": 0.7128205708858505
+    },
+    {
+      "VIN_V": 15,
+      "VOUT_V": 5.0,
+      "L_H": 3.3e-06,
+      "ripple_App": 2.0202020202020203,
+      "peak_A": 8.01010101010101,
+      "valley_A": 5.98989898989899,
+      "inductor_rms_A": 7.024250945844856,
+      "inductor_DCRmax_loss_W25C": 0.46478375471890615,
+      "input_capacitor_ripple_Arms": 3.2998316455372216,
+      "output_capacitor_ripple_Arms": 0.5831820900905311
+    },
+    {
+      "VIN_V": 15,
+      "VOUT_V": 5.0,
+      "L_H": 2.64e-06,
+      "ripple_App": 2.5252525252525255,
+      "peak_A": 8.262626262626263,
+      "valley_A": 5.737373737373737,
+      "inductor_rms_A": 7.037855380703073,
+      "inductor_DCRmax_loss_W25C": 0.46658586674829106,
+      "input_capacitor_ripple_Arms": 3.2998316455372216,
+      "output_capacitor_ripple_Arms": 0.728977612613164
+    },
+    {
+      "VIN_V": 15.75,
+      "VOUT_V": 4.7874,
+      "L_H": 3.3e-06,
+      "ripple_App": 2.019522895238095,
+      "peak_A": 8.009761447619047,
+      "valley_A": 5.990238552380952,
+      "inductor_rms_A": 7.024234671979046,
+      "inductor_DCRmax_loss_W25C": 0.4647816010886468,
+      "input_capacitor_ripple_Arms": 3.2197646180358523,
+      "output_capacitor_ripple_Arms": 0.5829860436001633
+    },
+    {
+      "VIN_V": 15.75,
+      "VOUT_V": 4.7874,
+      "L_H": 2.64e-06,
+      "ripple_App": 2.524403619047619,
+      "peak_A": 8.262201809523809,
+      "valley_A": 5.737798190476191,
+      "inductor_rms_A": 7.037830001924485,
+      "inductor_DCRmax_loss_W25C": 0.4665825017010107,
+      "input_capacitor_ripple_Arms": 3.2197646180358523,
+      "output_capacitor_ripple_Arms": 0.7287325545002041
+    },
+    {
+      "VIN_V": 15.75,
+      "VOUT_V": 5.0,
+      "L_H": 3.3e-06,
+      "ripple_App": 2.0683020683020685,
+      "peak_A": 8.034151034151034,
+      "valley_A": 5.9658489658489655,
+      "inductor_rms_A": 7.02541738644843,
+      "inductor_DCRmax_loss_W25C": 0.4649381306549079,
+      "input_capacitor_ripple_Arms": 3.258417399692262,
+      "output_capacitor_ripple_Arms": 0.5970673779498296
+    },
+    {
+      "VIN_V": 15.75,
+      "VOUT_V": 5.0,
+      "L_H": 2.64e-06,
+      "ripple_App": 2.5853775853775853,
+      "peak_A": 8.292688792688793,
+      "valley_A": 5.707311207311207,
+      "inductor_rms_A": 7.039674337040107,
+      "inductor_DCRmax_loss_W25C": 0.46682707914829363,
+      "input_capacitor_ripple_Arms": 3.258417399692262,
+      "output_capacitor_ripple_Arms": 0.7463342224372869
+    },
+    {
+      "VIN_V": 20,
+      "VOUT_V": 4.7874,
+      "L_H": 3.3e-06,
+      "ripple_App": 2.206933370909091,
+      "peak_A": 8.103466685454546,
+      "valley_A": 5.896533314545454,
+      "inductor_rms_A": 7.028931609804059,
+      "inductor_DCRmax_loss_W25C": 0.4654033855993512,
+      "input_capacitor_ripple_Arms": 2.986892725207921,
+      "output_capacitor_ripple_Arms": 0.6370867878889659
+    },
+    {
+      "VIN_V": 20,
+      "VOUT_V": 4.7874,
+      "L_H": 2.64e-06,
+      "ripple_App": 2.7586667136363636,
+      "peak_A": 8.379333356818181,
+      "valley_A": 5.620666643181818,
+      "inductor_rms_A": 7.045153428876509,
+      "inductor_DCRmax_loss_W25C": 0.46755403999898626,
+      "input_capacitor_ripple_Arms": 2.986892725207921,
+      "output_capacitor_ripple_Arms": 0.7963584848612074
+    },
+    {
+      "VIN_V": 20,
+      "VOUT_V": 5.0,
+      "L_H": 3.3e-06,
+      "ripple_App": 2.2727272727272725,
+      "peak_A": 8.136363636363637,
+      "valley_A": 5.863636363636363,
+      "inductor_rms_A": 7.030678542740371,
+      "inductor_DCRmax_loss_W25C": 0.4656347520661157,
+      "input_capacitor_ripple_Arms": 3.031088913245535,
+      "output_capacitor_ripple_Arms": 0.6560798513518474
+    },
+    {
+      "VIN_V": 20,
+      "VOUT_V": 5.0,
+      "L_H": 2.64e-06,
+      "ripple_App": 2.840909090909091,
+      "peak_A": 8.420454545454545,
+      "valley_A": 5.579545454545455,
+      "inductor_rms_A": 7.047876538733788,
+      "inductor_DCRmax_loss_W25C": 0.46791555010330577,
+      "input_capacitor_ripple_Arms": 3.031088913245535,
+      "output_capacitor_ripple_Arms": 0.8200998141898094
+    },
+    {
+      "VIN_V": 26,
+      "VOUT_V": 4.7874,
+      "L_H": 3.3e-06,
+      "ripple_App": 2.367207488111888,
+      "peak_A": 8.183603744055944,
+      "valley_A": 5.816396255944056,
+      "inductor_rms_A": 7.033276093517711,
+      "inductor_DCRmax_loss_W25C": 0.46597888196404175,
+      "input_capacitor_ripple_Arms": 2.7131356073019033,
+      "output_capacitor_ripple_Arms": 0.6833539402445482
+    },
+    {
+      "VIN_V": 26,
+      "VOUT_V": 4.7874,
+      "L_H": 2.64e-06,
+      "ripple_App": 2.9590093601398597,
+      "peak_A": 8.47950468006993,
+      "valley_A": 5.52049531993007,
+      "inductor_rms_A": 7.051924893208209,
+      "inductor_DCRmax_loss_W25C": 0.46845325306881536,
+      "input_capacitor_ripple_Arms": 2.7131356073019033,
+      "output_capacitor_ripple_Arms": 0.8541924253056852
+    },
+    {
+      "VIN_V": 26,
+      "VOUT_V": 5.0,
+      "L_H": 3.3e-06,
+      "ripple_App": 2.447552447552447,
+      "peak_A": 8.223776223776223,
+      "valley_A": 5.776223776223777,
+      "inductor_rms_A": 7.035567455102206,
+      "inductor_DCRmax_loss_W25C": 0.46628255269206315,
+      "input_capacitor_ripple_Arms": 2.7587944369891226,
+      "output_capacitor_ripple_Arms": 0.7065475322250664
+    },
+    {
+      "VIN_V": 26,
+      "VOUT_V": 5.0,
+      "L_H": 2.64e-06,
+      "ripple_App": 3.059440559440559,
+      "peak_A": 8.52972027972028,
+      "valley_A": 5.47027972027972,
+      "inductor_rms_A": 7.055495355493888,
+      "inductor_DCRmax_loss_W25C": 0.4689277385813487,
+      "input_capacitor_ripple_Arms": 2.7587944369891226,
+      "output_capacitor_ripple_Arms": 0.8831844152813331
+    }
+  ],
+  "thermal": {
+    "JEDEC_theta_JA_C_per_W": 68.1,
+    "TI_4layer_EVM_effective_theta_JA_C_per_W": 30,
+    "assumed_efficiency_budget": [
+      0.94,
+      0.96
+    ],
+    "inductor_DC_loss_W15V7A_DCRmax25C": 0.46464372052398883,
+    "model_warning": "efficiencyintervalisengineeringestimatefromnearby12V/19Vprimaryplots;notguaranteed15Vperformance. EVMthermalresistancenotportableto60x50board.",
+    "converter_total_loss_W_at7A4_7874V_assumed": [
+      1.3963250000000025,
+      2.1390510638297866
+    ]
+  },
+  "input_power_budget": {
+    "nominal_input_W": 45,
+    "input_current_ceiling_A": 3,
+    "LED_current_ceiling_A": 7,
+    "stress_input_min_V": 14.25,
+    "auxiliary_input_W_allowance_ASSUMED": 5,
+    "buck_efficiency_floor_for_budget_ASSUMED": 0.9,
+    "total_input_W_using_floor_and_aux": 42.23533333333334,
+    "input_available_W_at14_25V3A": 42.75,
+    "note": "mustmeasureactualauxiliaryload,efficiencyandfrontpathlosses;3Acontractnotpermissionfor45WLEDoutput",
+    "LED_output_W_at4_7874V": 33.5118,
+    "pessimistic_upper_feedback_input_W_at90pct_eff_5Waux": 43.026076455929086,
+    "pessimistic_low_bus3A_corner_passed": false
+  },
+  "stock_snapshots": [
+    {
+      "checked_utc": "2026-10-29T13:07:08.2018896Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C37533416",
+      "componentCode": "C37533416",
+      "componentModelEn": "TPS56838RPAR",
+      "stockCount": 170,
+      "canPresaleNumber": 158,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:09.2865053Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C3911435",
+      "componentCode": "C3911435",
+      "componentModelEn": "XAL7070-332MEC",
+      "stockCount": 468,
+      "canPresaleNumber": 461,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:22.1345998Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C23000",
+      "componentCode": "C23000",
+      "componentModelEn": "0603WAF3012T5E",
+      "stockCount": 72091,
+      "canPresaleNumber": 66630,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:13:07.8997385Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C861521",
+      "componentCode": "C861521",
+      "componentModelEn": "RT0603BRD0768K1L",
+      "stockCount": 5747,
+      "canPresaleNumber": 5630,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:13:08.8953463Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C861204",
+      "componentCode": "C861204",
+      "componentModelEn": "RT0603BRD071K69L",
+      "stockCount": 10188,
+      "canPresaleNumber": 9595,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:24.3501572Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C95204",
+      "componentCode": "C95204",
+      "componentModelEn": "RT0603BRD0710KL",
+      "stockCount": 1851242,
+      "canPresaleNumber": 1137780,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:22.6856182Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C37298",
+      "componentCode": "C37298",
+      "componentModelEn": "CL10C151JB8NNNC",
+      "stockCount": 4458,
+      "canPresaleNumber": 2187,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:24.8842505Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C138687",
+      "componentCode": "C138687",
+      "componentModelEn": "CL32B106KBJNNNE",
+      "stockCount": 108536,
+      "canPresaleNumber": 60938,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:25.4590251Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C14663",
+      "componentCode": "C14663",
+      "componentModelEn": "CC0603KRX7R9BB104",
+      "stockCount": 38758322,
+      "canPresaleNumber": 20825434,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "base"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:25.9873905Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C1622",
+      "componentCode": "C1622",
+      "componentModelEn": "CL10B473KB8NNNC",
+      "stockCount": 948385,
+      "canPresaleNumber": 715376,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "base"
+    }
+  ],
+  "holds": [
+    "InputOVcoordinationmustkeeplivebuckVINbelow28Vrecommended,32Vabsincludingovershoot",
+    "IndependentfastlatchedLEDoutputcutoffrequired;125percent32usinternalOVPnotLEDprotection",
+    "CountmatrixexternalcapacitanceagainstD-CAP3bankandqualifyloadtransients",
+    "NoPWMdimmingthroughEN;useWS2812dataandregulatecontinuousFCCM",
+    "NativeERC/DRC/routingandhotthermal7Atestpending",
+    "Noexternaldiscretebuckcurrent-senseshuntrequired;separatetelemetry/protectiondecisionsremainparentowned"
+  ],
+  "selected_feedback": "68.1k+1.69k0.1%series /10k0.1%,selected4.7874V;lower4.686Vfactoryvariantonly;R30injectionlinkdefault0R",
+  "feedback_variants": {
+    "selected": {
+      "Rtop_Ohm": 69790,
+      "Rbottom_Ohm": 10000,
+      "nominal_V": 4.7874,
+      "initial_R_plus_fulltemp_reference_V": [
+        4.707348062937064,
+        4.867719930930931
+      ],
+      "independent_R_TCR_100C_sensitivity_V": [
+        4.686817576980568,
+        4.889066972905169
+      ]
+    },
+    "factory_0R_R26_only_if_panel_qualified": {
+      "Rtop_Ohm": 68100,
+      "nominal_V": 4.686,
+      "initial_R_plus_fulltemp_reference_V": [
+        4.607668621378622,
+        4.764592882882882
+      ]
+    }
+  },
+  "output_bank_typical_F_at4_7874V": 5.667702e-05,
+  "ovlo_budget_sensitivity": {
+    "source": "parentrequested5.25VnominaloutputOVLOand\u00b12.5%illustrativetolerance; actualselecteddivideranddevicecornersmustreplace",
+    "nominal_trip_V": 5.25,
+    "min_trip_V_ASSUMED": 5.11875,
+    "max_trip_V_ASSUMED": 5.38125,
+    "maximum_selected_raw_DC_V_sensitivity_without_injection": 4.889066972905169,
+    "nominal_overshoot_allowance_V_without_injection": 0.2296830270948318,
+    "nominal_overshoot_allowance_V_with_injection": 0.2265830270948318,
+    "assumed250mV_step_passed": false,
+    "peak_below5_5V_guaranteed": false,
+    "note": "5.5Vengineeringtestboundaryonly;actualmatrixmanufacturerlimitunverified. eFuse1.2ustypicalOVLOdoesnotguaranteefaultpeak."
+  },
+  "matrix_capacitance_hold": "TPS56838 remains selectedcompactdraft;noautomaticLM61495swap. Measure/supplyboundpanelinputC andimpedance,includeeFuseR+cableL,thenqualifyloop/loadsteps. CurrentmodeLM61495usesinternalcompensationbutdoesnotofferunlimitedunspecifiedCpermission.",
+  "independent_validation": {
+    "component_pins_reviewed": true,
+    "native_footprints_loaded": true,
+    "shared_assembled_design_review": "pending untilrootgeneratescompactdesign-data; runcompact_buck_screen.py --require-design",
+    "physical_tests_performed": false,
+    "root_source_review": {
+      "path": "tools/compact_power_components.py",
+      "reviewed": "2026-10-30",
+      "pinout_and_bootstrap": "TI Table4-1 matching;C18betweenBOOT7andSW6",
+      "feedback": "R2268.1k+R261.69k/R2310k;R30default0R;C20acrossentiretopdivider",
+      "mode": "R2130.1khighlim500k",
+      "soft_start": "C1947ncorrect",
+      "EN": "R2010kdefaultOFF;directhardwarepermissiondriveprovidedbyprotectionblock",
+      "RAW_caps": "C31-C36six10u50V;threeinputC15-C17",
+      "compiled_netlist_review": "pendingnextrootgeneration;screen --require-design checkscompileddata"
+    }
+  },
+  "screen_script": "tools/compact_buck_screen.py",
+  "repeatable_screen_summary": {
+    "nominal_output_V": 4.7874,
+    "static_voltage_corners": {
+      "initial_R": [
+        4.707348062937064,
+        4.867719930930931
+      ],
+      "independent_R_TCR_100C_sensitivity": [
+        4.686817576980568,
+        4.889066972905169
+      ]
+    },
+    "independent_design_data_checks": {
+      "checked": true,
+      "passed": false,
+      "checks": {
+        "controller_exact": false,
+        "ten_pin_map": true
+      },
+      "observed_U4_mpn": "LM5146QRGYTQ1"
+    },
+    "physical_tests_performed": false
+  },
+  "cost_revision_date": "2026-11-07"
+}

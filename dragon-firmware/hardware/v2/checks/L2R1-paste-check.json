@@ -1,0 +1,9 @@
+{
+  "L2_manufacturer_land_dimensions_passed": true,
+  "raw_vias_preserve_0_60mm_land_0_30mm_drill": true,
+  "eight_raw_drills_clear_all_F_Paste_by_more_than_0_14mm": true,
+  "nearest_cap_paste_to_nominal_drill_edge_mm": 0.15,
+  "nearest_L2_paste_to_nominal_drill_edge_mm": 0.25,
+  "scope": "Nominal CAD shapes; factory tolerances/process review remains required",
+  "physical_tests_performed": false
+}

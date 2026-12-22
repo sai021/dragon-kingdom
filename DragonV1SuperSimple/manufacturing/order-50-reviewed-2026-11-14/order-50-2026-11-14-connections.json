@@ -1,0 +1,986 @@
+{
+  "expected_pin_nets_pass": true,
+  "pads": [
+    {
+      "ref": "R2",
+      "pad": "1",
+      "net": "CC2",
+      "x_mm": 108.675,
+      "y_mm": 90.6,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "R2",
+      "pad": "2",
+      "net": "GND",
+      "x_mm": 110.325,
+      "y_mm": 90.6,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J2",
+      "pad": "1",
+      "net": "GND",
+      "x_mm": 118.2,
+      "y_mm": 62.6,
+      "hole_mm": 1.7
+    },
+    {
+      "ref": "J2",
+      "pad": "2",
+      "net": "LED_DIN",
+      "x_mm": 118.2,
+      "y_mm": 66.56,
+      "hole_mm": 1.7
+    },
+    {
+      "ref": "J2",
+      "pad": "3",
+      "net": "+5V",
+      "x_mm": 118.2,
+      "y_mm": 70.52,
+      "hole_mm": 1.7
+    },
+    {
+      "ref": "C1",
+      "pad": "1",
+      "net": "+5V",
+      "x_mm": 114.95,
+      "y_mm": 87.2,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "C1",
+      "pad": "2",
+      "net": "GND",
+      "x_mm": 121.45,
+      "y_mm": 87.2,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "C4",
+      "pad": "1",
+      "net": "+3V3",
+      "x_mm": 106.475,
+      "y_mm": 68.5,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "C4",
+      "pad": "2",
+      "net": "GND",
+      "x_mm": 104.925,
+      "y_mm": 68.5,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J4",
+      "pad": "1",
+      "net": "GND",
+      "x_mm": 90.1,
+      "y_mm": 84.125,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J4",
+      "pad": "2",
+      "net": "+3V3",
+      "x_mm": 90.1,
+      "y_mm": 85.375,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J4",
+      "pad": "3",
+      "net": "NFC_SDA_TX",
+      "x_mm": 90.1,
+      "y_mm": 86.625,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J4",
+      "pad": "4",
+      "net": "NFC_SCL_RX",
+      "x_mm": 90.1,
+      "y_mm": 87.875,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J4",
+      "pad": "MP",
+      "net": "",
+      "x_mm": 86.9,
+      "y_mm": 82.275,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J4",
+      "pad": "MP",
+      "net": "",
+      "x_mm": 86.9,
+      "y_mm": 89.725,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "U1",
+      "pad": "1",
+      "net": "+5V",
+      "x_mm": 109.24,
+      "y_mm": 64.5,
+      "hole_mm": 0.95
+    },
+    {
+      "ref": "U1",
+      "pad": "2",
+      "net": "GND",
+      "x_mm": 109.24,
+      "y_mm": 67.04,
+      "hole_mm": 0.95
+    },
+    {
+      "ref": "U1",
+      "pad": "3",
+      "net": "+3V3",
+      "x_mm": 109.24,
+      "y_mm": 69.58,
+      "hole_mm": 0.95
+    },
+    {
+      "ref": "U1",
+      "pad": "4",
+      "net": "unconnected-(U1-S3_IO13_C3_IO4-Pad4)",
+      "x_mm": 109.24,
+      "y_mm": 72.12,
+      "hole_mm": 0.95
+    },
+    {
+      "ref": "U1",
+      "pad": "5",
+      "net": "LED_DATA",
+      "x_mm": 109.24,
+      "y_mm": 74.66,
+      "hole_mm": 0.95
+    },
+    {
+      "ref": "U1",
+      "pad": "6",
+      "net": "TOUCH_OUT",
+      "x_mm": 109.24,
+      "y_mm": 77.2,
+      "hole_mm": 0.95
+    },
+    {
+      "ref": "U1",
+      "pad": "7",
+      "net": "VBUS_ADC",
+      "x_mm": 109.24,
+      "y_mm": 79.74,
+      "hole_mm": 0.95
+    },
+    {
+      "ref": "U1",
+      "pad": "8",
+      "net": "LIGHT_ADC",
+      "x_mm": 109.24,
+      "y_mm": 82.28,
+      "hole_mm": 0.95
+    },
+    {
+      "ref": "U1",
+      "pad": "9",
+      "net": "unconnected-(U1-S3_TX43_C3_IO5-Pad9)",
+      "x_mm": 94.0,
+      "y_mm": 64.5,
+      "hole_mm": 0.95
+    },
+    {
+      "ref": "U1",
+      "pad": "10",
+      "net": "unconnected-(U1-S3_RX44_C3_IO6-Pad10)",
+      "x_mm": 94.0,
+      "y_mm": 67.04,
+      "hole_mm": 0.95
+    },
+    {
+      "ref": "U1",
+      "pad": "11",
+      "net": "MIC_SCK",
+      "x_mm": 94.0,
+      "y_mm": 69.58,
+      "hole_mm": 0.95
+    },
+    {
+      "ref": "U1",
+      "pad": "12",
+      "net": "NFC_SDA_TX",
+      "x_mm": 94.0,
+      "y_mm": 72.12,
+      "hole_mm": 0.95
+    },
+    {
+      "ref": "U1",
+      "pad": "13",
+      "net": "NFC_SCL_RX",
+      "x_mm": 94.0,
+      "y_mm": 74.66,
+      "hole_mm": 0.95
+    },
+    {
+      "ref": "U1",
+      "pad": "14",
+      "net": "MIC_WS",
+      "x_mm": 94.0,
+      "y_mm": 77.2,
+      "hole_mm": 0.95
+    },
+    {
+      "ref": "U1",
+      "pad": "15",
+      "net": "MIC_SD",
+      "x_mm": 94.0,
+      "y_mm": 79.74,
+      "hole_mm": 0.95
+    },
+    {
+      "ref": "U1",
+      "pad": "16",
+      "net": "unconnected-(U1-S3_IO6_C3_TX21-Pad16)",
+      "x_mm": 94.0,
+      "y_mm": 82.28,
+      "hole_mm": 0.95
+    },
+    {
+      "ref": "R7",
+      "pad": "1",
+      "net": "+3V3",
+      "x_mm": 98.325,
+      "y_mm": 72.12,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "R7",
+      "pad": "2",
+      "net": "NFC_SDA_TX",
+      "x_mm": 96.675,
+      "y_mm": 72.12,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "R1",
+      "pad": "1",
+      "net": "CC1",
+      "x_mm": 104.325,
+      "y_mm": 90.6,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "R1",
+      "pad": "2",
+      "net": "GND",
+      "x_mm": 102.675,
+      "y_mm": 90.6,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "R9",
+      "pad": "1",
+      "net": "MIC_SD",
+      "x_mm": 96.675,
+      "y_mm": 76.4,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "R9",
+      "pad": "2",
+      "net": "GND",
+      "x_mm": 98.325,
+      "y_mm": 76.4,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "R8",
+      "pad": "1",
+      "net": "+3V3",
+      "x_mm": 98.325,
+      "y_mm": 74.66,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "R8",
+      "pad": "2",
+      "net": "NFC_SCL_RX",
+      "x_mm": 96.675,
+      "y_mm": 74.66,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "H1",
+      "pad": "",
+      "net": "",
+      "x_mm": 98.25,
+      "y_mm": 98.15,
+      "hole_mm": 2.95
+    },
+    {
+      "ref": "C5",
+      "pad": "1",
+      "net": "+3V3",
+      "x_mm": 96.725,
+      "y_mm": 77.9,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "C5",
+      "pad": "2",
+      "net": "GND",
+      "x_mm": 98.275,
+      "y_mm": 77.9,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J1",
+      "pad": "",
+      "net": "",
+      "x_mm": 103.61,
+      "y_mm": 95.4,
+      "hole_mm": 0.65
+    },
+    {
+      "ref": "J1",
+      "pad": "",
+      "net": "",
+      "x_mm": 109.39,
+      "y_mm": 95.4,
+      "hole_mm": 0.65
+    },
+    {
+      "ref": "J1",
+      "pad": "A1",
+      "net": "GND",
+      "x_mm": 103.25,
+      "y_mm": 93.955,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J1",
+      "pad": "A4",
+      "net": "+5V",
+      "x_mm": 104.05,
+      "y_mm": 93.955,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J1",
+      "pad": "A5",
+      "net": "CC1",
+      "x_mm": 105.25,
+      "y_mm": 93.955,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J1",
+      "pad": "A6",
+      "net": "unconnected-(J1-D+-PadA6)",
+      "x_mm": 106.25,
+      "y_mm": 93.955,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J1",
+      "pad": "A7",
+      "net": "unconnected-(J1-D--PadA7)",
+      "x_mm": 106.75,
+      "y_mm": 93.955,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J1",
+      "pad": "A8",
+      "net": "unconnected-(J1-SBU1-PadA8)",
+      "x_mm": 107.75,
+      "y_mm": 93.955,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J1",
+      "pad": "A9",
+      "net": "+5V",
+      "x_mm": 108.95,
+      "y_mm": 93.955,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J1",
+      "pad": "A12",
+      "net": "GND",
+      "x_mm": 109.75,
+      "y_mm": 93.955,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J1",
+      "pad": "B1",
+      "net": "GND",
+      "x_mm": 109.75,
+      "y_mm": 93.955,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J1",
+      "pad": "B4",
+      "net": "+5V",
+      "x_mm": 108.95,
+      "y_mm": 93.955,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J1",
+      "pad": "B5",
+      "net": "CC2",
+      "x_mm": 108.25,
+      "y_mm": 93.955,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J1",
+      "pad": "B6",
+      "net": "unconnected-(J1-D+-PadB6)",
+      "x_mm": 107.25,
+      "y_mm": 93.955,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J1",
+      "pad": "B7",
+      "net": "unconnected-(J1-D--PadB7)",
+      "x_mm": 105.75,
+      "y_mm": 93.955,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J1",
+      "pad": "B8",
+      "net": "unconnected-(J1-SBU2-PadB8)",
+      "x_mm": 104.75,
+      "y_mm": 93.955,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J1",
+      "pad": "B9",
+      "net": "+5V",
+      "x_mm": 104.05,
+      "y_mm": 93.955,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J1",
+      "pad": "B12",
+      "net": "GND",
+      "x_mm": 103.25,
+      "y_mm": 93.955,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J1",
+      "pad": "SH",
+      "net": "GND",
+      "x_mm": 102.18,
+      "y_mm": 94.87,
+      "hole_mm": 0.6
+    },
+    {
+      "ref": "J1",
+      "pad": "SH",
+      "net": "GND",
+      "x_mm": 102.18,
+      "y_mm": 99.05,
+      "hole_mm": 0.6
+    },
+    {
+      "ref": "J1",
+      "pad": "SH",
+      "net": "GND",
+      "x_mm": 110.82,
+      "y_mm": 94.87,
+      "hole_mm": 0.6
+    },
+    {
+      "ref": "J1",
+      "pad": "SH",
+      "net": "GND",
+      "x_mm": 110.82,
+      "y_mm": 99.05,
+      "hole_mm": 0.6
+    },
+    {
+      "ref": "LDR1",
+      "pad": "1",
+      "net": "+3V3",
+      "x_mm": 88.5,
+      "y_mm": 98.8,
+      "hole_mm": 0.85
+    },
+    {
+      "ref": "LDR1",
+      "pad": "2",
+      "net": "LIGHT_ADC",
+      "x_mm": 91.04,
+      "y_mm": 98.8,
+      "hole_mm": 0.85
+    },
+    {
+      "ref": "R6",
+      "pad": "1",
+      "net": "LIGHT_ADC",
+      "x_mm": 88.975,
+      "y_mm": 93.2,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "R6",
+      "pad": "2",
+      "net": "GND",
+      "x_mm": 90.625,
+      "y_mm": 93.2,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "C3",
+      "pad": "1",
+      "net": "LIGHT_ADC",
+      "x_mm": 89.025,
+      "y_mm": 94.8,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "C3",
+      "pad": "2",
+      "net": "GND",
+      "x_mm": 90.575,
+      "y_mm": 94.8,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J5",
+      "pad": "1",
+      "net": "+3V3",
+      "x_mm": 90.1,
+      "y_mm": 72.375,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J5",
+      "pad": "2",
+      "net": "GND",
+      "x_mm": 90.1,
+      "y_mm": 73.625,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J5",
+      "pad": "3",
+      "net": "MIC_SCK",
+      "x_mm": 90.1,
+      "y_mm": 74.875,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J5",
+      "pad": "4",
+      "net": "MIC_WS",
+      "x_mm": 90.1,
+      "y_mm": 76.125,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J5",
+      "pad": "5",
+      "net": "MIC_SD",
+      "x_mm": 90.1,
+      "y_mm": 77.375,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J5",
+      "pad": "6",
+      "net": "GND",
+      "x_mm": 90.1,
+      "y_mm": 78.625,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J5",
+      "pad": "MP",
+      "net": "",
+      "x_mm": 86.9,
+      "y_mm": 70.525,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J5",
+      "pad": "MP",
+      "net": "",
+      "x_mm": 86.9,
+      "y_mm": 80.475,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "R4",
+      "pad": "1",
+      "net": "+5V",
+      "x_mm": 104.875,
+      "y_mm": 72.5,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "R4",
+      "pad": "2",
+      "net": "VBUS_ADC",
+      "x_mm": 106.525,
+      "y_mm": 72.5,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "R3",
+      "pad": "1",
+      "net": "LED_DATA",
+      "x_mm": 106.525,
+      "y_mm": 74.66,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "R3",
+      "pad": "2",
+      "net": "LED_DIN",
+      "x_mm": 104.875,
+      "y_mm": 74.66,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "H2",
+      "pad": "",
+      "net": "",
+      "x_mm": 114.75,
+      "y_mm": 98.15,
+      "hole_mm": 2.95
+    },
+    {
+      "ref": "C2",
+      "pad": "1",
+      "net": "VBUS_ADC",
+      "x_mm": 104.925,
+      "y_mm": 77.9,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "C2",
+      "pad": "2",
+      "net": "GND",
+      "x_mm": 106.475,
+      "y_mm": 77.9,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "J3",
+      "pad": "1",
+      "net": "+3V3",
+      "x_mm": 86.8,
+      "y_mm": 62.5,
+      "hole_mm": 1.0
+    },
+    {
+      "ref": "J3",
+      "pad": "2",
+      "net": "TOUCH_OUT",
+      "x_mm": 86.8,
+      "y_mm": 65.04,
+      "hole_mm": 1.0
+    },
+    {
+      "ref": "J3",
+      "pad": "3",
+      "net": "GND",
+      "x_mm": 86.8,
+      "y_mm": 67.58,
+      "hole_mm": 1.0
+    },
+    {
+      "ref": "J6",
+      "pad": "1",
+      "net": "+5V",
+      "x_mm": 118.2,
+      "y_mm": 75.8,
+      "hole_mm": 1.7
+    },
+    {
+      "ref": "J6",
+      "pad": "2",
+      "net": "GND",
+      "x_mm": 118.2,
+      "y_mm": 79.76,
+      "hole_mm": 1.7
+    },
+    {
+      "ref": "C6",
+      "pad": "1",
+      "net": "+3V3",
+      "x_mm": 96.725,
+      "y_mm": 66.5,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "C6",
+      "pad": "2",
+      "net": "GND",
+      "x_mm": 98.275,
+      "y_mm": 66.5,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "R5",
+      "pad": "1",
+      "net": "VBUS_ADC",
+      "x_mm": 104.875,
+      "y_mm": 76.4,
+      "hole_mm": 0.0
+    },
+    {
+      "ref": "R5",
+      "pad": "2",
+      "net": "GND",
+      "x_mm": 106.525,
+      "y_mm": 76.4,
+      "hole_mm": 0.0
+    }
+  ],
+  "net_memberships": {
+    "CC2": [
+      "R2.1",
+      "J1.B5"
+    ],
+    "GND": [
+      "R2.2",
+      "J2.1",
+      "C1.2",
+      "C4.2",
+      "J4.1",
+      "U1.2",
+      "R1.2",
+      "R9.2",
+      "C5.2",
+      "J1.A1",
+      "J1.A12",
+      "J1.B1",
+      "J1.B12",
+      "J1.SH",
+      "J1.SH",
+      "J1.SH",
+      "J1.SH",
+      "R6.2",
+      "C3.2",
+      "J5.2",
+      "J5.6",
+      "C2.2",
+      "J3.3",
+      "J6.2",
+      "C6.2",
+      "R5.2"
+    ],
+    "LED_DIN": [
+      "J2.2",
+      "R3.2"
+    ],
+    "+5V": [
+      "J2.3",
+      "C1.1",
+      "U1.1",
+      "J1.A4",
+      "J1.A9",
+      "J1.B4",
+      "J1.B9",
+      "R4.1",
+      "J6.1"
+    ],
+    "+3V3": [
+      "C4.1",
+      "J4.2",
+      "U1.3",
+      "R7.1",
+      "R8.1",
+      "C5.1",
+      "LDR1.1",
+      "J5.1",
+      "J3.1",
+      "C6.1"
+    ],
+    "NFC_SDA_TX": [
+      "J4.3",
+      "U1.12",
+      "R7.2"
+    ],
+    "NFC_SCL_RX": [
+      "J4.4",
+      "U1.13",
+      "R8.2"
+    ],
+    "": [
+      "J4.MP",
+      "J4.MP",
+      "H1.",
+      "J1.",
+      "J1.",
+      "J5.MP",
+      "J5.MP",
+      "H2."
+    ],
+    "unconnected-(U1-S3_IO13_C3_IO4-Pad4)": [
+      "U1.4"
+    ],
+    "LED_DATA": [
+      "U1.5",
+      "R3.1"
+    ],
+    "TOUCH_OUT": [
+      "U1.6",
+      "J3.2"
+    ],
+    "VBUS_ADC": [
+      "U1.7",
+      "R4.2",
+      "C2.1",
+      "R5.1"
+    ],
+    "LIGHT_ADC": [
+      "U1.8",
+      "LDR1.2",
+      "R6.1",
+      "C3.1"
+    ],
+    "unconnected-(U1-S3_TX43_C3_IO5-Pad9)": [
+      "U1.9"
+    ],
+    "unconnected-(U1-S3_RX44_C3_IO6-Pad10)": [
+      "U1.10"
+    ],
+    "MIC_SCK": [
+      "U1.11",
+      "J5.3"
+    ],
+    "MIC_WS": [
+      "U1.14",
+      "J5.4"
+    ],
+    "MIC_SD": [
+      "U1.15",
+      "R9.1",
+      "J5.5"
+    ],
+    "unconnected-(U1-S3_IO6_C3_TX21-Pad16)": [
+      "U1.16"
+    ],
+    "CC1": [
+      "R1.1",
+      "J1.A5"
+    ],
+    "unconnected-(J1-D+-PadA6)": [
+      "J1.A6"
+    ],
+    "unconnected-(J1-D--PadA7)": [
+      "J1.A7"
+    ],
+    "unconnected-(J1-SBU1-PadA8)": [
+      "J1.A8"
+    ],
+    "unconnected-(J1-D+-PadB6)": [
+      "J1.B6"
+    ],
+    "unconnected-(J1-D--PadB7)": [
+      "J1.B7"
+    ],
+    "unconnected-(J1-SBU2-PadB8)": [
+      "J1.B8"
+    ]
+  },
+  "module_pitch_mm": 2.54,
+  "module_row_spacing_mm": 15.24,
+  "geometry": [
+    {
+      "state": "saved PCB",
+      "rule_area_exact_rectangle_both_layers": true,
+      "layers": [
+        {
+          "layer": "F.Cu",
+          "filled_polygons": 5,
+          "fill_intersection_area_mm2": 0.0,
+          "fill_edge_contact": false,
+          "track_via_min_edge_gap_mm": 0.03142135623730545,
+          "pad_intersections": 0
+        },
+        {
+          "layer": "B.Cu",
+          "filled_polygons": 1,
+          "fill_intersection_area_mm2": 0.0,
+          "fill_edge_contact": false,
+          "track_via_min_edge_gap_mm": 0.0031370849898452458,
+          "pad_intersections": 0
+        }
+      ]
+    },
+    {
+      "state": "refilled saved reopened",
+      "rule_area_exact_rectangle_both_layers": true,
+      "layers": [
+        {
+          "layer": "F.Cu",
+          "filled_polygons": 5,
+          "fill_intersection_area_mm2": 0.0,
+          "fill_edge_contact": false,
+          "track_via_min_edge_gap_mm": 0.03142135623730545,
+          "pad_intersections": 0
+        },
+        {
+          "layer": "B.Cu",
+          "filled_polygons": 1,
+          "fill_intersection_area_mm2": 0.0,
+          "fill_edge_contact": false,
+          "track_via_min_edge_gap_mm": 0.0031370849898452458,
+          "pad_intersections": 0
+        }
+      ]
+    }
+  ],
+  "ground": {
+    "ground_pad_count": 26,
+    "all_ground_pads_connected": true,
+    "method": "Shapely copper union per layer; plated GND pads and vias bridge layers",
+    "ground_pads": [
+      "R2.2",
+      "J2.1",
+      "C1.2",
+      "C4.2",
+      "J4.1",
+      "U1.2",
+      "R1.2",
+      "R9.2",
+      "C5.2",
+      "J1.A1",
+      "J1.A12",
+      "J1.B1",
+      "J1.B12",
+      "J1.SH",
+      "J1.SH",
+      "J1.SH",
+      "J1.SH",
+      "R6.2",
+      "C3.2",
+      "J5.2",
+      "J5.6",
+      "C2.2",
+      "J3.3",
+      "J6.2",
+      "C6.2",
+      "R5.2"
+    ]
+  }
+}

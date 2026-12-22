@@ -53,6 +53,11 @@
 <form id="parent-login"><label for="parent-password">Parent password</label><input id="parent-password" type="password" autocomplete="current-password" required><button>Unlock parent settings</button></form>
 <p id="parent-status" role="status">Parent settings are locked.</p>
 <div id="parent-controls" hidden inert><button id="parent-lock" class="secondary">Lock parent settings</button><small>Settings lock after 15 minutes, when you reload the page, or when the dragon restarts.</small>
+<details id="parent-light"><summary>Room lighting</summary><div class="section-content"><form id="light-form">
+<label for="light-curve">Automatic brightness</label><select id="light-curve" disabled><option value="gentle">Gentle (default)</option><option value="bright">Bright</option></select>
+<small>Gentle dims more strongly as the room gets darker. Bright keeps your dragon brighter in everyday room light. Both keep the same very low night glow.</small>
+<button id="save-light" disabled>Save room lighting</button><p id="light-status" role="status" aria-live="polite"></p>
+</form></div></details>
 <details id="parent-wifi"><summary>Home Wi-Fi</summary><div class="section-content"><p>Internet is optional. You can always play by touch or while connected directly to your dragon.</p>
 <button id="scan" type="button">Find my Wi-Fi</button><p id="scan-status" class="status" role="status"></p>
 <form id="wifi"><label for="ssid">Home Wi-Fi name</label><input id="ssid" name="ssid" list="networks" maxlength="32" required autocomplete="off" autocapitalize="none" spellcheck="false"><datalist id="networks"></datalist>
@@ -79,7 +84,7 @@ let parentToken="",onlineState=null,parentExpiry=0,parentTimer;
 const firmwareBoards={s3:{name:'ESP32-S3',file:'dragon-s3.dragon.json'},c3:{name:'ESP32-C3',file:'dragon-c3.dragon.json'}};
 async function loadUpdateBoard(){const token=parentToken;try{const target=await request('/api/update'),board=firmwareBoards[target.board];if(parentToken!==token)return;if(!board)throw Error('Board type could not be identified. Reload before choosing firmware.');$('#update-board').textContent='Detected board: '+board.name+'. Download '+board.file+' for file upload. Direct updates select the matching version automatically.'}catch(error){if(parentToken===token)$('#update-board').textContent='Could not check board type: '+error.message}}
 function lockParent(message="Parent settings are locked."){parentToken="";parentExpiry=0;document.querySelectorAll("#parent-controls details").forEach(panel=>panel.open=false);$("#update-channel").value="release";$("#beta-warning").hidden=true;onlineState=null;$("#update-board").textContent="Checking your board type…";clearTimeout(parentTimer);$("#parent-controls").hidden=true;$("#parent-controls").inert=true;$("#parent-login").hidden=false;$("#parent-password").value="";$("#parent-status").textContent=message;}
-function unlockParent(token){parentToken=token;parentExpiry=Date.now()+15*60*1000;$("#parent-controls").hidden=false;$("#parent-controls").inert=false;$("#parent-login").hidden=true;$("#parent-password").value="";$("#parent-status").textContent="Parent settings unlocked.";clearTimeout(parentTimer);parentTimer=setTimeout(()=>lockParent("Parent session expired. Enter the password again."),15*60*1000);loadUpdateBoard();}
+function unlockParent(token){parentToken=token;parentExpiry=Date.now()+15*60*1000;$("#parent-controls").hidden=false;$("#parent-controls").inert=false;$("#parent-login").hidden=true;$("#parent-password").value="";$("#parent-status").textContent="Parent settings unlocked.";clearTimeout(parentTimer);parentTimer=setTimeout(()=>lockParent("Parent session expired. Enter the password again."),15*60*1000);loadUpdateBoard();loadRoomLighting();}
 let loading=false,commandBusy=false,scanBusy=false,pollTimer,lastState=null,alarmState=null,alarmFieldsLoaded=false,alarmLoading=false;
 function phoneClock(){
  const epoch=Math.floor(Date.now()/1000),validFrom=epoch-86400,validUntil=epoch+400*86400;
@@ -179,6 +184,17 @@ async function initialize(){
  try{const dragons=await request('/api/dragons?catalog=1');await loadLibrary(dragons);$('#brightness').replaceChildren();for(let value=0;value<=100;value+=10){const option=document.createElement('option');option.value=value;option.textContent=value?value+'%':'Off';$('#brightness').append(option)}updateControls();await loadAlarm();await refresh();try{const r=await request('/api/rotation');$('#rotate-enabled').checked=Boolean(r.enabled);$('#rotate-seconds').value=r.seconds;$('#rotate-order').value=r.shuffle}catch(e){}}catch(error){feedback('Could not load your dragons. Reconnect and refresh this page.')}
  clearTimeout(pollTimer);pollTimer=setTimeout(async function poll(){await refresh();if(!collection&&!document.hidden)await initialize();else pollTimer=setTimeout(poll,Math.min(30000,3000*2**pollFailures))},3000);
 }
+async function loadRoomLighting(){
+ const token=parentToken;$('#light-curve').disabled=true;$('#save-light').disabled=true;$('#light-status').textContent='Loading room lighting…';
+ try{const value=await request('/api/light');if(parentToken!==token)return;if(!['bright','gentle'].includes(value.curve))throw Error('Room lighting is unavailable on this firmware.');$('#light-curve').value=value.curve;$('#light-curve').disabled=false;$('#save-light').disabled=false;$('#light-status').textContent=''}
+ catch(error){if(parentToken===token)$('#light-status').textContent=error.message}
+}
+$('#light-form').onsubmit=async event=>{
+ event.preventDefault();const token=parentToken;$('#save-light').disabled=true;$('#light-curve').disabled=true;
+ try{const value=await request('/api/light',{curve:$('#light-curve').value});if(parentToken!==token)return;$('#light-curve').value=value.curve;$('#light-status').textContent='Room lighting saved.'}
+ catch(error){if(parentToken===token)$('#light-status').textContent=error.message}
+ finally{if(parentToken===token){$('#save-light').disabled=false;$('#light-curve').disabled=false}}
+};
 $('#parent-login').onsubmit=async e=>{e.preventDefault();try{const result=await request('/api/parent/login',{password:$('#parent-password').value});unlockParent(result.token)}catch(error){lockParent(error.message)}};
 $('#parent-lock').onclick=async()=>{const logout=request('/api/parent/logout',{});lockParent();try{await logout}catch(e){}};
 $('#retry-wifi').onclick=async()=>{try{await request('/api/wifi/retry',{});await refresh()}catch(error){feedback(error.message)}};

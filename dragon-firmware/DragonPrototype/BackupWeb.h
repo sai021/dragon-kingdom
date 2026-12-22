@@ -4,7 +4,7 @@ bool restoreStoreReady=false;
 bool restoreBlocked=false;
 String hexBytes(const void* data,size_t size){const uint8_t* p=(const uint8_t*)data;String out;out.reserve(size*2);for(size_t i=0;i<size;i++){char pair[3];snprintf(pair,3,"%02x",p[i]);out+=pair;}return out;}
 DragonBackup::Snapshot makeBackup(){
- DragonBackup::Snapshot value{};value.library=library.data;value.library.checksum=DragonLibrary::checksum(value.library);value.alarm=sunrise.settings;value.rotation=rotation.settings;value.dark=ambient.dark;value.bright=ambient.bright;value.calibrated=lightCalibrated;value.check=DragonBackup::checksum(value);return value;
+ DragonBackup::Snapshot value{};value.library=library.data;value.library.checksum=DragonLibrary::checksum(value.library);value.alarm=sunrise.settings;value.rotation=rotation.settings;value.dark=ambient.dark;value.bright=ambient.bright;value.calibrated=lightCalibrated;value.ambientCurve=ambient.curve;value.check=DragonBackup::checksum(value);return value;
 }
 bool queueRestore(const DragonBackup::Snapshot& value){
  DragonBackup::Snapshot check{};
@@ -24,6 +24,7 @@ bool recoverRestore(){
  sunrise.apply(alarm);
  if(value.calibrated){if(!saveLightSettings(value.dark,value.bright))return false;}
  else {if(lightStore.isKey("settings")&&!lightStore.remove("settings"))return false;ambient=AmbientLight{};lightCalibrated=false;}
+ if(!saveLightCurve(value.ambientCurve))return false;
  if(value.reset){Preferences wifi,parent;if(!wifi.begin("dragon-wifi",false)||!parent.begin("dragon-parent",false))return false;if(wifi.isKey("home")&&!wifi.remove("home"))return false;if(parent.isKey("credential")&&!parent.remove("credential"))return false;}
  bool removed=restoreStore.remove("pending");restoreBlocked=!removed;return removed;
 }

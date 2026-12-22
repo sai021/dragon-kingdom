@@ -1,0 +1,46 @@
+{
+  "status": "proposal only - NOT approved routing geometry",
+  "source": "https://jlcpcb.com/impedance",
+  "candidate": "JLC04161H-3313 published 4-layer 1.6mm, 1oz outer / 0.5oz inner",
+  "published_copper_mm": [
+    0.035,
+    0.0152,
+    0.0152,
+    0.035
+  ],
+  "published_dielectric_mm": [
+    0.0994,
+    1.265,
+    0.0994
+  ],
+  "dielectric_Dk": [
+    4.1,
+    4.6,
+    4.1
+  ],
+  "suggested_layer_roles": [
+    "components/signals/power pours",
+    "continuous GND",
+    "power/low-speed",
+    "power pours/signals"
+  ],
+  "screen_geometry_mm": {
+    "width": 0.15,
+    "edge_gap": 0.15,
+    "copper": 0.035,
+    "height_to_GND": 0.0994
+  },
+  "estimated_single_ended_ohm": 49.818471968310725,
+  "estimated_differential_ohm": 88.40376627165189,
+  "target_differential_ohm": 90,
+  "target_tolerance_percent": 10,
+  "omissions": [
+    "soldermask",
+    "trapezoidal etched cross-section",
+    "frequency dependence",
+    "fabrication tolerance",
+    "connector/via discontinuities"
+  ],
+  "power_note": "One-ounce outer copper differs from earlier illustrative 70um example. Use wider/parallel pours and calculate vias; no 15A thermal approval.",
+  "next": "Confirm chosen construction and 90-ohm width/gap in fabricator field solver; then encode native stackup and route."
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "checked_utc": "2026-10-29T10:13:53.2451608Z",
+    "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C185366",
+    "componentCode": "C185366",
+    "componentModelEn": "RC0603FR-07178KL",
+    "stockCount": 4796,
+    "canPresaleNumber": 4708,
+    "assemblyProcess": "SMT"
+  },
+  {
+    "checked_utc": "2026-10-29T10:13:53.74962Z",
+    "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C407591",
+    "componentCode": "C407591",
+    "componentModelEn": "0603WAD3321T5E",
+    "stockCount": 4341,
+    "canPresaleNumber": 4225,
+    "assemblyProcess": "SMT"
+  },
+  {
+    "checked_utc": "2026-10-29T10:13:54.3342576Z",
+    "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C132648",
+    "componentCode": "C132648",
+    "componentModelEn": "RC1206FR-073KL",
+    "stockCount": 251056,
+    "canPresaleNumber": 234865,
+    "assemblyProcess": "SMT"
+  },
+  {
+    "checked_utc": "2026-10-29T10:13:54.8669959Z",
+    "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2867465",
+    "componentCode": "C2867465",
+    "componentModelEn": "TLV76050DBZR",
+    "stockCount": 9776,
+    "canPresaleNumber": 9736,
+    "assemblyProcess": "SMT"
+  },
+  {
+    "checked_utc": "2026-10-29T10:13:55.4581653Z",
+    "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C6949282",
+    "componentCode": "C6949282",
+    "componentModelEn": "PCR1V221MCL1GS",
+    "stockCount": 364,
+    "canPresaleNumber": 358,
+    "assemblyProcess": "SMT"
+  },
+  {
+    "checked_utc": "2026-10-29T10:13:56.0050756Z",
+    "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C581062",
+    "componentCode": "C581062",
+    "componentModelEn": "LTC7001IMSE#PBF",
+    "stockCount": 55,
+    "canPresaleNumber": 35,
+    "assemblyProcess": "SMT"
+  },
+  {
+    "checked_utc": "2026-10-29T10:13:56.5705212Z",
+    "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C690094",
+    "componentCode": "C690094",
+    "componentModelEn": "LTC7001IMSE#TRPBF",
+    "stockCount": 10,
+    "canPresaleNumber": 9,
+    "assemblyProcess": "SMT"
+  },
+  {
+    "checked_utc": "2026-10-29T10:13:57.1108979Z",
+    "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C690093",
+    "componentCode": "C690093",
+    "componentModelEn": "LTC7001HMSE#TRPBF",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "assemblyProcess": "SMT"
+  },
+  {
+    "checked_utc": "2026-10-29T10:13:57.6757124Z",
+    "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C581061",
+    "componentCode": "C581061",
+    "componentModelEn": "LTC7001HMSE#PBF",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "assemblyProcess": "SMT"
+  },
+  {
+    "checked_utc": "2026-10-29T10:13:58.1952167Z",
+    "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C3655320",
+    "componentCode": "C3655320",
+    "componentModelEn": "LTC7001JMSE#TRPBF",
+    "stockCount": 4,
+    "canPresaleNumber": 4,
+    "assemblyProcess": "SMT"
+  },
+  {
+    "checked_utc": "2026-10-29T10:13:58.7526503Z",
+    "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C581060",
+    "componentCode": "C581060",
+    "componentModelEn": "LTC7000IMSE#PBF",
+    "stockCount": 6,
+    "canPresaleNumber": 6,
+    "assemblyProcess": "SMT"
+  },
+  {
+    "checked_utc": "2026-10-29T10:13:59.2966395Z",
+    "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C690081",
+    "componentCode": "C690081",
+    "componentModelEn": "LTC7000IMSE#TRPBF",
+    "stockCount": 79,
+    "canPresaleNumber": 78,
+    "assemblyProcess": "SMT"
+  },
+  {
+    "checked_utc": "2026-10-29T10:13:59.7902053Z",
+    "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C690092",
+    "componentCode": "C690092",
+    "componentModelEn": "LTC7001EMSE#TRPBF",
+    "stockCount": 71,
+    "canPresaleNumber": 45,
+    "assemblyProcess": "SMT"
+  },
+  {
+    "checked_utc": "2026-10-29T10:19:01.4399895Z",
+    "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2872732",
+    "componentCode": "C2872732",
+    "componentModelEn": "TLV76012DBZR",
+    "stockCount": 3621,
+    "canPresaleNumber": 3467,
+    "assemblyProcess": "SMT"
+  },
+  {
+    "checked_utc": "2026-10-29T10:19:03.105996Z",
+    "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C29936",
+    "componentCode": "C29936",
+    "componentModelEn": "CL10B105KA8NNNC",
+    "stockCount": 679724,
+    "canPresaleNumber": 523127,
+    "assemblyProcess": "SMT"
+  },
+  {
+    "checked_utc": "2026-10-29T10:19:04.7773203Z",
+    "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C23185",
+    "componentCode": "C23185",
+    "componentModelEn": "0603WAF499JT5E",
+    "stockCount": 1436066,
+    "canPresaleNumber": 1166690,
+    "assemblyProcess": "SMT"
+  },
+  {
+    "checked_utc": "2026-10-29T10:23:13.1464588Z",
+    "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C861319",
+    "componentCode": "C861319",
+    "componentModelEn": "RT0603BRD0731K2L",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "assemblyProcess": "SMT"
+  },
+  {
+    "checked_utc": "2026-10-29T10:23:13.7392453Z",
+    "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C22938",
+    "componentCode": "C22938",
+    "componentModelEn": "0603WAF2204T5E",
+    "stockCount": 208001,
+    "canPresaleNumber": 183033,
+    "assemblyProcess": "SMT"
+  },
+  {
+    "checked_utc": "2026-10-29T10:24:18.9673771Z",
+    "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C705766",
+    "componentCode": "C705766",
+    "componentModelEn": "RT0603BRD0731K6L",
+    "stockCount": 3310,
+    "canPresaleNumber": 2478,
+    "assemblyProcess": "SMT"
+  },
+  {
+    "checked_utc": "2026-10-29T10:24:21.3684731Z",
+    "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C865399",
+    "componentCode": "C865399",
+    "componentModelEn": "RT0805BRD0731K2L",
+    "stockCount": 4369,
+    "canPresaleNumber": 4281,
+    "assemblyProcess": "SMT"
+  }
+]

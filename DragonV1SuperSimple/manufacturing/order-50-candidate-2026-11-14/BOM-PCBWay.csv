@@ -1,0 +1,15 @@
+Item,Designator,Quantity,Value,Footprint,Manufacturer,MPN,LCSC,Mount,Notes
+1,J1,1,TYPE-C-31-M-12,USB_C_Receptacle_HRO_TYPE-C-31-M-12,HRO Electronics,TYPE-C-31-M-12,C165948,SMD,USB-C 2.0 16-pin receptacle (5A connector; 5A PCB routing target pending physical validation)
+2,C1,1,1000uF 10V,CP_Elec_8x10.2_Compact,ROQANG,VT1A102M0810,C311227,SMD,"C311227 selected; negative stripe faces RIGHT (pad 2 GND); pad 1 LEFT +5V. C5246577 is a land-compatible alternate, not an automatic substitution."
+3,J3,1,TTP223_TOUCH,Conn_1x03_P2.54mm_RightAngle,XFCN,PZ254R-11-03P,C492411,THT,"Right-angle; pins project toward LEFT edge; pin 1 +3V3, pin 2 TOUCH_OUT, pin 3 GND. 2.54mm pitch, 1.0mm PCB holes."
+4,J4,1,PN532_I2C_UART,JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal,JST,SM04B-GHS-TB(LF)(SN),C189870,SMD,"4-pin JST-GH 1.25mm horizontal SMD connector for PN532 NFC (1:GND, 2:+3V3, 3:SDA/TX, 4:SCL/RX)"
+5,J5,1,INMP441_MIC,JST_GH_SM06B-GHS-TB_1x06-1MP_P1.25mm_Horizontal,JST,SM06B-GHS-TB(LF)(SN),C133065,SMD,6-pin JST-GH 1.25mm horizontal SMD connector for INMP441 microphone (reused from Dragon-V2-A0-12-ECO1)
+6,"C2, C3, C4, C5, C6",5,100nF,C_0603_1608Metric,YAGEO,CC0603KRX7R9BB104,C14663,SMD,100nF 50V X7R 0603 MLCC (reused from Dragon-V2-A0-12-ECO1)
+7,"R1, R2",2,5.1k,R_0603_1608Metric,UNI-ROYAL,0603WAF5101T5E,C23186,SMD,5.1kOhm 1% 0603 resistor (USB-C CC1/CC2 Rd pulldown)
+8,R3,1,330R,R_0603_1608Metric,UNI-ROYAL,0603WAF3300T5E,C23138,SMD,"330Ohm 1% 0603 resistor (WS2812B DIN series, reused from Dragon-V2-A0-12-ECO1)"
+9,"R4, R9",2,100k,R_0603_1608Metric,UNI-ROYAL,0603WAF1003T5E,C25803,SMD,"100kOhm 1% 0603 resistor (5V sense upper divider & INMP441 SD pulldown, reused from Dragon-V2-A0-12-ECO1)"
+10,R5,1,20k,R_0603_1608Metric,UNI-ROYAL,0603WAF2002T5E,C4184,SMD,20kOhm 1% 0603 resistor (5V sense lower divider)
+11,R6,1,10k,R_0603_1608Metric,UNI-ROYAL,0603WAF1002T5E,C25804,SMD,"10kOhm 1% 0603 resistor (LDR pulldown divider, reused from Dragon-V2-A0-12-ECO1)"
+12,"R7, R8",2,4.7k,R_0603_1608Metric,UNI-ROYAL,0603WAF4701T5E,C23162,SMD,"4.7kOhm 1% 0603 resistor (PN532 I2C pull-ups, reused from Dragon-V2-A0-12-ECO1)"
+13,U1,1,ESP32_S3_C3_SuperMini,ESP32_SuperMini_Socket_2x08,,CUSTOMER SUPPLIED,,THT / manual,First batch: customer hand-solders SuperMini with male pins on both rows. Do not purchase C492406 (7-pin). Check case clearance before soldering.
+16,LDR1,1,GL5528_THT,LDR_THT_P2.54mm,JCHL,GL5528(10-20),C10081,THT,2-pin through-hole pads along bottom-left board edge for direct-soldered GL5528 LDR

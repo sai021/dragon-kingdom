@@ -1,0 +1,465 @@
+{
+  "scope": "A0-12 analytical and design-data screen; no physical qualification",
+  "selected_inductor": {
+    "L_H": 3.3e-06,
+    "initial_tolerance": 0.2,
+    "DCR_max_Ohm25C": 0.00942,
+    "Isat_A25C_40pct_drop_TYP": 19.4,
+    "Irms_A40K_rise_TYP": 15.1,
+    "body_max_mm": [
+      7.85,
+      8.05,
+      7
+    ],
+    "land_pad_mm": [
+      2.5,
+      7.2
+    ],
+    "land_centres_mm": [
+      [
+        -2.65,
+        0
+      ],
+      [
+        2.65,
+        0
+      ]
+    ],
+    "source": "Coilank APS-F manufacturer PDF APS0770 p2, APS0770M3R3F p7",
+    "qualification": "Hot bias inductance/core losses/fault behavior/assembled temperature unverified; previous Coilcraft Isat used30pct drop, not directly comparable."
+  },
+  "old_75W_15A_screen_superseded": true,
+  "nominal_output_V": 4.7874,
+  "static_voltage_corners": {
+    "initial_R": [
+      4.707348062937064,
+      4.867719930930931
+    ],
+    "independent_R_TCR_100C_sensitivity": [
+      4.686817576980568,
+      4.889066972905169
+    ]
+  },
+  "ripple_cases": [
+    {
+      "VIN_V": 13.5,
+      "VOUT_V": 4.7874,
+      "L_H": 3.3e-06,
+      "ripple_App": 1.8725342868686867,
+      "peak_A": 7.9362671434343435,
+      "valley_A": 6.0637328565656565,
+      "inductor_rms_A": 7.020840314470311,
+      "inductor_DCRmax_loss_W25C": 0.46433251195456665,
+      "input_capacitor_ripple_Arms": 3.3487907944049535,
+      "output_capacitor_ripple_Arms": 0.5405540872952201
+    },
+    {
+      "VIN_V": 13.5,
+      "VOUT_V": 4.7874,
+      "L_H": 2.64e-06,
+      "ripple_App": 2.3406678585858587,
+      "peak_A": 8.17033392929293,
+      "valley_A": 5.829666070707071,
+      "inductor_rms_A": 7.032535851456292,
+      "inductor_DCRmax_loss_W25C": 0.46588079992901027,
+      "input_capacitor_ripple_Arms": 3.3487907944049535,
+      "output_capacitor_ripple_Arms": 0.6756926091190253
+    },
+    {
+      "VIN_V": 13.5,
+      "VOUT_V": 5.0,
+      "L_H": 3.3e-06,
+      "ripple_App": 1.9079685746352413,
+      "peak_A": 7.9539842873176205,
+      "valley_A": 6.0460157126823795,
+      "inductor_rms_A": 7.021635280105077,
+      "inductor_DCRmax_loss_W25C": 0.46443767010420955,
+      "input_capacitor_ripple_Arms": 3.38032717306804,
+      "output_capacitor_ripple_Arms": 0.5507830850855016
+    },
+    {
+      "VIN_V": 13.5,
+      "VOUT_V": 5.0,
+      "L_H": 2.64e-06,
+      "ripple_App": 2.3849607182940518,
+      "peak_A": 8.192480359147027,
+      "valley_A": 5.807519640852974,
+      "inductor_rms_A": 7.033775880396707,
+      "inductor_DCRmax_loss_W25C": 0.4660451095378274,
+      "input_capacitor_ripple_Arms": 3.38032717306804,
+      "output_capacitor_ripple_Arms": 0.688478856356877
+    },
+    {
+      "VIN_V": 15,
+      "VOUT_V": 4.7874,
+      "L_H": 3.3e-06,
+      "ripple_App": 1.9754263127272724,
+      "peak_A": 7.987713156363636,
+      "valley_A": 6.012286843636364,
+      "inductor_rms_A": 7.023189619141572,
+      "inductor_DCRmax_loss_W25C": 0.464643312656857,
+      "input_capacitor_ripple_Arms": 3.2630580481505382,
+      "output_capacitor_ripple_Arms": 0.5702564567086803
+    },
+    {
+      "VIN_V": 15,
+      "VOUT_V": 4.7874,
+      "L_H": 2.64e-06,
+      "ripple_App": 2.4692828909090907,
+      "peak_A": 8.234641445454546,
+      "valley_A": 5.765358554545455,
+      "inductor_rms_A": 7.036200193732269,
+      "inductor_DCRmax_loss_W25C": 0.46636642602633893,
+      "input_capacitor_ripple_Arms": 3.2630580481505382,
+      "output_capacitor_ripple_Arms": 0.7128205708858505
+    },
+    {
+      "VIN_V": 15,
+      "VOUT_V": 5.0,
+      "L_H": 3.3e-06,
+      "ripple_App": 2.0202020202020203,
+      "peak_A": 8.01010101010101,
+      "valley_A": 5.98989898989899,
+      "inductor_rms_A": 7.024250945844856,
+      "inductor_DCRmax_loss_W25C": 0.46478375471890615,
+      "input_capacitor_ripple_Arms": 3.2998316455372216,
+      "output_capacitor_ripple_Arms": 0.5831820900905311
+    },
+    {
+      "VIN_V": 15,
+      "VOUT_V": 5.0,
+      "L_H": 2.64e-06,
+      "ripple_App": 2.5252525252525255,
+      "peak_A": 8.262626262626263,
+      "valley_A": 5.737373737373737,
+      "inductor_rms_A": 7.037855380703073,
+      "inductor_DCRmax_loss_W25C": 0.46658586674829106,
+      "input_capacitor_ripple_Arms": 3.2998316455372216,
+      "output_capacitor_ripple_Arms": 0.728977612613164
+    },
+    {
+      "VIN_V": 15.75,
+      "VOUT_V": 4.7874,
+      "L_H": 3.3e-06,
+      "ripple_App": 2.019522895238095,
+      "peak_A": 8.009761447619047,
+      "valley_A": 5.990238552380952,
+      "inductor_rms_A": 7.024234671979046,
+      "inductor_DCRmax_loss_W25C": 0.4647816010886468,
+      "input_capacitor_ripple_Arms": 3.2197646180358523,
+      "output_capacitor_ripple_Arms": 0.5829860436001633
+    },
+    {
+      "VIN_V": 15.75,
+      "VOUT_V": 4.7874,
+      "L_H": 2.64e-06,
+      "ripple_App": 2.524403619047619,
+      "peak_A": 8.262201809523809,
+      "valley_A": 5.737798190476191,
+      "inductor_rms_A": 7.037830001924485,
+      "inductor_DCRmax_loss_W25C": 0.4665825017010107,
+      "input_capacitor_ripple_Arms": 3.2197646180358523,
+      "output_capacitor_ripple_Arms": 0.7287325545002041
+    },
+    {
+      "VIN_V": 15.75,
+      "VOUT_V": 5.0,
+      "L_H": 3.3e-06,
+      "ripple_App": 2.0683020683020685,
+      "peak_A": 8.034151034151034,
+      "valley_A": 5.9658489658489655,
+      "inductor_rms_A": 7.02541738644843,
+      "inductor_DCRmax_loss_W25C": 0.4649381306549079,
+      "input_capacitor_ripple_Arms": 3.258417399692262,
+      "output_capacitor_ripple_Arms": 0.5970673779498296
+    },
+    {
+      "VIN_V": 15.75,
+      "VOUT_V": 5.0,
+      "L_H": 2.64e-06,
+      "ripple_App": 2.5853775853775853,
+      "peak_A": 8.292688792688793,
+      "valley_A": 5.707311207311207,
+      "inductor_rms_A": 7.039674337040107,
+      "inductor_DCRmax_loss_W25C": 0.46682707914829363,
+      "input_capacitor_ripple_Arms": 3.258417399692262,
+      "output_capacitor_ripple_Arms": 0.7463342224372869
+    },
+    {
+      "VIN_V": 20,
+      "VOUT_V": 4.7874,
+      "L_H": 3.3e-06,
+      "ripple_App": 2.206933370909091,
+      "peak_A": 8.103466685454546,
+      "valley_A": 5.896533314545454,
+      "inductor_rms_A": 7.028931609804059,
+      "inductor_DCRmax_loss_W25C": 0.4654033855993512,
+      "input_capacitor_ripple_Arms": 2.986892725207921,
+      "output_capacitor_ripple_Arms": 0.6370867878889659
+    },
+    {
+      "VIN_V": 20,
+      "VOUT_V": 4.7874,
+      "L_H": 2.64e-06,
+      "ripple_App": 2.7586667136363636,
+      "peak_A": 8.379333356818181,
+      "valley_A": 5.620666643181818,
+      "inductor_rms_A": 7.045153428876509,
+      "inductor_DCRmax_loss_W25C": 0.46755403999898626,
+      "input_capacitor_ripple_Arms": 2.986892725207921,
+      "output_capacitor_ripple_Arms": 0.7963584848612074
+    },
+    {
+      "VIN_V": 20,
+      "VOUT_V": 5.0,
+      "L_H": 3.3e-06,
+      "ripple_App": 2.2727272727272725,
+      "peak_A": 8.136363636363637,
+      "valley_A": 5.863636363636363,
+      "inductor_rms_A": 7.030678542740371,
+      "inductor_DCRmax_loss_W25C": 0.4656347520661157,
+      "input_capacitor_ripple_Arms": 3.031088913245535,
+      "output_capacitor_ripple_Arms": 0.6560798513518474
+    },
+    {
+      "VIN_V": 20,
+      "VOUT_V": 5.0,
+      "L_H": 2.64e-06,
+      "ripple_App": 2.840909090909091,
+      "peak_A": 8.420454545454545,
+      "valley_A": 5.579545454545455,
+      "inductor_rms_A": 7.047876538733788,
+      "inductor_DCRmax_loss_W25C": 0.46791555010330577,
+      "input_capacitor_ripple_Arms": 3.031088913245535,
+      "output_capacitor_ripple_Arms": 0.8200998141898094
+    },
+    {
+      "VIN_V": 26,
+      "VOUT_V": 4.7874,
+      "L_H": 3.3e-06,
+      "ripple_App": 2.367207488111888,
+      "peak_A": 8.183603744055944,
+      "valley_A": 5.816396255944056,
+      "inductor_rms_A": 7.033276093517711,
+      "inductor_DCRmax_loss_W25C": 0.46597888196404175,
+      "input_capacitor_ripple_Arms": 2.7131356073019033,
+      "output_capacitor_ripple_Arms": 0.6833539402445482
+    },
+    {
+      "VIN_V": 26,
+      "VOUT_V": 4.7874,
+      "L_H": 2.64e-06,
+      "ripple_App": 2.9590093601398597,
+      "peak_A": 8.47950468006993,
+      "valley_A": 5.52049531993007,
+      "inductor_rms_A": 7.051924893208209,
+      "inductor_DCRmax_loss_W25C": 0.46845325306881536,
+      "input_capacitor_ripple_Arms": 2.7131356073019033,
+      "output_capacitor_ripple_Arms": 0.8541924253056852
+    },
+    {
+      "VIN_V": 26,
+      "VOUT_V": 5.0,
+      "L_H": 3.3e-06,
+      "ripple_App": 2.447552447552447,
+      "peak_A": 8.223776223776223,
+      "valley_A": 5.776223776223777,
+      "inductor_rms_A": 7.035567455102206,
+      "inductor_DCRmax_loss_W25C": 0.46628255269206315,
+      "input_capacitor_ripple_Arms": 2.7587944369891226,
+      "output_capacitor_ripple_Arms": 0.7065475322250664
+    },
+    {
+      "VIN_V": 26,
+      "VOUT_V": 5.0,
+      "L_H": 2.64e-06,
+      "ripple_App": 3.059440559440559,
+      "peak_A": 8.52972027972028,
+      "valley_A": 5.47027972027972,
+      "inductor_rms_A": 7.055495355493888,
+      "inductor_DCRmax_loss_W25C": 0.4689277385813487,
+      "input_capacitor_ripple_Arms": 2.7587944369891226,
+      "output_capacitor_ripple_Arms": 0.8831844152813331
+    }
+  ],
+  "power_budget_cases": [
+    {
+      "VOUT_V": 4.7874,
+      "buck_efficiency_ASSUMED": 0.9,
+      "auxiliary_input_W_ASSUMED": 4,
+      "total_input_W": 41.23533333333334,
+      "current_at15V_A": 2.7490222222222225,
+      "current_at14_25V_A": 2.8937076023391817,
+      "within45W_nominal": true,
+      "within3A_at14_25V": true
+    },
+    {
+      "VOUT_V": 4.7874,
+      "buck_efficiency_ASSUMED": 0.9,
+      "auxiliary_input_W_ASSUMED": 5,
+      "total_input_W": 42.23533333333334,
+      "current_at15V_A": 2.815688888888889,
+      "current_at14_25V_A": 2.9638830409356727,
+      "within45W_nominal": true,
+      "within3A_at14_25V": true
+    },
+    {
+      "VOUT_V": 4.7874,
+      "buck_efficiency_ASSUMED": 0.94,
+      "auxiliary_input_W_ASSUMED": 4,
+      "total_input_W": 39.65085106382979,
+      "current_at15V_A": 2.643390070921986,
+      "current_at14_25V_A": 2.7825158641284062,
+      "within45W_nominal": true,
+      "within3A_at14_25V": true
+    },
+    {
+      "VOUT_V": 4.7874,
+      "buck_efficiency_ASSUMED": 0.94,
+      "auxiliary_input_W_ASSUMED": 5,
+      "total_input_W": 40.65085106382979,
+      "current_at15V_A": 2.7100567375886526,
+      "current_at14_25V_A": 2.8526913027248977,
+      "within45W_nominal": true,
+      "within3A_at14_25V": true
+    },
+    {
+      "VOUT_V": 4.7874,
+      "buck_efficiency_ASSUMED": 0.96,
+      "auxiliary_input_W_ASSUMED": 4,
+      "total_input_W": 38.908125000000005,
+      "current_at15V_A": 2.593875,
+      "current_at14_25V_A": 2.7303947368421055,
+      "within45W_nominal": true,
+      "within3A_at14_25V": true
+    },
+    {
+      "VOUT_V": 4.7874,
+      "buck_efficiency_ASSUMED": 0.96,
+      "auxiliary_input_W_ASSUMED": 5,
+      "total_input_W": 39.908125000000005,
+      "current_at15V_A": 2.660541666666667,
+      "current_at14_25V_A": 2.800570175438597,
+      "within45W_nominal": true,
+      "within3A_at14_25V": true
+    },
+    {
+      "VOUT_V": 4.889066972905169,
+      "buck_efficiency_ASSUMED": 0.9,
+      "auxiliary_input_W_ASSUMED": 4,
+      "total_input_W": 42.026076455929086,
+      "current_at15V_A": 2.8017384303952726,
+      "current_at14_25V_A": 2.949198347784497,
+      "within45W_nominal": true,
+      "within3A_at14_25V": true
+    },
+    {
+      "VOUT_V": 4.889066972905169,
+      "buck_efficiency_ASSUMED": 0.9,
+      "auxiliary_input_W_ASSUMED": 5,
+      "total_input_W": 43.026076455929086,
+      "current_at15V_A": 2.868405097061939,
+      "current_at14_25V_A": 3.0193737863809886,
+      "within45W_nominal": true,
+      "within3A_at14_25V": false
+    },
+    {
+      "VOUT_V": 4.889066972905169,
+      "buck_efficiency_ASSUMED": 0.94,
+      "auxiliary_input_W_ASSUMED": 4,
+      "total_input_W": 40.40794554291083,
+      "current_at15V_A": 2.693863036194055,
+      "current_at14_25V_A": 2.8356453012569003,
+      "within45W_nominal": true,
+      "within3A_at14_25V": true
+    },
+    {
+      "VOUT_V": 4.889066972905169,
+      "buck_efficiency_ASSUMED": 0.94,
+      "auxiliary_input_W_ASSUMED": 5,
+      "total_input_W": 41.40794554291083,
+      "current_at15V_A": 2.760529702860722,
+      "current_at14_25V_A": 2.9058207398533917,
+      "within45W_nominal": true,
+      "within3A_at14_25V": true
+    },
+    {
+      "VOUT_V": 4.889066972905169,
+      "buck_efficiency_ASSUMED": 0.96,
+      "auxiliary_input_W_ASSUMED": 4,
+      "total_input_W": 39.649446677433524,
+      "current_at15V_A": 2.643296445162235,
+      "current_at14_25V_A": 2.7824173106970895,
+      "within45W_nominal": true,
+      "within3A_at14_25V": true
+    },
+    {
+      "VOUT_V": 4.889066972905169,
+      "buck_efficiency_ASSUMED": 0.96,
+      "auxiliary_input_W_ASSUMED": 5,
+      "total_input_W": 40.649446677433524,
+      "current_at15V_A": 2.7099631118289014,
+      "current_at14_25V_A": 2.8525927492935805,
+      "within45W_nominal": true,
+      "within3A_at14_25V": true
+    }
+  ],
+  "matrix_capacitor_sensitivity": [
+    {
+      "matrix_C_F": 0.0001,
+      "path_R_Ohm_ASSUMED": 0.012,
+      "RC_zero_Hz": 132629.1192432461,
+      "effective_C_F_3kHz": 9.994886213497695e-05,
+      "effective_C_F_30kHz": 9.513263127416526e-05
+    },
+    {
+      "matrix_C_F": 0.00022,
+      "path_R_Ohm_ASSUMED": 0.012,
+      "RC_zero_Hz": 60285.96329238459,
+      "effective_C_F_3kHz": 0.0002194565511804301,
+      "effective_C_F_30kHz": 0.00017633377848487116
+    },
+    {
+      "matrix_C_F": 0.00047,
+      "path_R_Ohm_ASSUMED": 0.012,
+      "RC_zero_Hz": 28218.961541116198,
+      "effective_C_F_3kHz": 0.00046474736300226887,
+      "effective_C_F_30kHz": 0.0002206351714886095
+    },
+    {
+      "matrix_C_F": 0.001,
+      "path_R_Ohm_ASSUMED": 0.012,
+      "RC_zero_Hz": 13262.911924324611,
+      "effective_C_F_3kHz": 0.0009513263127416526,
+      "effective_C_F_30kHz": 0.0001634947881672118
+    }
+  ],
+  "independent_design_data_checks": {
+    "checked": true,
+    "passed": true,
+    "checks": {
+      "controller_exact": true,
+      "ten_pin_map": true,
+      "pin6_switch_to_L2": true,
+      "pin8_input": true,
+      "pin9_power_ground": true,
+      "pin3_analogue_ground": true,
+      "bootstrap_between7and6": true,
+      "no_external_buck_gate_drive": true
+    },
+    "observed_U4_mpn": "TPS56838RPAR"
+  },
+  "native_footprint_checks": {
+    "performed": true,
+    "passed": true,
+    "scope": "numbered pads and critical anchor dimensions, not complete board DRC or stencil acceptance"
+  },
+  "guarantees": {
+    "temperature": false,
+    "loop_stability": false,
+    "matrix_voltage_limits": false,
+    "fault_peak_below5_5V": false
+  },
+  "physical_tests_performed": false,
+  "note": "Efficiency/auxiliary/inductance/fault-path inputs include assumptions. Matrix capacitors behind an eFuse remain part of the dynamic load. Input includes auxiliary logic power; 45W is not the LED budget."
+}

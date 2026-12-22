@@ -1,0 +1,12 @@
+(footprint "MountingHole_3.05mm_NPTH"
+  (version 20241229)
+  (generator "dragon_v1_simplified")
+  (layer "F.Cu")
+  (descr "2.95mm NPTH Alignment/Mounting Hole for V1 USB-C Bay Posts (2.90mm OD)")
+  (attr board_only exclude_from_pos_files exclude_from_bom)
+  (property "Reference" "REF**" (at 0 -2.0 0) (layer "F.Fab") (uuid "44444444-4444-4444-4444-444444444401") (effects (font (size 0.7 0.7) (thickness 0.12)) (hide yes)))
+  (property "Value" "M3_NPTH" (at 0 2.0 0) (layer "F.Fab") (uuid "44444444-4444-4444-4444-444444444402") (effects (font (size 0.7 0.7) (thickness 0.12)) (hide yes)))
+  (fp_circle (center 0 0) (end 1.48 0) (stroke (width 0.1) (type solid)) (fill none) (layer "F.Fab") (uuid "44444444-4444-4444-4444-444444444403"))
+  (fp_rect (start -1.50 -1.50) (end 1.50 1.50) (stroke (width 0.05) (type solid)) (fill none) (layer "F.CrtYd") (uuid "44444444-4444-4444-4444-444444444404"))
+  (pad "" np_thru_hole circle (at 0 0) (size 2.95 2.95) (drill 2.95) (layers "*.Cu" "*.Mask") (uuid "44444444-4444-4444-4444-444444444405"))
+)

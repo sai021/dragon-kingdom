@@ -1,0 +1,128 @@
+﻿Reference,Value,MPN,LCSC,Footprint,DNP,Review note
+J1,USB-C POWER + USB2,DX07S016JA1R1500,C3197885,Connector_USB:USB_C_Receptacle_JAE_DX07S016JA1R1500,False,45W/3A input. Controlled JAE land retained;0.60mm locator-slot process needs factory acceptance.
+C1,4.7u 50V X7R,GRM32ER71H475KA88L,C86052,Capacitor_SMD:C_1210_3225Metric,False,
+D3,TPD2EUSB30,TPD2EUSB30DRTR,C97502,Package_TO_SOT_SMD:Texas_DRT-3,False,
+R5,22R,0603WAF220JT5E,C23345,Resistor_SMD:R_0603_1608Metric,False,
+R6,22R,0603WAF220JT5E,C23345,Resistor_SMD:R_0603_1608Metric,False,
+U1,STUSB4500QTR,STUSB4500QTR,C2678061,Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm,False,"Factory-program15V3A sink PDO;LED permission requires actual sufficient contract, not merely a power-good flag."
+D4,BAT54WS,BAT54WS-7-F,C124205,Diode_SMD:D_SOD-323,False,
+C4,1u 50V,CL21B105KBFNNNE,C28323,Capacitor_SMD:C_0805_2012Metric,False,
+C5,1u,CL10B105KA8NNNC,C29936,Capacitor_SMD:C_0603_1608Metric,False,
+C6,1u,CL10B105KA8NNNC,C29936,Capacitor_SMD:C_0603_1608Metric,False,
+R7,3k 0.25W,RC1206FR-073KL,C132648,Resistor_SMD:R_1206_3216Metric,False,Parallel1.5k discharge;verify protected-rail15V-to5V timing.
+R8,3k 0.25W,RC1206FR-073KL,C132648,Resistor_SMD:R_1206_3216Metric,False,Parallel1.5k discharge;verify protected-rail15V-to5V timing.
+R4,1k 0.5W,RC2010FK-071KL,C723477,Resistor_SMD:R_2010_5025Metric,False,
+R9,100k,0603WAF1003T5E,C25803,Resistor_SMD:R_0603_1608Metric,False,
+R11,10k,0603WAF1002T5E,C25804,Resistor_SMD:R_0603_1608Metric,False,
+R13,10k,0603WAF1002T5E,C25804,Resistor_SMD:R_0603_1608Metric,False,
+R14,4.7k,0603WAF4701T5E,C23162,Resistor_SMD:R_0603_1608Metric,False,
+R15,4.7k,0603WAF4701T5E,C23162,Resistor_SMD:R_0603_1608Metric,False,
+U2,AP63203WU-7,AP63203WU-7,C780769,Package_TO_SOT_SMD:TSOT-23-6,False,2A logic buck;3.3V system allocation initially1A. It operates at defaultUSB5V with LEDs disabled.
+C8,100n,CC0603KRX7R9BB104,C14663,Capacitor_SMD:C_0603_1608Metric,False,
+L1,4.7uH,SPM6530T-4R7M,C76857,Local:TDK_SPM6530T,False,Retained reviewed land pending compact logic-inductor qualification;do not silently change Isat.
+C9,10u 50V,CL32B106KBJNNNE,C138687,Capacitor_SMD:C_1210_3225Metric,False,
+C10,22u 25V X5R,CL21A226MAYNNNE,C602037,Capacitor_SMD:C_0805_2012Metric,False,
+C11,22u 25V X5R,CL21A226MAYNNNE,C602037,Capacitor_SMD:C_0805_2012Metric,False,
+U3,ESP32-S3-WROOM-1-N16R8,ESP32-S3-WROOM-1-N16R8,C2913202,RF_Module:ESP32-S3-WROOM-1,False,ADC1 GPIO1/2/8/9/10 assigned telemetry/light/NTC. GPIO35/36/37 reserved for octalPSRAM;straps unused exceptBOOT. A0-12firmware pinmap differs.
+R18,10k,0603WAF1002T5E,C25804,Resistor_SMD:R_0603_1608Metric,False,
+R19,10k,0603WAF1002T5E,C25804,Resistor_SMD:R_0603_1608Metric,False,
+C13,10u 25V X5R,CL21A106KAYNNNE,C15850,Capacitor_SMD:C_0805_2012Metric,False,
+C14,100n,CC0603KRX7R9BB104,C14663,Capacitor_SMD:C_0603_1608Metric,False,
+SW1,RESET,PTS810SJM250SMTRLFS,C116501,Button_Switch_SMD:SW_SPST_PTS810,False,
+SW2,BOOT,PTS810SJM250SMTRLFS,C116501,Button_Switch_SMD:SW_SPST_PTS810,False,
+J2,FACTORY UART,,,Local:Factory_UART_Pogo_2x03,True,Unfitted six-pad programming fixture;no purchase item.
+U4,TPS56838RPAR,TPS56838RPAR,C37533416,Local:TI_RPA0010A_TPS5683x,False,"FCCM8A integrated converter,500kHz,30.1k high current-limit MODE.7A thermal/load-transient qualification required."
+L2,3.3uH,APS0770M3R3F,C49261228,Local:Coilank_APS0770,False,"Coilank APS-F: 3.3uH +/-20%, DCRmax9.42mOhm25C; Isat19.4A TYP at40pct drop, Irms15.1A TYP at40C rise; 7mm max height. Hot bias/core loss and assembled 7A thermal qualification remain open."
+C15,10u 50V,CL32B106KBJNNNE,C138687,Capacitor_SMD:C_1210_3225Metric,False,
+C16,10u 50V,CL32B106KBJNNNE,C138687,Capacitor_SMD:C_1210_3225Metric,False,
+C17,10u 50V,CL32B106KBJNNNE,C138687,Capacitor_SMD:C_1210_3225Metric,False,
+C21,100n,CC0603KRX7R9BB104,C14663,Capacitor_SMD:C_0603_1608Metric,False,
+C18,100n,CC0603KRX7R9BB104,C14663,Capacitor_SMD:C_0603_1608Metric,False,
+C19,47n,CL10B473KB8NNNC,C1622,Capacitor_SMD:C_0603_1608Metric,False,
+C31,10u 50V,CL32B106KBJNNNE,C138687,Capacitor_SMD:C_1210_3225Metric,False,
+C32,10u 50V,CL32B106KBJNNNE,C138687,Capacitor_SMD:C_1210_3225Metric,False,
+C33,10u 50V,CL32B106KBJNNNE,C138687,Capacitor_SMD:C_1210_3225Metric,False,
+C34,10u 50V,CL32B106KBJNNNE,C138687,Capacitor_SMD:C_1210_3225Metric,False,
+C35,10u 50V,CL32B106KBJNNNE,C138687,Capacitor_SMD:C_1210_3225Metric,False,
+C36,10u 50V,CL32B106KBJNNNE,C138687,Capacitor_SMD:C_1210_3225Metric,False,
+R20,10k,0603WAF1002T5E,C25804,Resistor_SMD:R_0603_1608Metric,False,DefaultOFF;GPIOresetpulls cannot enable the converter.
+R21,30.1k,0603WAF3012T5E,C23000,Resistor_SMD:R_0603_1608Metric,False,High valley limit;10k low-limit mode is not approved at7A.
+R22,68.1k 0.1% 25ppm,RT0603BRD0768K1L,C861521,Resistor_SMD:R_0603_1608Metric,False,
+R26,1.69k 0.1% 25ppm,RT0603BRD071K69L,C861204,Resistor_SMD:R_0603_1608Metric,False,Series69.79k total preserves~4.7874V.0R factoryoption gives4.686V only after matrix-voltage review.
+R23,10k 0.1% 25ppm,RT0603BRD0710KL,C95204,Resistor_SMD:R_0603_1608Metric,False,
+R24,10k,0603WAF1002T5E,C25804,Resistor_SMD:R_0603_1608Metric,False,
+R30,0R,0603WAF0000T5E,C21189,Resistor_SMD:R_0603_1608Metric,False,Loop-injection link;default0R. Network analyzer substitution requires revised DC setpoint calculation.
+C20,150p C0G,CL10C151JB8NNNC,C37298,Capacitor_SMD:C_0603_1608Metric,False,Feed-forward reference starting value;attached panel capacitance must be included in stability testing.
+NT1,AGND Kelvin tie,,,NetTie:NetTie-2_SMD_Pad0.5mm,False,Quiet analog return to controller ground;no load current through AGND.
+F1,4A 125V fast fuse,0451004.MRL,C27515,Fuse:Fuse_Littelfuse-NANO2-451_453,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+D1,TVS1800DRVR,TVS1800DRVR,C2649846,Local:TI_DRV0006A_TVS1800,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+U14,TPS259470ARPWR,TPS259470ARPWR,C3662799,Local:TI_RPW0010A_TPS25947,False,"Always enabled by UV divider,auto-retry active current limit,true reverse block. Pin4 may optionally feed independent digital status; leave NC in minimum population."
+R61,23.2k 1%,0603WAF2322T5E,C23346,Resistor_SMD:R_0603_1608Metric,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+R62,10k 1%,0603WAF1002T5E,C25804,Resistor_SMD:R_0603_1608Metric,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+R63,137k 1%,0603WAF1373T5E,C22872,Resistor_SMD:R_0603_1608Metric,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+R64,10k 1%,0603WAF1002T5E,C25804,Resistor_SMD:R_0603_1608Metric,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+R65,1.05k 1%,0603WAF1051T5E,C22832,Resistor_SMD:R_0603_1608Metric,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+C58,3.3n 50V X7R,CC0603KRX7R9BB332,C107088,Capacitor_SMD:C_0603_1608Metric,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+C59,1u 50V X7R,CL21B105KBFNNNE,C28323,Capacitor_SMD:C_0805_2012Metric,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+C60,1u 50V X7R,CL21B105KBFNNNE,C28323,Capacitor_SMD:C_0805_2012Metric,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+U9,TPS259480AYWPR,TPS259480AYWPR,C22421991,Local:TI_YWP0012A_TPS25948,False,Auto-retry active current limiter; OV and short do not hardware-latch. IN5/12 and OUT6/11 can merge same-net columns for ordinary fanout.
+R48,604R 1%,0603WAF6040T5E,C32183,Resistor_SMD:R_0603_1608Metric,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+R49,1k 1%,0603WAF1001T5E,C21190,Resistor_SMD:R_0603_1608Metric,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+R50,100k 1%,0603WAF1003T5E,C25803,Resistor_SMD:R_0603_1608Metric,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+R52,10k 1%,0603WAF1002T5E,C25804,Resistor_SMD:R_0603_1608Metric,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+R53,33.2k 0.1% 25ppm,RT0603BRD0733K2L,C705767,Resistor_SMD:R_0603_1608Metric,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+R73,549R 1% 100ppm,0603WAF5490T5E,C23079,Resistor_SMD:R_0603_1608Metric,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+R54,10k 0.1% 25ppm,RT0603BRD0710KL,C95204,Resistor_SMD:R_0603_1608Metric,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+R36,10k 1%,0603WAF1002T5E,C25804,Resistor_SMD:R_0603_1608Metric,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+C47,3.3n 50V X7R,CC0603KRX7R9BB332,C107088,Capacitor_SMD:C_0603_1608Metric,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+C48,1u 50V X7R,CL21B105KBFNNNE,C28323,Capacitor_SMD:C_0805_2012Metric,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+C49,1u 50V X7R,CL21B105KBFNNNE,C28323,Capacitor_SMD:C_0805_2012Metric,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+U6,TMUX1511RSVR,TMUX1511RSVR,C2673275,Local:TI_RSV0016A_TMUX1511,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+R51,10k 1%,0603WAF1002T5E,C25804,Resistor_SMD:R_0603_1608Metric,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+R66,10k 1%,0603WAF1002T5E,C25804,Resistor_SMD:R_0603_1608Metric,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+R67,100k 1%,0603WAF1003T5E,C25803,Resistor_SMD:R_0603_1608Metric,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+R68,150k 1%,0603WAF1503T5E,C22807,Resistor_SMD:R_0603_1608Metric,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+R69,10k 1%,0603WAF1002T5E,C25804,Resistor_SMD:R_0603_1608Metric,False,"Accepted lower ADC voltage: powered ratio17.5,off ratio16 with100k ADCpulldown."
+R70,100k 1%,0603WAF1003T5E,C25803,Resistor_SMD:R_0603_1608Metric,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+R71,100k 1%,0603WAF1003T5E,C25803,Resistor_SMD:R_0603_1608Metric,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+C61,100n 50V X7R,CC0603KRX7R9BB104,C14663,Capacitor_SMD:C_0603_1608Metric,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+C62,100n 50V X7R,CC0603KRX7R9BB104,C14663,Capacitor_SMD:C_0603_1608Metric,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+C63,100n 50V X7R,CC0603KRX7R9BB104,C14663,Capacitor_SMD:C_0603_1608Metric,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+C64,100n 50V X7R,CC0603KRX7R9BB104,C14663,Capacitor_SMD:C_0603_1608Metric,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+U12,TLV803EA29VDBZR,TLV803EA29VDBZR,C5797611,Package_TO_SOT_SMD:SOT-23,False,V pinout RESET1 VDD2 GND3. Open-drain2.93V nominal200ms reset; gates TMUX through ESP_EN. Remove oldC12; RESET timing50us max only at specified10pF/10%overdrive.
+C65,100n 50V X7R,CC0603KRX7R9BB104,C14663,Capacitor_SMD:C_0603_1608Metric,False,See COMPACT-PROTECTION-A0-12.md; no physical qualification implied.
+R32,0R,0603WAF0000T5E,C21189,Resistor_SMD:R_0603_1608Metric,False,Shared default-OFF MCU request. V2 firmware must verify actual PD contract before assertion and latch faults OFF until deliberate recovery.
+U7,SN74LVC1T45DBVR,SN74LVC1T45DBVR,C7843,Package_TO_SOT_SMD:SOT-23-6,False,Retained specifiedIoff/zero-rail isolation. DIN pulldown defines off state.
+C42,100n,CC0603KRX7R9BB104,C14663,Capacitor_SMD:C_0603_1608Metric,False,
+C51,100n,CC0603KRX7R9BB104,C14663,Capacitor_SMD:C_0603_1608Metric,False,
+R38,330R,0603WAF3300T5E,C23138,Resistor_SMD:R_0603_1608Metric,False,
+R39,100k,0603WAF1003T5E,C25803,Resistor_SMD:R_0603_1608Metric,False,
+R56,100k,0603WAF1003T5E,C25803,Resistor_SMD:R_0603_1608Metric,False,
+J3,MATRIX POWER,B2P-VH(LF)(SN),C160315,Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical,False,Single10A-ratedVH circuit with16AWG factory harness. FactoryYsplit to two matrix feeds;sample contact/temperature verification required.
+J5,MATRIX DATA,S2B-PH-K-S(LF)(SN),C173752,Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal,False,Signal only;never carriesLEDpower.
+LDR1,GL5528,GL5528(10-20),C10081,Local:JCHL_GL5528_P3.4mm,False,3.4mm leadpitch;factory forming/ambient calibration and matrix-light shielding required.
+R40,10k 1%,0603WAF1002T5E,C25804,Resistor_SMD:R_0603_1608Metric,False,
+C43,100n,CC0603KRX7R9BB104,C14663,Capacitor_SMD:C_0603_1608Metric,False,
+R37,10k 1%,0603WAF1002T5E,C25804,Resistor_SMD:R_0603_1608Metric,False,
+TH1,10k B3950,CMFA 103F3950,C2889049,Resistor_SMD:R_0603_1608Metric,False,Locate beside main converter;pilot determines thermal derating.
+C41,100n,CC0603KRX7R9BB104,C14663,Capacitor_SMD:C_0603_1608Metric,False,
+J6,INMP441,SM06B-GHS-TB(LF)(SN),C133065,Connector_JST:JST_GH_SM06B-GHS-TB_1x06-1MP_P1.25mm_Horizontal,False,FactoryGH-to-module harness;PCB pin order unchanged;local module bypass still required.
+R41,10k,0603WAF1002T5E,C25804,Resistor_SMD:R_0603_1608Metric,False,
+C44,100n,CC0603KRX7R9BB104,C14663,Capacitor_SMD:C_0603_1608Metric,False,
+J7,PN532 SPI,SM08B-GHS-TB(LF)(SN),C265111,Connector_JST:JST_GH_SM08B-GHS-TB_1x08-1MP_P1.25mm_Horizontal,False,Factoryharness includesauxiliaryRSTPD_N;never driveRSTOUT. SeeMODULE-HARNESSES.md.
+R42,10k,0603WAF1002T5E,C25804,Resistor_SMD:R_0603_1608Metric,False,
+R43,10k,0603WAF1002T5E,C25804,Resistor_SMD:R_0603_1608Metric,False,
+R44,10k,0603WAF1002T5E,C25804,Resistor_SMD:R_0603_1608Metric,False,
+C45,10u 25V X5R,CL21A106KAYNNNE,C15850,Capacitor_SMD:C_0805_2012Metric,False,
+J8,TTP223 SIDE,SM03B-GHS-TB(LF)(SN),C514175,Connector_JST:JST_GH_SM03B-GHS-TB_1x03-1MP_P1.25mm_Horizontal,False,FactoryGH-to-touchboard harness;side module is independently supported.
+R45,100k,0603WAF1003T5E,C25803,Resistor_SMD:R_0603_1608Metric,False,
+C46,100n,CC0603KRX7R9BB104,C14663,Capacitor_SMD:C_0603_1608Metric,False,
+TP1,GND,,,Local:Factory_TestPoint_D1.5mm,False,Factory1.0mm probe;1.5mm exposed pad. Confirm fixture alignment/access.
+TP2,VIN_PD,,,Local:Factory_TestPoint_D1.5mm,False,Factory1.0mm probe;1.5mm exposed pad. Confirm fixture alignment/access.
+TP3,+3V3,,,Local:Factory_TestPoint_D1.5mm,False,Factory1.0mm probe;1.5mm exposed pad. Confirm fixture alignment/access.
+TP4,LED_5V,,,Local:Factory_TestPoint_D1.5mm,False,Factory1.0mm probe;1.5mm exposed pad. Confirm fixture alignment/access.
+TP5,LED_ENABLE,,,Local:Factory_TestPoint_D1.5mm,False,Factory1.0mm probe;1.5mm exposed pad. Confirm fixture alignment/access.
+TP6,I2C_SDA,,,Local:Factory_TestPoint_D1.5mm,False,Factory1.0mm probe;1.5mm exposed pad. Confirm fixture alignment/access.
+TP7,I2C_SCL,,,Local:Factory_TestPoint_D1.5mm,False,Factory1.0mm probe;1.5mm exposed pad. Confirm fixture alignment/access.
+TP8,PD_OK3_N,,,Local:Factory_TestPoint_D1.5mm,False,Factory1.0mm probe;1.5mm exposed pad. Confirm fixture alignment/access.
+TP9,NTC_ADC,,,Local:Factory_TestPoint_D1.5mm,False,Factory1.0mm probe;1.5mm exposed pad. Confirm fixture alignment/access.

@@ -1,0 +1,17 @@
+{
+  "scope": "L2 replacement identity only; other parts retain their dated snapshots. No stock allocation.",
+  "parts": [
+    {
+      "componentCode": "C49261228",
+      "componentBrandEn": "COILANK INTERNATIONAL",
+      "componentModelEn": "APS0770M3R3F",
+      "stockCount": 735,
+      "canPresaleNumber": 735,
+      "componentLibraryType": "expand",
+      "expected_MPN": "APS0770M3R3F",
+      "exact_MPN_match": true,
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C49261228",
+      "checked_at_UTC": "2026-11-07T09:09:23.240257+00:00"
+    }
+  ]
+}

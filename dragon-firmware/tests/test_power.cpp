@@ -7,6 +7,7 @@ int main(){
  assert(MAX_TOTAL_MA==2400&&BASE_TOTAL_MA==264);
  assert(!networkBudgetAvailable(0)&&!networkBudgetAvailable(300)&&networkBudgetAvailable(400));
  assert(runtimeReserve(300)==200&&runtimeReserve(400)==250);
+ assert(channelCurrentMa(300)==20&&channelCurrentMa(400)==20&&channelCurrentMa(500)==13&&channelCurrentMa(2400)==13);
  // Neutral and near-neutral colours remain neutral at the visible floor;
  // primaries do not acquire other channels, and black/zero remain black.
  auto white=visibleScale({20,20,20},1,1000);assert(white.r==1&&white.g==1&&white.b==1);
@@ -44,6 +45,14 @@ int main(){
  // fund that, strict current limiting wins over visibility.
  for(unsigned budget=64;budget<=200;budget++){
   for(auto& c:f)c={204,204,204};capVisibleCurrent(f,budget);assert(estimatedMilliAmps(f)<=budget);
+  for(auto c:f)assert(c.r==c.g&&c.g==c.b);
+ }
+ // External output retains a conservative 13 mA/channel measured-panel
+ // estimate across the whole budget range, including full-white frames.
+ for(unsigned budget=64;budget<=MAX_TOTAL_MA;budget++){
+  for(auto& c:f)c={255,255,255};
+  capVisibleCurrent(f,budget,Config::PRODUCT_CHANNEL_MA);
+  assert(estimatedMilliAmps(f,Config::PRODUCT_CHANNEL_MA)<=budget);
   for(auto c:f)assert(c.r==c.g&&c.g==c.b);
  }
  puts("PASS: RGB load limiting across all panel budgets.");

@@ -48,11 +48,11 @@ struct StartupPower {
  void pattern(RGB* frame,uint8_t level,const Wiring& wiring) const {
   clear(frame);
   const uint16_t litRows=rows[level],channels=litRows*8*3;
-  const uint32_t sum=uint32_t(levels[level]-BASE_TOTAL_MA)*255/20;
+  const uint32_t sum=uint32_t(levels[level]-BASE_TOTAL_MA)*255/channelCurrentMa(levels[level]);
   const uint16_t value=sum/channels,extra=sum%channels;
   for(int y=8-litRows;y<8;y++)for(int x=0;x<8;x++){
    const int channel=((y-(8-litRows))*8+x)*3;
-   RGB c={uint8_t(value+(channel<extra)),uint8_t(value+(channel+1<extra)),uint8_t(value+(channel+2<extra))};
+   RGB c={clampByte(value+(channel<extra)),clampByte(value+(channel+1<extra)),clampByte(value+(channel+2<extra))};
    frame[logicalIndex(x,y,wiring)]=c;
   }
  }

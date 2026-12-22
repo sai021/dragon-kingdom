@@ -1,0 +1,61 @@
+{
+  "method": "analytical screening only; assumptions are not measured values",
+  "nominal_switching_hz": 215517.24137931035,
+  "nominal_inductor_ripple_A_pp": 5.2727272727272725,
+  "nominal_inductor_peak_A_at_15A": 17.636363636363637,
+  "inductor_ripple_A_pp_at_21V_minus20percent_initial_and_assumed30percent_bias_L": 9.565038136466708,
+  "inductor_peak_A_at_21V_minus20percent_initial_and_assumed30percent_bias_L": 19.782519068233356,
+  "output_feedback_nominal_V": 4.799979112271541,
+  "output_feedback_static_1percent_reference_and_resistor_range_V": [
+    4.673563889046869,
+    4.929594638816362
+  ],
+  "uvlo_rising_nominal_V": 17.617582417582415,
+  "uvlo_falling_nominal_V": 15.127582417582415,
+  "uvlo_rising_resistor1percent_and_threshold_limits_V": [
+    16.773707322380588,
+    18.487728271728272
+  ],
+  "estimated_LED_converter_loss_W_at_assumed92percent": 6.521739130434781,
+  "estimated_input_W_including_4W_aux_and_two_13milliohm_switches": 86.00250716090225,
+  "input_budget_caveat": "Estimate excludes F1 hot loss, eFuse, F2, connector/harness, PCB copper and real converter efficiency.",
+  "estimated_PD_current_A_at20V": 4.300125358045113,
+  "shunt_drop_V_at15A": 0.015,
+  "shunt_loss_W_at15A": 0.225,
+  "candidate_fuses_nominal_cold_only": {
+    "F1_0453010.MR_resistance_ohm": 0.0056,
+    "F1_loss_W_at_estimated_PD_current": 0.10355003733145463,
+    "F2_0456025.ER_resistance_ohm": 0.00192,
+    "F2_loss_W_at15A": 0.432,
+    "caveat": "Datasheet resistance is measured at 10% rating, 25C. Hot loss, fault coordination and ambient derating remain unverified."
+  },
+  "illustrative_50mm_by10mm_70um_copper_supply_and_return": {
+    "temperature_assumption_C": 20,
+    "loop_resistance_ohm": 0.0024628571428571434,
+    "drop_V_at15A": 0.03694285714285715,
+    "dissipation_W_at15A": 0.5541428571428573,
+    "excludes": "vias, pads, fuses, connectors, harness and temperature rise"
+  },
+  "current_limit_screen": {
+    "mode": "external shunt, LM5145 Figure 8-9",
+    "sense_resistance_ohm": 0.005,
+    "RILIM_ohm": 866,
+    "valley_limit_nominal_A": 17.32,
+    "average_limit_nominal_A": 19.956363636363637,
+    "shunt_loss_W_at15A_20Vin": 0.84375,
+    "bounds_note": "corner screen: source current 90-110uA, comparator -8 to +3.5mV, resistors +/-1%; shunt TCR and frequency uncertainty excluded; not signoff",
+    "screened_average_range_A": [
+      16.744683794695263,
+      25.835569573283856
+    ]
+  },
+  "not_verified": [
+    "full switching-level compensation phase/gain margin",
+    "MOSFET switching loss and SOA",
+    "capacitor effective capacitance/ESR/ripple heating",
+    "PCB temperature rise",
+    "USB impedance or routed copper",
+    "PD inrush/compliance",
+    "fault protection coordination"
+  ]
+}

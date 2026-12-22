@@ -6,6 +6,12 @@ matrix behind a dragon face.
 Families can pick dragons, play lighting effects, save personal collections,
 and make custom dragons without installing an app or writing code.
 
+**Dragon V2 Super Simple development:** The `dragonV2ss` branch collects the
+SuperMini carrier PCB work and shared firmware improvements. Start with the
+[hardware and mechanical revision index](dragon-firmware/hardware/dragonV2ss/README.md).
+The baseplate, backplate and related 3D prints need redesign and physical fit
+validation for the carrier. The original supplied Fusion/STL files are preserved.
+
 **Main firmware release, 25 October 2026:** [0.3.1](https://github.com/sai021/dragon-kingdom/releases/tag/v0.3.1) is published with the GitHub HTTPS repair, lower night glow, balanced low-light colour and calibration-aware C3 support. The owner reports the S3 is working without further restarts; earlier intermittent resets were not conclusively isolated.
 
 All shipped lamps were beta 3. Use the [family update guide](https://sai021.github.io/dragon-kingdom/update/) for the one-time signed bridge over Wi-Fi, Windows/Mac Easy Update 1.7.0 (the recommended method), with stable firmware downloaded at startup, one-button updates for all discovered setup networks, USB Auto with automatic firmware detection, local firmware-file import and home-network mode available, phone-only file upload and repeat setup. Wi-Fi updates need no enclosure opening or laptop USB; USB servicing requires the documented power/backplate procedure. [User manual](https://sai021.github.io/dragon-kingdom/manual.pdf) and [printable class notice](https://sai021.github.io/dragon-kingdom/update-notice.pdf) use stable public addresses. See [publication evidence and limits](docs/RELEASE-0.3.1-2026-10-25.md).

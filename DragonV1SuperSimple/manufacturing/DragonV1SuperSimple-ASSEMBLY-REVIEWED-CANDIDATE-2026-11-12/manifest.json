@@ -1,0 +1,26 @@
+{
+  "pcb_sha256": "252f9414642328f1501207580bbfa744fd14339845478a0d6e4e2cf3c7d00c65",
+  "files": {
+    "assembly-2026-11-12-drc.json": "617bf9bf7e22b7a50d025a7389021cbec2a0d7d71d21173552474469c78f97e8",
+    "assembly-2026-11-12-erc.json": "c7f3e43d4a57c799a867cc1427cf57b2dbc6b7ed4a2b030cdbb119aa2c354cad",
+    "assembly-2026-11-12-geometry.json": "3a645ea6a281fbd99f422b5706d8f82395340a0fb6922a899982c6b4105779ad",
+    "assembly-2026-11-12-top.png": "ac666ed95becb36748a8f9a2be1a09e33b476bf03afbbaaa45c5843327b47006",
+    "ASSEMBLY-NOTES.txt": "a56b590aada587f85e18ae4ce28a5fa487d0150fb90c2c909783ee60b6cb4bf2",
+    "assembly-top.svg": "8057fac4d458157a7c120916f1e96484cacaccca2fb7d53d588dacdce956330c",
+    "BOM-PCBWay.csv": "9912a37df01409ba7925b9b9518824ff715d9c0e47d7ae80b43377335d86bdd9",
+    "CPL-KiCad-all.csv": "fe3a1ea48449159fa7a359657cd675cd54fe2a5191691c8a2e5365018195db2f",
+    "CPL-PCBWay-SMD.csv": "5a9bd09dbcf82367f18b2d20abc11a219d02f56fdbc51a95136a45ebc4134ace",
+    "placement-pad-audit.json": "7ded412fa895872e01e0929e1504c8c1c66934ddf7a98a86143b8b018720fcbb",
+    "gerbers/DragonV1SuperSimple-B_Cu.gbl": "62167ae9fe4c4169762d5a36e13cd7d0b0947c4a4e56d3fccd01353da3147dcd",
+    "gerbers/DragonV1SuperSimple-B_Mask.gbs": "d18fb2efeda3aa78de0a089f790b4d1f0804a98d98457529ff185a11e4a04c46",
+    "gerbers/DragonV1SuperSimple-B_Paste.gbp": "4430aa587dd160ee6dca94062e129f78755dfcd052ef4e7b7aa8b33112ba2964",
+    "gerbers/DragonV1SuperSimple-B_Silkscreen.gbo": "86d1fa217adf88228a5d7fc2fac7629257498f2235a00b144325d978926cefe4",
+    "gerbers/DragonV1SuperSimple-Edge_Cuts.gm1": "baa526af2969f001ca14bd8769915155d6893d2a3995179643c695950e2e6237",
+    "gerbers/DragonV1SuperSimple-F_Cu.gtl": "24301adbb1efaf64625bc56e95b9e4f5e45938da446d40c95a89733e55c0f2c1",
+    "gerbers/DragonV1SuperSimple-F_Mask.gts": "28c41184898d77e1368cf514f0ad444d1a93e76d0f940d749f1e0b157c0977a5",
+    "gerbers/DragonV1SuperSimple-F_Paste.gtp": "462c844b0a0a0ed0901bd551d1df76fa309d21ad2f06e93b331f85e676c3e703",
+    "gerbers/DragonV1SuperSimple-F_Silkscreen.gto": "3ab93eedd78a027e50ceb5ff1f3e5d50509e3b53886f04db7db6b30e72ff52d4",
+    "gerbers/DragonV1SuperSimple-job.gbrjob": "386835c04927a4dd750d5adc1533749178aacd6b03cd712341ce83b42feef174",
+    "gerbers/DragonV1SuperSimple.drl": "7a6f9febde1b793c88d6a1f009cbf3fac8529f2cf36d98e08cf259f4f3a94afe"
+  }
+}

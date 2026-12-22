@@ -1,0 +1,12 @@
+(footprint "LDR_GL5528_P3.00mm"
+  (version 20241229)
+  (generator "dragon_v1_simplified")
+  (layer "F.Cu")
+  (attr through_hole)
+  (property "Reference" "REF**" (at 0 -1.53 0) (layer "F.Fab") (uuid "622aa109-f3cb-554f-9388-1826d21c8eb0") (effects (font (size 0.7 0.7) (thickness 0.12))))
+  (property "Value" "LDR_GL5528_P3.00mm" (at 0 1.53 0) (layer "F.Fab") (uuid "7c000a30-117c-5285-a2be-285671c56b65") (effects (font (size 0.7 0.7) (thickness 0.12))))
+  (fp_rect (start -0.725 -0.725) (end 3.725 0.725) (stroke (width 0.1) (type solid)) (fill none) (layer "F.Fab") (uuid "8eef06d2-9ef9-5071-84a6-de4249762dfb"))
+  (fp_rect (start -0.725 -0.725) (end 3.725 0.725) (stroke (width 0.05) (type solid)) (fill none) (layer "F.CrtYd") (uuid "7fb3c92e-10dc-5f13-a022-1159ee56346d"))
+  (pad "1" thru_hole roundrect (at 0.0 0.0) (size 1.35 1.35) (drill 0.8) (layers "*.Cu" "*.Mask") (roundrect_rratio 0.25) (uuid "efba1362-31cc-5e11-919a-5834a3613aa5"))
+  (pad "2" thru_hole circle (at 3.0 0.0) (size 1.35 1.35) (drill 0.8) (layers "*.Cu" "*.Mask") (uuid "da720de8-5e58-5244-b19a-f1d832cdadf9"))
+)

@@ -1,0 +1,12 @@
+Assembly review 2026-11-14. CAD placement verified; assembler library preview not yet reviewed.
+J2/J6: customer directly solders wires; no connectors purchased or fitted. J2 pins 1=GND, 2=LED_DIN, 3=+5V. J6 pins 1=+5V, 2=GND. Pin 1 is the top pad in each group. Former J6 LCSC C157999 was incorrect and is not to be ordered.
+Pictured C3: component face up, module USB toward TOP of carrier, antenna toward BOTTOM; match 5V/GND/3.3V labels. 2.54mm pitch and 15.24mm row spacing in CAD; photo estimates do not establish physical tolerances.
+C1: ROQANG VT1A102M0810, C311227, 1000uF 10V. Existing 3.5x2.5mm lands / 3.0mm gap match manufacturer recommendation. Negative stripe RIGHT, +5V LEFT.
+J3: XFCN PZ254R-11-03P, C492411. Mating pins toward LEFT edge. 1=3V3, 2=TOUCH_OUT, 3=GND. Supplier recommends 1.02 +/-0.05mm holes; current 1.00mm nominal is within that range. Confirm factory finished-hole tolerance for 0.64mm square pins.
+U1: user confirmed module. 5V/GND/3.3V silk at pins 1/2/3. First batch: customer will hand-solder SuperMini using male pins on both rows; do not order C492406 (seven-pin). Both rows must be supported; case clearance remains to check.
+Coordinates: mm, X right, Y up, absolute origin (same as Gerbers). Negative Y is intentional. Rotation is native KiCad; -90=270 degrees. No guessed assembly-house rotation offsets applied.
+CPL-PCBWay-SMD.csv contains only SMD placements. CPL-KiCad-all.csv also includes THT reference anchors; THT origins can be pad 1, not body centre. J4/J5 native origins are connector library anchors; use pad audit and native KiCad source to resolve machine pickup offsets.
+C1=0deg, J1=0deg, J4/J5=-90deg. C1 negative stripe RIGHT. USB opening toward BOTTOM edge. JST cable openings toward LEFT edge. Machine-library orientation must be checked in PCBWay preview against these directions and pad locations before assembly.
+Previous 2026-11-11 candidate retained. This package supersedes its BOM/CPL. Power, LED-level and thermal validation limits remain; no hardware operated. Never connect laptop USB and external power simultaneously.
+
+J4 purchasing identifier corrected to C189895 for the same JST SM04B-GHS-TB(LF)(SN). This package supersedes the 12 November BOM and silk. BOM quantities are per board; specify 50 boards separately. See ORDER-50-2026-11-14.md for evidence and physical limits.

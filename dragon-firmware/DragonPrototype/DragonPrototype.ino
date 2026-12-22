@@ -6,6 +6,7 @@
 #include <string.h>
 #include "PowerPolicy.h"
 #include "DragonPresets.h"
+#include "PresetAnimation.h"
 #include "SensorControl.h"
 #include "StartupPower.h"
 #include "ConnectionPolicy.h"
@@ -109,12 +110,28 @@ SavedFailureHistory failureHistory{};
 uint32_t lightChecksum(uint16_t dark,uint16_t bright){return 0x4c445231u^(uint32_t(dark)<<16)^bright;}
 void loadLightSettings(){
  lightStoreReady=lightStore.begin("dragon-light",false);
+ ambient.curve=1;
+ uint8_t curve=1;
+ if(lightStoreReady&&lightStore.getBytesLength("curve")==sizeof(curve)&&
+    lightStore.getBytes("curve",&curve,sizeof(curve))==sizeof(curve)&&curve<=1)ambient.curve=curve;
  LightSettings saved{};
  if(lightStoreReady&&lightStore.getBytesLength("settings")==sizeof(saved)&&
  lightStore.getBytes("settings",&saved,sizeof(saved))==sizeof(saved)&&saved.magic==0x4c445231u&&
  saved.dark<saved.bright&&saved.bright<=4095&&saved.check==lightChecksum(saved.dark,saved.bright)){
   ambient.dark=saved.dark;ambient.bright=saved.bright;lightCalibrated=true;
  }
+}
+bool saveLightCurve(uint8_t curve){
+ if(curve>1)return false;
+ if(!lightStoreReady)lightStoreReady=lightStore.begin("dragon-light",false);
+ uint8_t check=255;
+ if(!lightStoreReady)return false;
+ if(lightStore.getBytesLength("curve")!=sizeof(check)||
+    lightStore.getBytes("curve",&check,sizeof(check))!=sizeof(check)||check!=curve){
+  if(lightStore.putBytes("curve",&curve,sizeof(curve))!=sizeof(curve)||
+     lightStore.getBytes("curve",&check,sizeof(check))!=sizeof(check)||check!=curve)return false;
+ }
+ ambient.curve=curve;return true;
 }
 bool saveLightSettings(uint16_t dark,uint16_t bright){
  if(dark>=bright||bright>4095)return false;
@@ -169,59 +186,16 @@ void updateLight(uint32_t now){
  }
 }
 
-uint32_t hashPixel(uint32_t value) {
- value^=value>>16;value*=0x7feb352du;value^=value>>15;value*=0x846ca68bu;return value^(value>>16);
-}
-Dragon::RGB mixRgb(Dragon::RGB a,Dragon::RGB b,uint8_t amount) {
- return {uint8_t((uint16_t(a.r)*(255-amount)+uint16_t(b.r)*amount)/255),
-         uint8_t((uint16_t(a.g)*(255-amount)+uint16_t(b.g)*amount)/255),
-         uint8_t((uint16_t(a.b)*(255-amount)+uint16_t(b.b)*amount)/255)};
-}
-// Add sparkle light rather than blending away a bright base channel.
-Dragon::RGB sparkleRgb(Dragon::RGB base,Dragon::RGB accent,uint8_t amount) {
- RGB light=scaled(accent,amount,255);
- return {clampByte(uint16_t(base.r)+light.r),clampByte(uint16_t(base.g)+light.g),clampByte(uint16_t(base.b)+light.b)};
-}
-Dragon::RGB hueRgb(uint16_t hue) {
- uint8_t region=(hue/256)%6,position=hue&255;
- switch(region){
-  case 0:return {255,position,0};case 1:return {uint8_t(255-position),255,0};
-  case 2:return {0,255,position};case 3:return {0,uint8_t(255-position),255};
-  case 4:return {position,0,255};default:return {255,0,uint8_t(255-position)};
- }
-}
-bool wingZone(Dragon::Zone z){return z==LW||z==RW;}
-bool fullWingZone(Dragon::Zone z){return wingZone(z)||z==LE||z==RE;}
-
-// Per-dragon animation layers apply only to their selected regions.
 Dragon::RGB presetColor(Dragon::RGB c,Dragon::Zone z,int x,int y,uint32_t now) {
- const DragonPreset& p=currentPreset;
- if(!(p.animatedZones&(1u<<z)))return c;
- const float phase=float(now%p.periodMs)/p.periodMs;
- if((p.effects&PRESET_CYCLE)&&(p.effectZones[0]&(1u<<z)))
-  c=mixRgb(c,hueRgb(uint16_t(phase*1536+(x+y)*60)),180);
- if((p.effects&PRESET_SHIMMER)&&(p.effectZones[2]&(1u<<z))){
-  float wave=.5f+.5f*sinf(phase*6.2831853f+x*.65f+y*.4f);
-  c=mixRgb(c,p.accent,uint8_t(wave*p.shimmerAmount*255/100));
- }
- if((p.effects&PRESET_GLITTER)&&(p.effectZones[3]&(1u<<z))){
-  // Smooth rise/fall at both ends of each sparkle; different pixel phases
-  // avoid synchronised wing flashes when the random selection changes.
-  uint32_t span=p.periodMs/2;
-  uint32_t clock=now+hashPixel(y*8+x)%span;
-  uint32_t key=hashPixel((clock/span)*131+y*8+x);
-  float envelope=sinf(float(clock%span)/span*3.14159265f);
-  if(key%100<p.glitterPercent)c=sparkleRgb(c,p.accent,uint8_t(envelope*envelope*255));
- }
- if((p.effects&PRESET_BREATHE)&&(p.effectZones[1]&(1u<<z))){
-  uint16_t level=uint16_t(p.breatheMin+(100-p.breatheMin)*(.5f+.5f*sinf(phase*6.2831853f)));
-  c=visibleScale(c,level,100);
- }
- return c;
+ return Dragon::presetColor(currentPreset,c,z,x,y,now);
 }
 
 void composeFrame(uint32_t now) {
  clear(frame);
+ // Divider and overvoltage faults inhibit LED output for the whole session.
+ if(!operatingTotal&&(startupPower.failure==2||startupPower.failure==5)){
+  estimatedMa=Config::PANEL_IDLE_MA;return;
+ }
  // Keep a failed standalone startup diagnosable without USB power or a fast meter.
  // Eight very dim red pixels add only about 10 mA in the current model.
  if(!operatingTotal&&startupPower.failure){
@@ -272,7 +246,7 @@ void composeFrame(uint32_t now) {
  }
  if(operatingTotal<BASE_TOTAL_MA)clear(frame);
  // Additional provisional allowance for Wi-Fi; verify on the actual supply.
- else capVisibleCurrent(frame,operatingTotal-runtimeReserve(operatingTotal));
+ else capVisibleCurrent(frame,operatingTotal-runtimeReserve(operatingTotal),channelCurrentMa(operatingTotal));
  // Session power is enforced first. Combine ambient and selected Glow before
  // the final quantisation to avoid an extra colour-ratio rounding step.
  const uint32_t finalGain=uint32_t(ambientGainPermille)*touchGain;
@@ -283,7 +257,7 @@ void composeFrame(uint32_t now) {
   // exceeds the frame that passed the session current cap above.
   pixel=visibleScale(pixel,finalGain,100000);
  }
- estimatedMa=estimatedMilliAmps(frame);
+ estimatedMa=estimatedMilliAmps(frame,channelCurrentMa(operatingTotal));
 }
 void showFrame() {
  for(int i=0;i<PHYSICAL_COUNT;i++)pixels.setPixelColor(i,frame[i].r,frame[i].g,frame[i].b);
@@ -391,30 +365,40 @@ bool saveVoltageCorrection(uint16_t permille){
  return false;
 #endif
 }
+float readSupplyVolts(){
+ uint32_t readings[5];for(auto& v:readings)v=analogReadMilliVolts(Config::VOLTAGE_PIN);
+ return sourceVolts(medianFive(readings))*voltageCorrection/1000.0f;
+}
 void startupCheck(int8_t computerOverride=-1) {
  startupPower=StartupPower{};operatingTotal=0;
  pixels.clear();pixels.show();
  startupStabilize();
  // Detect after the stabilization indication so the host has time to enumerate.
  computerUsbMode=computerOverride>=0?computerOverride:computerUsbConnected();
- const uint8_t levelCount=computerUsbMode?2:StartupPower::LEVEL_COUNT;
- for(uint8_t level=0;level<levelCount;level++){
+ auto checkUsb=[&](){if(computerOverride<0&&computerUsbConnected())computerUsbMode=true;};
+ for(uint8_t level=0;level<StartupPower::LEVEL_COUNT;level++){
+  checkUsb();if(computerUsbMode&&level>=2)break;
   bool accepted=false;
   for(uint8_t attempt=0;attempt<2;attempt++){
+   checkUsb();if(computerUsbMode&&level>=2)break;
    startupPower.stats[level]=VoltageStats{};
    startupPower.failure=0;startupPower.result="testing";
    startupPower.pattern(frame,level,wiring);showFrame();
-   delay(150); // Settle the new load before comparing equal 300 ms windows.
+   // Settle the new load while checking for a late-enumerating USB host.
+   for(int elapsed=0;elapsed<150;elapsed+=10){
+    delay(10);checkUsb();if(computerUsbMode&&level>=2)break;
+   }
    bool valid=true;
    for(int sample=0;sample<30;sample++){
-    uint32_t readings[5];for(auto& v:readings)v=analogReadMilliVolts(Config::VOLTAGE_PIN);
-    float volts=sourceVolts(medianFive(readings))*voltageCorrection/1000.0f;
+    checkUsb();if(computerUsbMode&&level>=2)break;
+    float volts=readSupplyVolts();
     startupPower.lastVolts=volts;
     if(!isfinite(volts)||volts<3||volts>6){valid=false;startupPower.failure=2;startupPower.result="invalid divider reading";break;}
     startupPower.stats[level].add(volts);
     if(volts>StartupPower::OVERVOLTAGE){valid=false;startupPower.failure=5;startupPower.result="voltage above 5.5 V";break;}
     delay(10);
    }
+   if(computerUsbMode&&level>=2){startupPower.stats[level]=VoltageStats{};break;}
    startupPower.tested=level+1;
    accepted=valid&&startupPower.accept(level);
    if(accepted||startupPower.failure==2||startupPower.failure==5)break;
@@ -424,13 +408,28 @@ void startupCheck(int8_t computerOverride=-1) {
   if(!accepted)break;
  }
  operatingTotal=startupPower.maximum;startupResult=startupPower.result;
+ if(startupPower.failure==2||startupPower.failure==5)operatingTotal=0;
+ if(computerUsbMode&&operatingTotal>400)operatingTotal=400;
  if(computerUsbMode&&!startupPower.failure&&operatingTotal==400)startupResult="computer USB cap";
  // Immediately remove the rejected load; hold the accepted indicator for two seconds.
  pixels.clear();pixels.show();
  if(startupPower.failure)saveStartupFailure();
  if(operatingTotal){
   uint8_t accepted=0;while(accepted<StartupPower::LEVEL_COUNT-1&&StartupPower::levels[accepted]!=operatingTotal)accepted++;
-  startupPower.pattern(frame,accepted,wiring);showFrame();delay(2000);
+  startupPower.pattern(frame,accepted,wiring);
+  // The load probe can briefly exceed the sustained presentation ceiling.
+  // Keep the two-second success indication at normal channel drive.
+  for(auto& c:frame){
+   c.r=min(c.r,Config::MAX_CHANNEL_OUTPUT);c.g=min(c.g,Config::MAX_CHANNEL_OUTPUT);c.b=min(c.b,Config::MAX_CHANNEL_OUTPUT);
+  }
+  showFrame();
+  for(int elapsed=0;elapsed<2000;elapsed+=10){
+   delay(10);checkUsb();
+   if(computerUsbMode&&operatingTotal>400){
+    operatingTotal=400;startupResult="computer USB cap";
+    startupPower.pattern(frame,1,wiring);showFrame();
+   }
+  }
  }
  pixels.clear();pixels.show();setBrightness(100);touchGain=0;
  ambientGainPermille=autoLight?ambient.targetGainPermille():1000;
@@ -486,6 +485,7 @@ void printSensors(){
  digitalRead(Config::TOUCH_PIN),(unsigned long)touchPresses,ambient.raw,ambient.filtered,ambient.night,autoLight,ambient.step,ambientGainPermille,brightness/10,touchGain,ambient.dark,ambient.bright,lightCalibrated);
 }
 void printStatus() {
+ Serial.printf("channel_model_ma=%u panel_idle_model_ma=%u channel_limit=%u\n",channelCurrentMa(operatingTotal),Config::PANEL_IDLE_MA,Config::MAX_CHANNEL_OUTPUT);
  Serial.printf("voltage_correction_permille=%u chip_bound=1 startup_volts=%.3f\n",voltageCorrection,startupPower.lastVolts);
 #ifdef ARDUINO
 #if defined(CONFIG_IDF_TARGET_ESP32C3)
@@ -633,6 +633,15 @@ void setup() {
 
 }
 void loop() {
+ uint32_t now=millis();
+ // Once a computer is seen, keep the conservative ceiling until the next boot.
+ if(!computerUsbMode&&uint32_t(now-lastUsbCheck)>=250){
+  lastUsbCheck=now;
+  if(computerUsbConnected()){
+   computerUsbMode=true;
+   if(operatingTotal>400){operatingTotal=400;startupResult="computer USB cap";composeFrame(now);showFrame();lastFrame=now;}
+  }
+ }
 #ifdef ARDUINO
  bool healthy=library.isReady()&&alarmStoreReady&&rotationStoreReady&&lightStoreReady&&DragonWeb::ready&&(DragonWeb::ap||DragonWeb::joinedSession)&&DragonWeb::restoreStoreReady&&operatingTotal>=400;
  auto action=bootValidation.decide(millis(),healthy);
@@ -649,16 +658,8 @@ void loop() {
  }
 #endif
  readSerial();DragonWeb::update(millis());
- uint32_t now=millis();
+ now=millis();
  sunrise.update(alarmEpoch(),now);
- // Once a computer is seen, keep the conservative ceiling until the next boot.
- if(!computerUsbMode&&uint32_t(now-lastUsbCheck)>=250){
-  lastUsbCheck=now;
-  if(computerUsbConnected()){
-   computerUsbMode=true;
-   if(operatingTotal>400){operatingTotal=400;startupResult="computer USB cap";}
-  }
- }
  updateTouch(now);
  if(rotation.due(now,mode==OFF||!brightness||sunrise.active)){
   uint8_t next=library.next(palette);

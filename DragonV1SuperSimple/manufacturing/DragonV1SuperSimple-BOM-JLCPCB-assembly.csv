@@ -1,0 +1,12 @@
+Item #,Designator,Quantity,Value / Comment,Footprint,Manufacturer,Manufacturer Part Number (MPN),LCSC Part Number,Mount Type,Description
+1,J1,1,TYPE-C-31-M-12,Connector_USB__USB_C_Receptacle_HRO_TYPE-C-31-M-12,HRO Electronics,TYPE-C-31-M-12,C165948,SMD,USB-C 2.0 16-pin receptacle (5V 2.4-3A power input)
+2,C1,1,1000uF 10V,Local__CP_Elec_8x10.2_Compact,KNSCHA,RVT1000UF10V167RV0083,C5246577,SMD,1000uF 10V 8x10.2mm SMD aluminum electrolytic capacitor; KNSCHA 8mm land pattern
+3,J3,1,TTP223_TOUCH,Local__Conn_1x03_P2.54mm_Vertical,XFCN,PZ254R-11-03P,C492411,THT,"3-pin 2.54mm right-angle header for TTP223 touch (1:VCC, 2:I/O, 3:GND)"
+6,"C2, C3, C4, C5, C6",5,100nF,Capacitor_SMD__C_0603_1608Metric,YAGEO,CC0603KRX7R9BB104,C14663,SMD,100nF 50V X7R 0603 MLCC (reused from Dragon-V2-A0-12-ECO1)
+7,"R1, R2",2,5.1k,Resistor_SMD__R_0603_1608Metric,UNI-ROYAL,0603WAF5101T5E,C23186,SMD,5.1kOhm 1% 0603 resistor (USB-C CC1/CC2 Rd pulldown)
+8,R3,1,330R,Resistor_SMD__R_0603_1608Metric,UNI-ROYAL,0603WAF3300T5E,C23138,SMD,"330Ohm 1% 0603 resistor (WS2812B DIN series, reused from Dragon-V2-A0-12-ECO1)"
+9,"R4, R9",2,100k,Resistor_SMD__R_0603_1608Metric,UNI-ROYAL,0603WAF1003T5E,C25803,SMD,"100kOhm 1% 0603 resistor (5V sense upper divider & INMP441 SD pulldown, reused from Dragon-V2-A0-12-ECO1)"
+10,R5,1,20k,Resistor_SMD__R_0603_1608Metric,UNI-ROYAL,0603WAF2002T5E,C4184,SMD,20kOhm 1% 0603 resistor (5V sense lower divider)
+11,R6,1,10k,Resistor_SMD__R_0603_1608Metric,UNI-ROYAL,0603WAF1002T5E,C25804,SMD,"10kOhm 1% 0603 resistor (LDR pulldown divider, reused from Dragon-V2-A0-12-ECO1)"
+12,"R7, R8",2,4.7k,Resistor_SMD__R_0603_1608Metric,UNI-ROYAL,0603WAF4701T5E,C23162,SMD,"4.7kOhm 1% 0603 resistor (PN532 I2C pull-ups, reused from Dragon-V2-A0-12-ECO1)"
+13,"U1A,U1B",2,ESP32_S3_C3_SuperMini,Local__ESP32_SuperMini_Socket_2x08,XFCN,PZ254V-11-08P,C492407,THT / Header,U1A right row at X=109.24mm and U1B left row at X=94.00mm; two 1x8 male header strips together form PCB footprint U1

@@ -1,0 +1,25 @@
+Item #,Designator,Quantity,Value / Comment,Footprint,Manufacturer,Manufacturer Part Number (MPN),LCSC Part Number,Mount Type,Description
+1,J1,1,USB-C-16P,Connector_USB__USB_C_Receptacle_HRO_TYPE-C-31-M-12,HRO Electronics,TYPE-C-31-M-12,C165948,SMD,USB-C 2.0 16-pin receptacle
+2,U1,1,ESP32-S3-WROOM-1-N16R8,Local__ESP32-S3-WROOM-1_2Layer,Espressif Systems,ESP32-S3-WROOM-1-N16R8,C2913202,SMD,"Wi-Fi + BLE MCU module, 16MB Flash / 8MB PSRAM"
+3,U2,1,AP2112K-3.3TRG1,Package_TO_SOT_SMD__SOT-23-5,Diodes Incorporated,AP2112K-3.3TRG1,C51118,SMD,600mA low-dropout 3.3V linear regulator
+4,U3,1,SN74LVC1T45DBVR,Package_TO_SOT_SMD__SOT-23-6,Texas Instruments,SN74LVC1T45DBVR,C7843,SMD,Single-bit dual-supply 3.3V-to-5V level translator
+5,D1,1,USBLC6-2SC6,Package_TO_SOT_SMD__SOT-23-6,STMicroelectronics,USBLC6-2SC6,C7519,SMD,Low-capacitance USB 2.0 ESD protection array
+6,F1,1,3A PTC,Fuse__Fuse_1206_3216Metric,Jinrui Electronic Materials Co.,JK-nSMD300L-6,C5224399,SMD,"3A hold, 6A trip, 6V 1206 resettable PTC polyfuse"
+7,C1,1,1000uF 10V,Local__CP_Elec_8x10.2_Compact,Honor Elec,RVT1A102M0810,,SMD,"1000uF 10V 8x10.2mm SMD aluminum electrolytic capacitor; select only after voltage, footprint and polarity check"
+8,C2,1,10uF,Capacitor_SMD__C_0805_2012Metric,Samsung Electro-Mechanics,CL21A106KAYNNNE,C15850,SMD,10uF 25V X7R/X5R 0805 MLCC
+9,"C3, C4",2,22uF 25V,Capacitor_SMD__C_0805_2012Metric,Samsung Electro-Mechanics,CL21A226MAQNNNE,C45783,SMD,22uF 25V X5R 0805 MLCC
+10,"C5, C7, C8, C9, C10, C11",6,100nF,Capacitor_SMD__C_0603_1608Metric,YAGEO,CC0603KRX7R9BB104,C14663,SMD,100nF 50V X7R 0603 MLCC
+11,C6,1,1uF,Capacitor_SMD__C_0603_1608Metric,Samsung Electro-Mechanics,CL10B105KA8NNNC,C29936,SMD,1uF 25V 0603 MLCC
+12,"R1, R2",2,5.1k,Resistor_SMD__R_0603_1608Metric,UNI-ROYAL,0603WAF5101T5E,C23186,SMD,5.1kOhm 1% 0603 resistor (USB-C CC1/CC2 Rd)
+13,"R3, R4",2,22R,Resistor_SMD__R_0603_1608Metric,UNI-ROYAL,0603WAF220JT5E,C23345,SMD,22Ohm 1% 0603 resistor (USB D+/D- series)
+14,"R5, R6, R10",3,10k,Resistor_SMD__R_0603_1608Metric,UNI-ROYAL,0603WAF1002T5E,C25804,SMD,10kOhm 1% 0603 resistor
+15,"R7, R11",2,100k,Resistor_SMD__R_0603_1608Metric,UNI-ROYAL,0603WAF1003T5E,C25803,SMD,100kOhm 1% 0603 resistor
+16,R8,1,20k,Resistor_SMD__R_0603_1608Metric,UNI-ROYAL,0603WAF2002T5E,C4184,SMD,20kOhm 1% 0603 resistor
+17,R9,1,330R,Resistor_SMD__R_0603_1608Metric,UNI-ROYAL,0603WAF3300T5E,C23138,SMD,330Ohm 1% 0603 resistor (WS2812B DIN series)
+18,"R12, R13",2,4.7k,Resistor_SMD__R_0603_1608Metric,UNI-ROYAL,0603WAF4701T5E,C23162,SMD,4.7kOhm 1% 0603 resistor (PN532 I2C pull-up)
+19,"SW1, SW2",2,RESET / BOOT,Local__SW_SMD_3.0x2.6mm,XKB Connectivity,TS-2630-B,C1121888,SMD,3.0x2.6mm four-terminal SMD tactile switch; duplicated schematic pads 1 and 2
+20,LDR1,1,GL5528,Local__LDR_GL5528_P3.00mm,Senba Sensing Tech,GL5528,C125627,THT,5mm photoresistor at right PCB edge
+21,J2,1,Matrix_3P_2.0mm,Local__Conn_1x03_P2.00mm_Vertical,JST,B3B-PH-K-S(LF)(SN),C131339,THT,"3-pin 2.0mm vertical header (+5V, GND, LED_DIN)"
+22,J3,1,PN532_4P_2.0mm,Local__Conn_1x04_P2.00mm_Vertical,JST,B4B-PH-K-S(LF)(SN),,THT,4-pin 2.0mm vertical header; verify pin count and orientation
+23,M1,1,INMP441_6P_2.54mm,Local__Conn_1x06_P2.54mm_Vertical,XFCN,PZ254V-11-06P,C492405,THT / Module,6-pin 2.54mm header for INMP441 I2S microphone module
+24,M2,1,TTP223_3P_2.54mm,Local__Conn_1x03_P2.54mm_Vertical,XFCN,PZ254V-11-03P,C492402,THT / Module,3-pin 2.54mm header for TTP223 capacitive touch module

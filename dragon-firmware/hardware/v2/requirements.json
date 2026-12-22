@@ -1,0 +1,44 @@
+{
+  "revision": "A0-12",
+  "accepted_date": "2026-10-29",
+  "board": {
+    "maximum_width_mm": 60,
+    "maximum_height_mm": 50,
+    "width_is_usb_edge": true,
+    "usb_must_be_centred": false,
+    "outline": "rectangle",
+    "stackup_proposal": "four layers; assembler stackup and thermal design pending",
+    "mounting_coordinates_verified": false
+  },
+  "power": {
+    "total_input_budget_W": 45,
+    "preferred_PD_voltage_V": 15,
+    "preferred_PD_current_A": 3,
+    "initial_LED_current_target_A": 7,
+    "nominal_LED_power_target_W": 35,
+    "LED_setpoint_proposal_V": 4.8,
+    "controller_boot_at_USB5V": true,
+    "LED_disabled_without_verified_sufficient_PD_contract": true,
+    "power_and_thermal_rating_verified": false
+  },
+  "features": [
+    "ESP32-S3-WROOM-1-N16R8",
+    "single USB-C for power and native USB programming",
+    "ambient brightness with brighter morning mode",
+    "WS2812-compatible 8x8 or16x16 panel",
+    "PCB ambient light sensor",
+    "plug-in TTP223 touch board",
+    "plug-in INMP441 microphone",
+    "plug-in PN532 V3 SPI reader"
+  ],
+  "procurement": {
+    "preferred_assembler": "PCBWay",
+    "alternate_assembler": "JLCPCB",
+    "intended_production_quantity": 100,
+    "pilot_required_first": true,
+    "exact_LCSC_parts_required": true,
+    "stock_and_assembly_allocation_verified": false
+  },
+  "supersedes": "A0-11 100W input /15A LED architecture,85mm trial and earlier larger outlines",
+  "implementation_status": "redesign in progress; historical CAD does not satisfy this brief"
+}

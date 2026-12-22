@@ -1,0 +1,32 @@
+{
+  "pcb_sha256": "bb0efc927e94ad97bc6c3a5cc859957cf536832db0b5719d0ef01cdf47aaea9a",
+  "preserved_original_csv_sha256": {
+    "DragonV1SuperSimple-BOM-PCBWay.csv": "32c424a206d0079635624b1791a9d5a5b60fe004d4b8be0e4e0edfc1aca3c866",
+    "DragonV1SuperSimple-CPL-PCBWay.csv": "3f4371a91f8ea2cac84d55be016852e04ed5dd1f3cf142c1f19b525712864210"
+  },
+  "files": {
+    "CANDIDATE-NOTES.txt": "adc1ba1f0f4557faab880eacb750d962ac205418d14b53d98d2679a82cd84f52",
+    "DragonV1SuperSimple-BOM-PCBWay.csv": "32c424a206d0079635624b1791a9d5a5b60fe004d4b8be0e4e0edfc1aca3c866",
+    "DragonV1SuperSimple-CPL-PCBWay.csv": "3f4371a91f8ea2cac84d55be016852e04ed5dd1f3cf142c1f19b525712864210",
+    "gerbers/DragonV1SuperSimple-B_Cu.gbl": "ffeb0316e35d85cf2e58796350d400d67e9ead8f5cdd74c131854b2716978ffe",
+    "gerbers/DragonV1SuperSimple-B_Mask.gbs": "fa8021c6b95a3552960ded33a27f4a7e5ba6f1e6c05ae8ae5272a5d964bb4ae8",
+    "gerbers/DragonV1SuperSimple-B_Paste.gbp": "e919ae25b6d436d06776b8a231047b366f8c19ecbfd149bd75571b3ac45bf352",
+    "gerbers/DragonV1SuperSimple-B_Silkscreen.gbo": "ee21759ab19f7640656d61f596277fbb67b3d18ccb04cc9c89d495b880af44d4",
+    "gerbers/DragonV1SuperSimple-drl_map.gbr": "01b57126c179db52ab56e403bf408ecc3b66e9122351412eedcaa8431c125b52",
+    "gerbers/DragonV1SuperSimple-Edge_Cuts.gm1": "e4763ca2a9195973452f561112d81047747d3cc9920d81f451cefcc05cc8976b",
+    "gerbers/DragonV1SuperSimple-F_Cu.gtl": "db83b36f5a699cb4663422bb387dd9bd6a36b2bad683be9ea7f6f1b931fdc37f",
+    "gerbers/DragonV1SuperSimple-F_Mask.gts": "a0db9ff366b64323afec9b17bf7189b63d8ff4318dbd841425e46c0f92fdd874",
+    "gerbers/DragonV1SuperSimple-F_Paste.gtp": "fc57c8fff3ce7ff2f77604c17002c6d8c46dc54ba9775b0f6cfc55853e1849bf",
+    "gerbers/DragonV1SuperSimple-F_Silkscreen.gto": "a2c5bf9c88cb7075bd33d5341ad377c06cd26e26d97adfb6c1d0b354a05ff21d",
+    "gerbers/DragonV1SuperSimple-job.gbrjob": "52390cb159dc5aad64a8d5d0f4f3e0965de864074148941cb014ddb4286ded43",
+    "gerbers/DragonV1SuperSimple.drl": "60e3c5472fe7a783152111a092a1583d84600c849291056a5d489da8c351a345",
+    "verification/antenna-gerber-B_Cu.png": "79fbb33394ab09acf3e29b04b249ff2c2a43a57535de3ebc51408a8e7851f037",
+    "verification/antenna-gerber-F_Cu.png": "8ff2a84dea215631bf84fc481aff6acc3fd47ec256ab185ee0a74abbb7f4337c",
+    "verification/antenna-repair-drc.json": "f7a24bbdff2a9b8ac41f936aaae4dc9cfecbedcd66adef3c796c01b4f0c31747",
+    "verification/antenna-repair-erc.json": "2be20801815ee7f8fc310d205d1ce351853a741a92884eda6a542a3a3220be66",
+    "verification/antenna-repair-file-changes.json": "d59d2f0f06a41028e82f9b9b45b05f2ad31fe7250e4fed09d302bd8ae6e18c71",
+    "verification/antenna-repair-geometry.json": "15284979698bd489f72b64f5d3b4c2657c5bd67d8472d06286e2c62ca9e52298",
+    "verification/antenna-repair-gerbers.json": "3ab1f1f81a56843a4eef7bb12cbb8c80150c28ade108fe21d23825155e5c678f",
+    "verification/antenna-repair-source.json": "303a28cfd1a8e801c41b4f9ab1f9ebfe96954d2f7deb3ed1f1e06f9d90c569b6"
+  }
+}

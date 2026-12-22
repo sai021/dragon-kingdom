@@ -1,0 +1,36 @@
+{
+  "status": "integration proposal, not qualified maximum LED voltage",
+  "replace": {
+    "U10": {"mpn":"TLV3201AIDBVR","lcsc":"C105188","footprint":"Package_TO_SOT_SMD:SOT-23-5","nets":{"1":"OV_GOOD","2":"GND","3":"OVP_REF_1V25","4":"OVP_SENSE","5":"+3V3"}},
+    "R55": {"value":"31.2k 0.1% 25ppm","nets":{"1":"LED_5V_FUSED","2":"OVP_SENSE"},"mpn":"RT0805BRD0731K2L","lcsc":"C865399","footprint":"Resistor_SMD:R_0805_2012Metric"},
+    "R57": {"value":"10k 0.1% 25ppm","mpn":"RT0603BRD0710KL","lcsc":"C95204"}
+  },
+  "net_changes": ["U9 OUT17-24 changes LED_5V to LED_5V_PRECUT; its input/current-limit/latch function remains","C49 bypass follows U9 OUT to LED_5V_PRECUT; retain existing C42/C51 assignments","Q7 source feeds existing LED_5V, matrix connectors, INA226 VBUS monitor and U7 VCCB"],
+  "add": {
+    "U15":{"mpn":"REF3312AIDBZR","lcsc":"C183104","footprint":"Package_TO_SOT_SMD:SOT-23","nets":{"1":"+3V3","2":"OVP_REF_1V25","3":"GND"}},
+    "U16":{"mpn":"SN74LVC1G07DBVR","lcsc":"C7829","footprint":"Package_TO_SOT_SMD:SOT-23-5","nets":{"1":null,"2":"OV_GOOD","3":"GND","4":"POWER_CLEAR_N","5":"+3V3"}},
+    "U17":{"mpn":"LTC7001IMSE#PBF","lcsc":"C581062","footprint":"Local:ADI_LTC7001_MSE10","nets":{"1":"CUTOFF_12V","2":null,"3":"GND","4":"LED_RUN","5":"GND","6":"CUTOFF_GATE","7":"CUTOFF_PULLUP","8":"LED_5V","9":"CUTOFF_BST","10":null,"11":"GND"},"note":"VCCUV open =>7V UVLO. OVLO grounded; fast trip goes through INP, not OVLO. No pulse-current/chattering retry."},
+    "U18":{"mpn":"TLV76012DBZR","lcsc":"C2872732","footprint":"Package_TO_SOT_SMD:SOT-23","nets":{"1":"CUTOFF_12V","2":"VIN_PD","3":"GND"}},
+    "Q7":{"mpn":"CSD18540Q5B","lcsc":"C86513","footprint":"Local:TI_CSD18540Q5B_ManufacturerLand","nets":{"1":"LED_5V","2":"LED_5V","3":"LED_5V","4":"CUTOFF_GATE","5":"LED_5V_PRECUT","6":"LED_5V_PRECUT","7":"LED_5V_PRECUT","8":"LED_5V_PRECUT","9":"LED_5V_PRECUT"},"note":"60V option reuses Q1 exact manufacturer land/SKU. Standard pinmap S1-3,G4,D5-8+EP9;53nC maximum Qg at10V,1.6ohm maximum internal gate resistance. Q3A footprint generated only as unused smaller30V alternative."},
+    "D7":{"mpn":"BAV199,215","lcsc":"C40919","footprint":"Package_TO_SOT_SMD:SOT-23","nets":{"1":"CUTOFF_12V","2":null,"3":"CUTOFF_BST"},"note":"One of two series silicon diodes used:1anode,3cathode;2NC. Low leakage bootstrap charging; do not use Schottky."},
+    "D8":{"mpn":"BAV199,215","lcsc":"C40919","footprint":"Package_TO_SOT_SMD:SOT-23","nets":{"1":"OVP_SENSE","2":null,"3":"OVP_REF_1V25"},"note":"REF33 supports−5mA sink. Limits sense to REF+diode VF within powered common-mode range during26V fault."},
+    "R67":{"value":"2.2M","nets":{"1":"CUTOFF_GATE","2":"LED_5V"},"note":"Static gate/source discharge; max14V/2.2M=6.4uA below15uA minimum charge pump drive."},
+    "R68":{"value":"10k","nets":{"1":"CUTOFF_PULLUP","2":"CUTOFF_GATE"},"note":"Slows turn-on only. TGDN directly connected to Q7gate for fast fault turnoff. Q7 should close before U9 controlled output ramp."},
+    "R69":{"value":"10k","nets":{"1":"CUTOFF_12V","2":"GND"},"note":"At least1.14mA load at12V−5%; satisfies TLV760 accuracy test minimum1mA load."},
+    "R70":{"value":"1k","nets":{"1":"+3V3","2":"GND"},"note":"Bounds powered-off injection rail below0.84V from≤0.84mA sense branch;3V3 normal3.3mA/10.9mW."},
+    "C61":{"value":"100n 25V X7R","nets":{"1":"+3V3","2":"GND"},"note":"U15 input bypass"},
+    "C62":{"value":"1u 50V X7R","nets":{"1":"OVP_REF_1V25","2":"GND"},"note":"0805 existing C3 SKU; REF33 minimum allowed effective load capacitance0.1uF; nominal100n would fall below minimum under tolerance"},
+    "C63":{"value":"100n 25V X7R","nets":{"1":"+3V3","2":"GND"},"note":"U16 bypass"},
+    "C64":{"value":"1u 25V X7R","nets":{"1":"CUTOFF_12V","2":"GND"},"note":"U17 local bypass"},
+    "C65":{"value":"1u 50V X7R","nets":{"1":"CUTOFF_BST","2":"LED_5V"},"note":"0805 existing C3 SKU; target>=80nF effective at14V for larger60V Q7 engineering charge allocation. Bootstrap diode D7 mandatory with larger cap; charge time and actual bias curve still require validation"},
+    "C66":{"value":"1u 50V X7R","nets":{"1":"VIN_PD","2":"GND"},"note":"U18 input bypass"},
+    "C67":{"value":"1u 25V X7R","nets":{"1":"CUTOFF_12V","2":"GND"},"note":"U18 output bypass, effective minimum0.1uF"}
+  },
+  "custom_symbol_pin_maps": {
+    "Q7":{"1":"S","2":"S","3":"S","4":"G","5":"D","6":"D","7":"D","8":"D","9":"D_EP"},
+    "D7_D8":{"1":"A1","2":"K2","3":"K1_A2"}
+  },
+  "threshold": {"nominal_V":5.15,"sense_ratio":4.12,"comparator_overdrive_for55ns_max_mV":20,"rail_overdrive_V":0.0824,"full_temperature_offset_input_mV":4,"strict_peak_voltage_guarantee":false},
+  "procurement": {"LTC7001_pilot_retail":55,"JLC_available":35,"hundred_board_LCSC_hold":true,"authorized_distributor_alternative":"BOM agent reports DigiKey industrial grade2705 stock; user prefers LCSC, so external channel is an explicit procurement decision"},
+  "holds":["R55 C865399 primary tolerance/TCR verification belongs to BOM review; fresh JLC4281 available reported by root","Complete timing is not guaranteed by adding55ns+70ns: driver delay1nF/testconditions and nonlinear MOSFET charge differ","80nC at14V is a sensitivity allocation, not JEDEC/manufacturer guaranteed gate charge","Existing R60 already supplies100k LED_RUN pulldown, so R66 omitted","Q7 turn-on/ringing and downstream cable energy need analysis and physical fault injection","TLV76012 30V operating input requires upstream input fault/surge protection","U9 gross OVLO retained to block startup into large raw overvoltage if comparator supply invalid","3V3 powered-off injection budget must include any other injection sources","Bootstrap current/bleed/startup and external diode hot leakage require corner validation"]
+}

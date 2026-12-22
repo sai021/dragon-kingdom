@@ -17,6 +17,8 @@ struct AmbientLight {
  bool ready=false, night=true, candidate=true;
  uint32_t candidateSince=0,stepSince=0;
  uint8_t step=1,stepCandidate=1;
+ // Keep saved values stable: 0 is Bright (formerly Normal), 1 is Gentle.
+ uint8_t curve=1;
  void update(uint16_t value,uint32_t now) {
   raw=value;
   if(!ready){filtered=value;ready=true;candidateSince=now;}
@@ -45,10 +47,11 @@ struct AmbientLight {
  }
  // Gain relative to the existing power-limited, 80%-capped frame. Permille
  // precision retains a 1.5% low end: 204 * 15 / 1000 = 3 (about 1% full scale).
- static constexpr uint16_t GAINS_PERMILLE[10]={15,25,50,90,150,250,400,600,800,1000};
+ static constexpr uint16_t BRIGHT_GAINS_PERMILLE[10]={15,75,250,500,700,850,1000,1000,1000,1000};
+ static constexpr uint16_t GENTLE_GAINS_PERMILLE[10]={15,25,50,90,150,250,400,600,800,1000};
  uint16_t targetGainPermille() const {
   if(!ready||!night)return 1000;
-  return GAINS_PERMILLE[step-1];
+  return curve==1?GENTLE_GAINS_PERMILLE[step-1]:BRIGHT_GAINS_PERMILLE[step-1];
  }
 
  bool calibrate(uint16_t covered,uint16_t uncovered) {

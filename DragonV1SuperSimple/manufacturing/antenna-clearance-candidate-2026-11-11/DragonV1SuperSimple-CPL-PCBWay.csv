@@ -1,0 +1,24 @@
+Designator,Val,Package,Mid X (mm),Mid Y (mm),Rotation,Layer
+C1,1000uF 10V,Local__CP_Elec_8x10.2_Compact,118.2,87.2,0.0,Top
+C2,100nF,Capacitor_SMD__C_0603_1608Metric,105.7,77.9,0.0,Top
+C3,100nF,Capacitor_SMD__C_0603_1608Metric,89.8,94.8,0.0,Top
+C4,100nF,Capacitor_SMD__C_0603_1608Metric,105.7,68.5,180.0,Top
+C5,100nF,Capacitor_SMD__C_0603_1608Metric,97.5,77.9,0.0,Top
+C6,100nF,Capacitor_SMD__C_0603_1608Metric,97.5,66.5,0.0,Top
+J1,TYPE-C-31-M-12,Connector_USB__USB_C_Receptacle_HRO_TYPE-C-31-M-12,106.5,98.0,0.0,Top
+J2,MATRIX_8X8_8A,Local__Conn_1x03_P3.96mm_8A_THT,118.2,62.6,0.0,Top
+J3,TTP223_TOUCH,Local__Conn_1x03_P2.54mm_Vertical,86.8,62.5,0.0,Top
+J4,PN532_I2C_UART,Connector_JST__JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal,88.25,86.0,270.0,Top
+J5,INMP441_MIC,Connector_JST__JST_GH_SM06B-GHS-TB_1x06-1MP_P1.25mm_Horizontal,88.25,75.5,270.0,Top
+J6,PWR_5V_7A,Local__Conn_1x02_P3.96mm_7A_THT,118.2,75.8,0.0,Top
+LDR1,GL5528_THT,Local__LDR_THT_P2.54mm,88.5,98.8,0.0,Top
+R1,5.1k,Resistor_SMD__R_0603_1608Metric,103.5,90.6,180.0,Top
+R2,5.1k,Resistor_SMD__R_0603_1608Metric,109.5,90.6,0.0,Top
+R3,330R,Resistor_SMD__R_0603_1608Metric,105.7,74.66,180.0,Top
+R4,100k,Resistor_SMD__R_0603_1608Metric,105.7,72.5,0.0,Top
+R5,20k,Resistor_SMD__R_0603_1608Metric,105.7,76.4,0.0,Top
+R6,10k,Resistor_SMD__R_0603_1608Metric,89.8,93.2,0.0,Top
+R7,4.7k,Resistor_SMD__R_0603_1608Metric,97.5,72.12,180.0,Top
+R8,4.7k,Resistor_SMD__R_0603_1608Metric,97.5,74.66,180.0,Top
+R9,100k,Resistor_SMD__R_0603_1608Metric,97.5,76.4,0.0,Top
+U1,ESP32_S3_C3_SuperMini,Local__ESP32_SuperMini_Socket_2x08,101.62,73.39,0.0,Top

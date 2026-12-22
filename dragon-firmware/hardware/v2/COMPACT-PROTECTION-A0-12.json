@@ -1,0 +1,591 @@
+{
+  "revision": "A0-12, 30 October 2026",
+  "scope": "60x50mm,15V3A input,7A LED. Proposal for native CAD integration; no physical qualification.",
+  "remove_legacy": [
+    "TPS26631 and external blocking MOSFET network",
+    "TPS25983",
+    "LTC7001,12V bias,Q7 fast disconnect",
+    "external fast comparator,reference and hardware latch chain",
+    "INA226,current shunt and Kelvin filters",
+    "output F2",
+    "C12 1uF ESP_EN capacitor; supervisor supplies reset delay"
+  ],
+  "component_schema": "reference,value,MPN,LCSC,footprint,pins,nets,group. Local symbols use explicit pins; passive pins1/2 follow listed order.",
+  "components": [
+    {
+      "reference": "F1",
+      "value": "4A 125V fast fuse",
+      "MPN": "0451004.MRL",
+      "LCSC": "C27515",
+      "footprint": "Fuse:Fuse_Littelfuse-NANO2-451_453",
+      "pins": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "nets": {
+        "1": "VBUS_RAW",
+        "2": "VBUS_FUSED"
+      },
+      "group": "01-usb-entry"
+    },
+    {
+      "reference": "D1",
+      "value": "TVS1800DRVR",
+      "MPN": "TVS1800DRVR",
+      "LCSC": "C2649846",
+      "footprint": "Local:TI_DRV0006A_TVS1800",
+      "pins": {
+        "1": "GND",
+        "2": "GND",
+        "3": "GND",
+        "4": "IN",
+        "5": "IN",
+        "6": "IN",
+        "7": "GND_EP"
+      },
+      "nets": {
+        "1": "GND",
+        "2": "GND",
+        "3": "GND",
+        "4": "VBUS_FUSED",
+        "5": "VBUS_FUSED",
+        "6": "VBUS_FUSED",
+        "7": "GND"
+      },
+      "group": "01-usb-entry"
+    },
+    {
+      "reference": "U14",
+      "value": "TPS259470ARPWR",
+      "MPN": "TPS259470ARPWR",
+      "LCSC": "C3662799",
+      "footprint": "Local:TI_RPW0010A_TPS25947",
+      "pins": {
+        "1": "EN_UVLO",
+        "2": "OVLO",
+        "3": "AUXOFF",
+        "4": "FLT_N",
+        "5": "IN",
+        "6": "OUT",
+        "7": "DVDT",
+        "8": "GND",
+        "9": "ILM",
+        "10": "ITIMER"
+      },
+      "nets": {
+        "1": "FRONT_UV",
+        "2": "FRONT_OV",
+        "3": null,
+        "4": null,
+        "5": "VBUS_FUSED",
+        "6": "VIN_PD",
+        "7": "FRONT_DVDT",
+        "8": "GND",
+        "9": "FRONT_IMON",
+        "10": null
+      },
+      "group": "01-usb-entry",
+      "note": "Always enabled by UV divider,auto-retry active current limit,true reverse block. Pin4 may optionally feed independent digital status; leave NC in minimum population."
+    },
+    {
+      "reference": "R61",
+      "value": "23.2k 1%",
+      "MPN": "0603WAF2322T5E",
+      "LCSC": "C23346",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "nets": {
+        "1": "VBUS_FUSED",
+        "2": "FRONT_UV"
+      },
+      "group": "01-usb-entry"
+    },
+    {
+      "reference": "R62",
+      "value": "10k 1%",
+      "MPN": "0603WAF1002T5E",
+      "LCSC": "C25804",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "nets": {
+        "1": "FRONT_UV",
+        "2": "GND"
+      },
+      "group": "01-usb-entry"
+    },
+    {
+      "reference": "R63",
+      "value": "137k 1%",
+      "MPN": "0603WAF1373T5E",
+      "LCSC": "C22872",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "nets": {
+        "1": "VBUS_FUSED",
+        "2": "FRONT_OV"
+      },
+      "group": "01-usb-entry"
+    },
+    {
+      "reference": "R64",
+      "value": "10k 1%",
+      "MPN": "0603WAF1002T5E",
+      "LCSC": "C25804",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "nets": {
+        "1": "FRONT_OV",
+        "2": "GND"
+      },
+      "group": "01-usb-entry"
+    },
+    {
+      "reference": "R65",
+      "value": "1.05k 1%",
+      "MPN": "0603WAF1051T5E",
+      "LCSC": "C22832",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "nets": {
+        "1": "FRONT_IMON",
+        "2": "GND"
+      },
+      "group": "01-usb-entry"
+    },
+    {
+      "reference": "C58",
+      "value": "3.3n 50V X7R",
+      "MPN": "CC0603KRX7R9BB332",
+      "LCSC": "C107088",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "nets": {
+        "1": "FRONT_DVDT",
+        "2": "GND"
+      },
+      "group": "01-usb-entry"
+    },
+    {
+      "reference": "C59",
+      "value": "1u 50V X7R",
+      "MPN": "CL21B105KBFNNNE",
+      "LCSC": "C28323",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "nets": {
+        "1": "VBUS_FUSED",
+        "2": "GND"
+      },
+      "group": "01-usb-entry"
+    },
+    {
+      "reference": "C60",
+      "value": "1u 50V X7R",
+      "MPN": "CL21B105KBFNNNE",
+      "LCSC": "C28323",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "nets": {
+        "1": "VIN_PD",
+        "2": "GND"
+      },
+      "group": "01-usb-entry"
+    },
+    {
+      "reference": "U9",
+      "value": "TPS259480AYWPR",
+      "MPN": "TPS259480AYWPR",
+      "LCSC": "C22421991",
+      "footprint": "Local:TI_YWP0012A_TPS25948",
+      "pins": {
+        "1": "EN_UVLO",
+        "2": "OVLO",
+        "3": "SPLYGD",
+        "4": "FLT_N",
+        "5": "IN",
+        "6": "OUT",
+        "7": "DVDT",
+        "8": "GND",
+        "9": "ILM",
+        "10": "ITIMER",
+        "11": "OUT",
+        "12": "IN"
+      },
+      "nets": {
+        "1": "EFUSE_EN",
+        "2": "EFUSE_OVLO",
+        "3": "EFUSE_PGOOD",
+        "4": "POWER_ALERT_N",
+        "5": "LED_5V_RAW",
+        "6": "LED_5V",
+        "7": "EFUSE_DVDT",
+        "8": "GND",
+        "9": "EFUSE_IMON",
+        "10": null,
+        "11": "LED_5V",
+        "12": "LED_5V_RAW"
+      },
+      "group": "08-output-protection",
+      "note": "Auto-retry active current limiter; OV and short do not hardware-latch. IN5/12 and OUT6/11 can merge same-net columns for ordinary fanout."
+    },
+    {
+      "reference": "R48",
+      "value": "604R 1%",
+      "MPN": "0603WAF6040T5E",
+      "LCSC": "C32183",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "nets": {
+        "1": "EFUSE_IMON",
+        "2": "GND"
+      },
+      "group": "08-output-protection"
+    },
+    {
+      "reference": "R49",
+      "value": "1k 1%",
+      "MPN": "0603WAF1001T5E",
+      "LCSC": "C21190",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "nets": {
+        "1": "LED_ENABLE",
+        "2": "EFUSE_EN"
+      },
+      "group": "08-output-protection"
+    },
+    {
+      "reference": "R50",
+      "value": "100k 1%",
+      "MPN": "0603WAF1003T5E",
+      "LCSC": "C25803",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "nets": {
+        "1": "EFUSE_EN",
+        "2": "GND"
+      },
+      "group": "08-output-protection"
+    },
+    {
+      "reference": "R52",
+      "value": "10k 1%",
+      "MPN": "0603WAF1002T5E",
+      "LCSC": "C25804",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "nets": {
+        "1": "EFUSE_PGOOD",
+        "2": "+3V3"
+      },
+      "group": "08-output-protection"
+    },
+    {
+      "reference": "R53",
+      "value": "33.2k 0.1% 25ppm",
+      "MPN": "RT0603BRD0733K2L",
+      "LCSC": "C705767",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "nets": {
+        "1": "LED_5V_RAW",
+        "2": "EFUSE_OV_TOP"
+      },
+      "group": "08-output-protection"
+    },
+    {
+      "reference": "R73",
+      "value": "549R 1% 100ppm",
+      "MPN": "0603WAF5490T5E",
+      "LCSC": "C23079",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "nets": {
+        "1": "EFUSE_OV_TOP",
+        "2": "EFUSE_OVLO"
+      },
+      "group": "08-output-protection"
+    },
+    {
+      "reference": "R54",
+      "value": "10k 0.1% 25ppm",
+      "MPN": "RT0603BRD0710KL",
+      "LCSC": "C95204",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "nets": {
+        "1": "EFUSE_OVLO",
+        "2": "GND"
+      },
+      "group": "08-output-protection"
+    },
+    {
+      "reference": "R36",
+      "value": "10k 1%",
+      "MPN": "0603WAF1002T5E",
+      "LCSC": "C25804",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "nets": {
+        "1": "POWER_ALERT_N",
+        "2": "+3V3"
+      },
+      "group": "08-output-protection"
+    },
+    {
+      "reference": "C47",
+      "value": "3.3n 50V X7R",
+      "MPN": "CC0603KRX7R9BB332",
+      "LCSC": "C107088",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "nets": {
+        "1": "EFUSE_DVDT",
+        "2": "GND"
+      },
+      "group": "08-output-protection"
+    },
+    {
+      "reference": "C48",
+      "value": "1u 50V X7R",
+      "MPN": "CL21B105KBFNNNE",
+      "LCSC": "C28323",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "nets": {
+        "1": "LED_5V_RAW",
+        "2": "GND"
+      },
+      "group": "08-output-protection"
+    },
+    {
+      "reference": "C49",
+      "value": "1u 50V X7R",
+      "MPN": "CL21B105KBFNNNE",
+      "LCSC": "C28323",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "nets": {
+        "1": "LED_5V",
+        "2": "GND"
+      },
+      "group": "08-output-protection"
+    },
+    {
+      "reference": "U6",
+      "value": "TMUX1511RSVR",
+      "MPN": "TMUX1511RSVR",
+      "LCSC": "C2673275",
+      "footprint": "Local:TI_RSV0016A_TMUX1511",
+      "pins": {
+        "1": "SEL1",
+        "2": "S1",
+        "3": "D1",
+        "4": "SEL2",
+        "5": "S2",
+        "6": "D2",
+        "7": "NC",
+        "8": "GND",
+        "9": "D3",
+        "10": "S3",
+        "11": "SEL3",
+        "12": "NC",
+        "13": "D4",
+        "14": "S4",
+        "15": "SEL4",
+        "16": "VDD"
+      },
+      "nets": {
+        "1": "ESP_EN",
+        "2": "LED_IMON_FILTERED",
+        "3": "LED_IMON_ADC",
+        "4": "ESP_EN",
+        "5": "LED_VOLT_SENSE",
+        "6": "LED_VOLT_ADC",
+        "7": null,
+        "8": "GND",
+        "9": "INPUT_IMON_ADC",
+        "10": "INPUT_IMON_FILTERED",
+        "11": "ESP_EN",
+        "12": null,
+        "13": null,
+        "14": null,
+        "15": "GND",
+        "16": "+3V3"
+      },
+      "group": "06-led-output"
+    },
+    {
+      "reference": "R51",
+      "value": "10k 1%",
+      "MPN": "0603WAF1002T5E",
+      "LCSC": "C25804",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "nets": {
+        "1": "EFUSE_IMON",
+        "2": "LED_IMON_FILTERED"
+      },
+      "group": "06-led-output"
+    },
+    {
+      "reference": "R66",
+      "value": "10k 1%",
+      "MPN": "0603WAF1002T5E",
+      "LCSC": "C25804",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "nets": {
+        "1": "FRONT_IMON",
+        "2": "INPUT_IMON_FILTERED"
+      },
+      "group": "06-led-output"
+    },
+    {
+      "reference": "R67",
+      "value": "100k 1%",
+      "MPN": "0603WAF1003T5E",
+      "LCSC": "C25803",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "nets": {
+        "1": "INPUT_IMON_ADC",
+        "2": "GND"
+      },
+      "group": "06-led-output"
+    },
+    {
+      "reference": "R68",
+      "value": "150k 1%",
+      "MPN": "0603WAF1503T5E",
+      "LCSC": "C22807",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "nets": {
+        "1": "LED_5V",
+        "2": "LED_VOLT_SENSE"
+      },
+      "group": "06-led-output"
+    },
+    {
+      "reference": "R69",
+      "value": "10k 1%",
+      "MPN": "0603WAF1002T5E",
+      "LCSC": "C25804",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "nets": {
+        "1": "LED_VOLT_SENSE",
+        "2": "GND"
+      },
+      "group": "06-led-output",
+      "note": "Accepted lower ADC voltage: powered ratio17.5,off ratio16 with100k ADCpulldown."
+    },
+    {
+      "reference": "R70",
+      "value": "100k 1%",
+      "MPN": "0603WAF1003T5E",
+      "LCSC": "C25803",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "nets": {
+        "1": "LED_IMON_ADC",
+        "2": "GND"
+      },
+      "group": "06-led-output"
+    },
+    {
+      "reference": "R71",
+      "value": "100k 1%",
+      "MPN": "0603WAF1003T5E",
+      "LCSC": "C25803",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "nets": {
+        "1": "LED_VOLT_ADC",
+        "2": "GND"
+      },
+      "group": "06-led-output"
+    },
+    {
+      "reference": "C61",
+      "value": "100n 50V X7R",
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC": "C14663",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "group": "06-led-output"
+    },
+    {
+      "reference": "C62",
+      "value": "100n 50V X7R",
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC": "C14663",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "nets": {
+        "1": "LED_IMON_FILTERED",
+        "2": "GND"
+      },
+      "group": "06-led-output"
+    },
+    {
+      "reference": "C63",
+      "value": "100n 50V X7R",
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC": "C14663",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "nets": {
+        "1": "LED_VOLT_SENSE",
+        "2": "GND"
+      },
+      "group": "06-led-output"
+    },
+    {
+      "reference": "C64",
+      "value": "100n 50V X7R",
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC": "C14663",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "nets": {
+        "1": "INPUT_IMON_FILTERED",
+        "2": "GND"
+      },
+      "group": "06-led-output"
+    },
+    {
+      "reference": "U12",
+      "value": "TLV803EA29VDBZR",
+      "MPN": "TLV803EA29VDBZR",
+      "LCSC": "C5797611",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "pins": {
+        "1": "RESET_N",
+        "2": "VDD",
+        "3": "GND"
+      },
+      "nets": {
+        "1": "ESP_EN",
+        "2": "+3V3",
+        "3": "GND"
+      },
+      "group": "03-controller",
+      "note": "V pinout RESET1 VDD2 GND3. Open-drain2.93V nominal200ms reset; gates TMUX through ESP_EN. Remove oldC12; RESET timing50us max only at specified10pF/10%overdrive."
+    },
+    {
+      "reference": "C65",
+      "value": "100n 50V X7R",
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC": "C14663",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "group": "03-controller"
+    }
+  ],
+  "telemetry_nominal": {
+    "series_ohm": 10000,
+    "adc_pulldown_ohm": 100000,
+    "output_ILM_effective_ohm": 600.7016021120394,
+    "output_ADC_V_per_A": 0.07263028461900113,
+    "input_ILM_effective_ohm": 1040.0720396217919,
+    "input_ADC_V_per_A": 0.17208464655560557,
+    "voltage_bottom_effective_on_ohm": 9090.90909090909,
+    "voltage_on_ratio": 17.5,
+    "voltage_off_ratio": 16,
+    "note": "Include actual TMUX Ron, resistor tolerances, leakage and calibrated ADC gain. ILM current gain varies across PVT; not precision metering."
+  },
+  "operating_notes": [
+    "Input OVLO17.64Vnom from137k/10k; USB5Vboot UVLO3.984Vnom from23.2k/10k",
+    "Input ILIM3.175A unloaded resistor formula; ADC loading raises nominal effective limit to3.205A",
+    "Output ILIM8.003A nominal before telemetry loading; loading raises to8.047A; min7.2A at604ohm excludes resistor addedtolerance",
+    "Output OVLO5.24988Vnom; initial threshold5.15384..5.39005V beforeleakage andTCR",
+    "Auto-retry variants chosen because stocked; OVLOauto-recovers andshort/overcurrentareNOTlatchedmanualfaults",
+    "FirmwaredefaultLED_ENABLElow,actual15V3AcontractcheckbeforeON,disableafterunexpectedPG/FLT/ADCfaultandrequireexplicitrecovery",
+    "No guaranteed5.5Vmatrixfaultpeak:outputtOVLO1usTYPonly;fastercomponentselectiondoesnotcreateamaximum",
+    "Rawcaps25/35/50V; do not restore10Vrawbank",
+    "InputTVS1800has18Vstandoff and24.7Vmaximum specified35A8/20pulseat125C;leadovershoot/USBhotplug stillrequireslayout+pilotvalidation",
+    "F2omittedinminimumcompactpilot;TPS25948ULrecognitionisPLANNED,notcertifiedreplacementclaim;F1doesnotaloneprotectpostconversionoutput",
+    "SeeCOMPACT-SOURCING-A0-12.json fortimestampedactualinventory;nullpassivecodesneedstandardBOMmapping,notguessing",
+    "TMUXSEL1/2/3 follow supervisedESP_EN,not3V3direct; ordinarybrownoutguard conditional on railfall,RESETload andfiltercapdischarge; noabruptshortguarantee.",
+    "All100ntelemetryfiltersareMUXSOURCEside;ADCsidehas100kpulldownonly.No100nretainedenergyonADCpin.After10kILMseries,unchargedfiltertransientlyraisesnomcurrentlimitto~8.49Aoutput/~3.51Ainput;pilotresponseandsettlingrequired."
+  ]
+}

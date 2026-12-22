@@ -1,0 +1,57 @@
+{
+  "original_saved_copper": [
+    {
+      "layer": "F.Cu",
+      "outline_vertices": 8,
+      "holes": 0,
+      "filled_copper_intersection_area_mm2": 105.0762439153369
+    },
+    {
+      "layer": "B.Cu",
+      "outline_vertices": 8,
+      "holes": 0,
+      "filled_copper_intersection_area_mm2": 108.66498086248053
+    }
+  ],
+  "project_settings_unchanged": true,
+  "schematics_unchanged": true,
+  "previous_manufacturing_files_unchanged": true,
+  "original_bom_cpl_preserved": true,
+  "placements_pads_outline_unrelated_routes_preserved": true,
+  "no_new_suppression_or_severity_changes": true,
+  "previous_track_via_count": 267,
+  "current_track_via_count": 268,
+  "changed_original_files": [
+    {
+      "path": "kicad\\~DragonV1SuperSimple.kicad_pcb.lck",
+      "before": "E011A93AA4224F75E5C1F99E516921A6FC11DF651F94FE755A447F379E70A40F",
+      "after": null
+    },
+    {
+      "path": "kicad\\~DragonV1SuperSimple.kicad_pro.lck",
+      "before": "E011A93AA4224F75E5C1F99E516921A6FC11DF651F94FE755A447F379E70A40F",
+      "after": null
+    },
+    {
+      "path": "kicad\\DragonV1SuperSimple.kicad_pcb",
+      "before": "1DF8A1D72A900CE620A09642A462D29E829CF778802DAE9F1DEF57BD33AD6C8A",
+      "after": "BB0EFC927E94AD97BC6C3A5CC859957CF536832DB0B5719D0EF01CDF47AAEA9A"
+    },
+    {
+      "path": "kicad\\DragonV1SuperSimple.kicad_prl",
+      "before": "ACB5A5A9F24C311A630950DC247C3CAB6856CEAF93BB3BC277E4274ECE9E8A6F",
+      "after": "CE86026F96845333CC9A578D369EC55C49FC7F669EAD9FDD0C786FA4C68F76F0"
+    },
+    {
+      "path": "tools\\export_manufacturing.py",
+      "before": "0988C20EB3DB8AE611828576855EAEC9371498C4A92ACAE84BEC8375A0F5FC1A",
+      "after": "82DAE8CE3EA753800D2EBC1884D0A501D1B262AE7E64E405793FCEFD8D3A0462"
+    },
+    {
+      "path": "tools\\route_board.py",
+      "before": "E884A79435C9DA8FBA00F73EA5BFF6780D44EE8D2CADDB1F7C554E40723D8706",
+      "after": "177302D98190DAB28663C013B9834637BE9E0541DBCAFCFAEE23CFDFA4F3911B"
+    }
+  ],
+  "editor_session_file_note": "KiCad .prl and lock-file state changed during the session; no design settings restored or overwritten."
+}

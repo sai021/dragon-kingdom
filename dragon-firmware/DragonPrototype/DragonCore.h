@@ -44,11 +44,13 @@ inline RGB scaled(RGB c, uint32_t numerator, uint32_t denominator) {
 }
 inline void clear(RGB* f) {for(int i=0;i<PHYSICAL_COUNT;i++)f[i]={0,0,0};}
 inline uint32_t channelSum(const RGB* f) {uint32_t s=0;for(int i=0;i<PHYSICAL_COUNT;i++)s+=f[i].r+f[i].g+f[i].b;return s;}
-inline uint16_t estimatedMilliAmps(const RGB* f) {return Config::PANEL_IDLE_MA+(channelSum(f)*20+254)/255;}
+inline uint16_t estimatedMilliAmps(const RGB* f,uint8_t channelMa=Config::CONSERVATIVE_CHANNEL_MA) {
+ return Config::PANEL_IDLE_MA+(channelSum(f)*channelMa+254)/255;
+}
 inline void capCurrent(RGB* f,uint16_t budget) {
  // Conservative illustrative model: 1 mA idle per physical LED plus 20 mA/channel.
  const uint32_t available=budget>Config::PANEL_IDLE_MA?budget-Config::PANEL_IDLE_MA:0;
- const uint32_t allowed=available*255/20, sum=channelSum(f);
+ const uint32_t allowed=available*255/Config::CONSERVATIVE_CHANNEL_MA, sum=channelSum(f);
  if(sum>allowed && sum)for(int i=0;i<PHYSICAL_COUNT;i++)f[i]=scaled(f[i],allowed,sum);
 }
 inline float sourceVolts(float adcMv) {

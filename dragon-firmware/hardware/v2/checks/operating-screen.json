@@ -1,0 +1,37 @@
+{
+  "scope": "DC envelope only; component limits and assumptions require physical verification",
+  "VBUS_ADC": "Removed R16/R17/C7 and disconnected MCU pad39. V2 uses STUSB4500 PD contract/status; no raw-VBUS GPIO path.",
+  "EFUSE_EN_regulated_input_divider_range_V": [
+    2.540788267644363,
+    3.278629395852119
+  ],
+  "EFUSE_EN_above_1p23V_start_threshold": true,
+  "EFUSE_EN_source": "Latch Q through10k; no upstream LED supply pullup;100k pulldown",
+  "F2_25A_continuous_derating_sensitivity": [
+    {
+      "ambient_factor_assumed": 1,
+      "allowed_continuous_A": 18.75,
+      "supports_15A": true
+    },
+    {
+      "ambient_factor_assumed": 0.95,
+      "allowed_continuous_A": 17.8125,
+      "supports_15A": true
+    },
+    {
+      "ambient_factor_assumed": 0.9,
+      "allowed_continuous_A": 16.875,
+      "supports_15A": true
+    }
+  ],
+  "F2_15A_hot_operation_approved": false,
+  "USB5V_matrix_policy": "Firmware keeps LED_ENABLE low; Q5 clamps buck EN. Even if firmware requests on, resistor UVLO nominal 17.62V prevents buck start at 5V.",
+  "default_off_hardware": "R32 pulls Q6 gate low; R46 powers Q5 clamp from VIN_PD, with D5 gate zener. Startup timing and supply collapse require scope measurements.",
+  "not_modelled": [
+    "MOSFET startup and parasitic gate coupling",
+    "GPIO reset leakage",
+    "USB negotiated current and firmware behaviour",
+    "OVP propagation and fault energy",
+    "enclosed thermal conditions"
+  ]
+}

@@ -24,7 +24,18 @@ int main(){
  operatingTotal=2400;mode=CORNERS;ambientGainPermille=1000;touchGain=100;composeFrame(100);memcpy(base,frame,sizeof(frame));
  unsigned peak=0;for(auto c:frame)peak=std::max(peak,unsigned(std::max(c.r,std::max(c.g,c.b))));assert(peak==204);
  ambientGainPermille=15;composeFrame(100);unsigned nightPeak=0;for(auto c:frame)nightPeak=std::max(nightPeak,unsigned(std::max(c.r,std::max(c.g,c.b))));assert(nightPeak==3&&channelSum(frame)==18);
- for(unsigned i=1;i<10;i++)assert(AmbientLight::GAINS_PERMILLE[i]>AmbientLight::GAINS_PERMILLE[i-1]);
+ // With the measured panel model a 2400 mA session can use every white
+ // channel at the sustained 204/255 ceiling. Computer USB retains its
+ // original model and output allowance.
+ mode=SOLID;solidColor={255,255,255};ambientGainPermille=1000;touchGain=100;
+ composeFrame(100);for(auto c:frame)assert(c.r==204&&c.g==204&&c.b==204);
+ assert(estimatedMa+runtimeReserve(2400)<=2400);
+ operatingTotal=400;composeFrame(100);
+ assert(estimatedMilliAmps(frame,Config::CONSERVATIVE_CHANNEL_MA)+runtimeReserve(400)<=400);
+ for(unsigned i=1;i<10;i++){
+  assert(AmbientLight::BRIGHT_GAINS_PERMILLE[i]>=AmbientLight::BRIGHT_GAINS_PERMILLE[i-1]);
+  assert(AmbientLight::GENTLE_GAINS_PERMILLE[i]>AmbientLight::GENTLE_GAINS_PERMILLE[i-1]);
+ }
  // Dark-room gain and minimum manual glow must not round an awake pixel to
  // black. Retain only pixels the session power budget can already illuminate.
  for(uint16_t limit:{300,400,500,800,1600,2400}){
@@ -64,11 +75,26 @@ int main(){
  advance(5000);assert(ambient.targetGainPermille()==15&&ambientGainPermille==15);
  // Every ambient bin has a stable target, and small boundary noise cannot chatter.
  for(int step=1;step<=10;step++){
-  AmbientLight a;
+  AmbientLight a;a.curve=0;
   uint16_t input=step==1?a.dark:(step==10?a.bright:uint32_t(a.dark)+uint32_t(a.bright-a.dark)*(2*step-1)/18);
   for(uint32_t t=0;t<=10000;t+=250)a.update(input,t);
-  assert(a.targetGainPermille()==AmbientLight::GAINS_PERMILLE[step-1]);
+  assert(a.targetGainPermille()==AmbientLight::BRIGHT_GAINS_PERMILLE[step-1]);
+  a.curve=1;assert(a.targetGainPermille()==AmbientLight::GENTLE_GAINS_PERMILLE[step-1]);
  }
+ // Bright lifts room levels while both curves share the night
+ // floor. Selecting a curve survives restart without altering calibration.
+ AmbientLight room;room.ready=true;room.step=4;
+ assert(room.curve==1&&room.targetGainPermille()==90);
+ room.curve=0;assert(room.targetGainPermille()==500);
+ room.curve=1;assert(room.targetGainPermille()==90);
+ room.step=1;assert(room.targetGainPermille()==15);room.curve=0;assert(room.targetGainPermille()==15);
+ loadLightSettings();assert(ambient.curve==1);
+ assert(saveLightCurve(1));ambient.curve=0;loadLightSettings();assert(ambient.curve==1);
+ auto curveWrites=storeWrites;assert(saveLightCurve(1)&&storeWrites==curveWrites);
+ failStore=true;assert(!saveLightCurve(0)&&ambient.curve==1);failStore=false;
+ assert(!saveLightCurve(2)&&ambient.curve==1);
+ lightStore.bytes("curve")={9};loadLightSettings();assert(ambient.curve==1);
+ assert(saveLightCurve(0));
  AmbientLight a;for(uint32_t t=0;t<6000;t+=250)a.update(2000,t);auto before=a.step;
  for(uint32_t t=6000;t<12000;t+=250)a.update(t%500?1990:2010,t);assert(a.step==before);
  for(uint32_t t=12000;t<20000;t+=250)a.update(4095,t);assert(!a.night&&a.targetGainPermille()==1000);

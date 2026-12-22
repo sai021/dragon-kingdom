@@ -20,6 +20,11 @@ dragon-masks/light-guide/geometry-grid.npz
 !dragon-firmware/hardware/supplied-2026-10-23/Gerber_PCB1_1_2026-09-21_2.zip
 
 # Local CAD/editor and test output
+output/local/
+**/.codex-attachments/
+**/*.wkb
+DragonV1SuperSimple/output/jlc-production-review-2026-11-27/extracted/
+output/review-switch-update/
 *.exe
 *.pdb
 *.lib

@@ -1,0 +1,176 @@
+{
+  "checked_date": "2026-10-29",
+  "scope": "Procurement alternatives only. No shared CAD or generator edits. Controlled engineering substitutions, not automatic purchasing approval.",
+  "reference_selections": {
+    "U4": {
+      "expected_value": "LM5145RGYR",
+      "expected_mpn": "LM5145RGYR",
+      "expected_footprint": "Package_DFN_QFN:Texas_RGY_R-PVQFN-N20_EP2.05x3.05mm",
+      "mpn": "LM5146QRGYTQ1",
+      "integration": "engineering_review_required"
+    },
+    "LDR1": {
+      "expected_value": "GL5528",
+      "expected_mpn": "GL5528",
+      "expected_footprint": "OptoDevice:R_LDR_5.0x4.1mm_P3mm_Vertical",
+      "mpn": "GL5528(10-20)",
+      "integration": "engineering_review_required"
+    }
+  },
+  "parts": {
+    "LM5146QRGYTQ1": {
+      "manufacturer": "Texas Instruments",
+      "lcsc": "C2876733",
+      "source_url": "https://www.lcsc.com/product-detail/C2876733.html",
+      "primary_source": "https://www.ti.com/lit/ds/symlink/lm5146-q1.pdf",
+      "lifecycle_source": "https://www.ti.com/product/LM5146-Q1/part-details/LM5146QRGYTQ1",
+      "lifecycle": "ACTIVE",
+      "retail_stock": 21,
+      "retail_source": "https://www.lcsc.com/product-image/C2876733.html?whichImg=0",
+      "retail_checked": "2026-10-29",
+      "assembly_availability": "JLC SMT extended snapshot309warehouse174canPresale;PCBWay110allocationunknown",
+      "specification": "100Vmaxoperating,5.5Vmin,0.8Vreference1%,7.5Vgatebias;RGY20wettableflank;250reel",
+      "note": "Supports110boardallowanceviaJLCsnapshotonly. Retail21insufficient;PCBWayrequiresprocurementconfirmation. MSL2/260C1year;factorymoisturehandlingrequired. Do notraiseboardinputratingto100V:downstreamcomponentlimitsunchanged."
+    },
+    "GL5528(10-20)": {
+      "manufacturer": "JCHL (Shenzhen Jingchuangheli Technology Co., Ltd.)",
+      "lcsc": "C10081",
+      "source_url": "https://www.lcsc.com/product-detail/C10081.html",
+      "primary_source": "https://datasheet.lcsc.com/datasheet/pdf/0ac3d43edf3703d98e2e4a16b4a936c8.pdf?productCode=C10081",
+      "lifecycle": "unverified;manufactureridentifiedprimarysheetandcurrentcataloglisting",
+      "assembly_availability": "JLC THT extended snapshot23904warehouse23725canPresale",
+      "retail_stock_aged": 20690,
+      "retail_source": "https://www.lcsc.com/product-image/C10081.html?whichImg=0",
+      "retail_evidence_age": "2monthcachedpublicpagequeried29Oct2026;donottreatasfreshallocation",
+      "specification": "GL5528row8..20kohm10lux;dark1Mohm;gamma0.65;540nm;90mW;150V;-30to70C;30msresponse",
+      "body": {
+        "face_height": 5.1,
+        "face_height_tol": 0.2,
+        "face_width": 4.3,
+        "face_width_tol": 0.2,
+        "thickness_max": 2.4,
+        "lead_diameter": 0.5,
+        "pitch": 3.4,
+        "lead_length": 36,
+        "lead_length_tol": 2
+      },
+      "note": "ControlledmanufacturerchangefromSenba,notmarking-onlyclone. PrimaryPDFp1visuallyverifiedJCHLnameanddimensions;use3.4mmfootprintorapprovedleadformingdrawingratherthanforcing3mmholes. At3.3Vand10kbottomdivider,10luxADCnominal1.1..1.833V(8..20k),safeinputrange. Gamma/response/absolute-luxcalibrationdiffersfromSenba;ambientbrightnesspilotcalibrationandmatrixshieldingremain."
+    }
+  },
+  "stock_snapshot": {
+    "C2876733": {
+      "componentCode": "C2876733",
+      "componentModelEn": "LM5146QRGYTQ1",
+      "stockCount": 309,
+      "overseasStockCount": 309,
+      "canPresaleNumber": 174,
+      "componentLibraryType": "expand",
+      "assemblyProcess": "SMT",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2876733",
+      "checked_utc": "2026-10-28T15:27:54.334078+00:00",
+      "interpretation": "JLCcatalogsnapshotseparatefromretailandPCBWayquote;notallocated"
+    },
+    "C3188679": {
+      "componentCode": "C3188679",
+      "componentModelEn": "LM5146RGYR",
+      "stockCount": 0,
+      "overseasStockCount": 0,
+      "canPresaleNumber": 0,
+      "componentLibraryType": "expand",
+      "assemblyProcess": "SMT",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C3188679",
+      "checked_utc": "2026-10-28T15:27:55.376626+00:00",
+      "interpretation": "JLCcatalogsnapshotseparatefromretailandPCBWayquote;notallocated"
+    },
+    "C3188678": {
+      "componentCode": "C3188678",
+      "componentModelEn": "LM5145QRGYRQ1",
+      "stockCount": 14,
+      "overseasStockCount": 14,
+      "canPresaleNumber": 11,
+      "componentLibraryType": "expand",
+      "assemblyProcess": "SMT",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C3188678",
+      "checked_utc": "2026-10-28T15:27:55.923837+00:00",
+      "interpretation": "JLCcatalogsnapshotseparatefromretailandPCBWayquote;notallocated"
+    },
+    "C1850329": {
+      "componentCode": "C1850329",
+      "componentModelEn": "LM5146QRGYRQ1",
+      "stockCount": 60,
+      "overseasStockCount": 60,
+      "canPresaleNumber": 20,
+      "componentLibraryType": "expand",
+      "assemblyProcess": "SMT",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C1850329",
+      "checked_utc": "2026-10-28T15:27:56.527002+00:00",
+      "interpretation": "JLCcatalogsnapshotseparatefromretailandPCBWayquote;notallocated"
+    },
+    "C10081": {
+      "componentCode": "C10081",
+      "componentModelEn": "GL5528(10-20)",
+      "stockCount": 23904,
+      "overseasStockCount": 23904,
+      "canPresaleNumber": 23725,
+      "componentLibraryType": "expand",
+      "assemblyProcess": "THT",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C10081",
+      "checked_utc": "2026-10-28T15:27:57.062314+00:00",
+      "interpretation": "JLCcatalogsnapshotseparatefromretailandPCBWayquote;notallocated"
+    },
+    "C520869": {
+      "componentCode": "C520869",
+      "componentModelEn": "GL5528(10-20)",
+      "stockCount": 0,
+      "overseasStockCount": 0,
+      "canPresaleNumber": 0,
+      "componentLibraryType": "expand",
+      "assemblyProcess": "THT",
+      "source_url": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C520869",
+      "checked_utc": "2026-10-28T15:27:57.596199+00:00",
+      "interpretation": "JLCcatalogsnapshotseparatefromretailandPCBWayquote;notallocated"
+    }
+  },
+  "compatibility": {
+    "U4": {
+      "pinmap_both_devices": {
+        "1": "EN_UVLO",
+        "2": "RT",
+        "3": "SS_TRK",
+        "4": "COMP",
+        "5": "FB",
+        "6": "AGND",
+        "7": "SYNCOUT",
+        "8": "SYNCIN",
+        "9": "NC",
+        "10": "PGOOD",
+        "11": "ILIM",
+        "12": "PGND",
+        "13": "LO",
+        "14": "VCC",
+        "15": "EP",
+        "16": "NC",
+        "17": "BST",
+        "18": "HO",
+        "19": "SW",
+        "20": "VIN"
+      },
+      "exposed_pad": "21=EP onCAD;15internallytiesEP,electricallyisolatedfromIC;groundonPCB",
+      "source_shunt_mode": "supportedonboth;ILIMcurrent90/100/110uA,comparatoroffset-8/-2/+3.5mVsame",
+      "control_model": "bothvoltagemode,feedforwardgain15V/V,0.8V±1%reference,erroramp94dBDC6.5MHzGBW",
+      "timing": "bothRT25k400kHz380..420,100k100kHz,12.5k780kHz;hiccup128continuousOCPcycles8192offcycles",
+      "bias": "both7.5Vnominal7.3..7.7,UVLOrise4.8..5.2V;ENoperate1.164..1.236V,10uAhysteresis;SS8.5..12uA",
+      "important_differences": "LM5146-Q1operating5.5..100Vand150CjunctionvsLM5145 6..75Vand125C;FBbias±0.2uAat150Cvs±0.1uAto125C. LM5146-Q1absolutemaxVIN100VvsLM5145abs105V;higheroperatingratingdoesnotmeanhigherabsrating. Shutdowncurrentmax30uAvs16uA. Package20RGYwithwettableflanksbutoutlinevariantsE/Bmustchecklot.",
+      "recommended_land_both": {
+        "signal_pad_x": 0.6,
+        "signal_pad_y": 0.25,
+        "pitch": 0.5,
+        "pad_centerline_span_x": 3.3,
+        "pad_centerline_span_y": 4.3,
+        "thermal_land_x": 1.7,
+        "thermal_land_y": 2.7
+      },
+      "remaining_validation": "RenamecustomsymbolU4andmodelassumptions;verifyactuallandgeometrycurrentEP2.05x3.05IPCvariantagainstprimaryrecommended1.7x2.7;re-runcurrentlimitandcompensationscreenwithsameanalogparameters. Noanalyticalchangeforcedbydatasheetcomparisontoexisting20Vnominal5V15Aapplication. Pilotloopresponse/thermal/transienttestsremain."
+    }
+  }
+}

@@ -9,5 +9,5 @@ struct Adafruit_NeoPixel {
  void begin(){} int getPin(){return pin;}
  void clear(){for(auto& b:bytes)b=0;}
  void setPixelColor(int i,unsigned char r,unsigned char g,unsigned char b){assert(i>=0 && i<Config::MATRIX_COUNT);bytes[i*3]=r;bytes[i*3+1]=g;bytes[i*3+2]=b;}
- void show(){sum=0;for(auto b:bytes)sum+=b;shownTotal=Config::PANEL_IDLE_MA+Config::ESP_RESERVE_MA+(sum*20+254)/255;peakTotal=std::max(peakTotal,shownTotal);if(shownTotal>unsigned(interruptAbove))throw std::runtime_error("power loss");}
+ void show(){sum=0;for(auto b:bytes)sum+=b;shownTotal=Config::PANEL_IDLE_MA+Config::ESP_RESERVE_MA+(sum*Config::PRODUCT_CHANNEL_MA+254)/255;peakTotal=std::max(peakTotal,shownTotal);if(shownTotal>unsigned(interruptAbove))throw std::runtime_error("power loss");}
 };

@@ -1,0 +1,41 @@
+{
+  "promoted_at": "2026-11-07T12:41:00+11:00",
+  "source_candidate": "C:\\Users\\sai02\\Downloads\\dragon\\.tools\\routing\\final-integration\\final-stitched.kicad_pcb",
+  "backup_before_promotion": "C:\\Users\\sai02\\Downloads\\dragon\\.tools\\v2-reference\\backup-before-final-2026-11-07\\hardware-v2\\kicad\\Dragon-V2.kicad_pcb",
+  "promoted_pcb": "C:\\Users\\sai02\\Downloads\\dragon\\dragon-firmware\\hardware\\v2\\kicad\\Dragon-V2.kicad_pcb",
+  "sha256": "250b647492b96f3f715864ef210470b8be057d2d50dd5077c09fccea610f2cc3",
+  "tracks_and_vias": 3010,
+  "logic_buck_u2_integrated": true,
+  "native_drc_violations": 0,
+  "native_drc_warnings": 0,
+  "native_drc_unconnected_items": 0,
+  "protection_note": "build_design.py refuses to overwrite kicad/Dragon-V2.kicad_pcb while this file exists unless --discard-promoted-routing is explicitly passed.",
+  "prior_pcb_sha256": "9d6b8c5c9584449debff5e520f880f5e9da56d203a37e787b127cf704f8d4e73",
+  "post_promotion_changes": [
+    {
+      "date": "2026-11-07",
+      "change": "Move board J5 silkscreen from 94.25,60.75 to 96.6,64.75 beside actual connector",
+      "backup": ".tools\\v2-reference\\before-pcbway-silkscreen-review-2026-11-07.kicad_pcb",
+      "drc_violations": 0,
+      "unconnected": 0
+    },
+    {
+      "date": "2026-11-07",
+      "revision": "A0-12-L2R1",
+      "change": "Coilank APS0770M3R3F exact lands, local NT1 fanout, raw-power via row moved outside paste, adjacent In2 3V3 clearance, one ground stitch",
+      "candidate_sha256": "9d6b8c5c9584449debff5e520f880f5e9da56d203a37e787b127cf704f8d4e73",
+      "backup": ".tools\\v2-reference\\before-L2R1-2026-11-07",
+      "drc_violations": 0,
+      "unconnected": 0
+    },
+    {
+      "date": "2026-11-07",
+      "revision": "A0-12-ECO1",
+      "change": "Economy >=0.45mm via lands, external U4 ground vias, local signal/paste repair and revision silk",
+      "candidate_sha256": "250b647492b96f3f715864ef210470b8be057d2d50dd5077c09fccea610f2cc3",
+      "backup": ".tools\\v2-reference\\before-ECO1-2026-11-07",
+      "drc_violations": 0,
+      "unconnected": 0
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "scope": "analytical findings; no transient or physical validation",
+  "VBUS_ADC": {
+    "removed_independent_source_path": true,
+    "finding": "R16/R17/C7 removed; MCU pad39 NC. Actual PD contract/status read via STUSB4500; raw-VBUS ADC measurement unavailable."
+  },
+  "LED_buffer": {
+    "part": "SN74LVC1T45DBVR",
+    "Ioff_and_zero_rail_isolation_specified": true,
+    "minimum_recommended_supply_V": 1.65,
+    "raw_static_low_corner_V": 4.673563889046869,
+    "supply_at_15A_with_cold_nominal_fuse_and_max_hot_eFuse_V": 4.562113889046869,
+    "finding": "TI dual-rail isolation specifies both ports high-Z if either rail is at GND. R56 holds DIN low. Supply ramp/partial-rail dynamics and physical LED operation remain pilot checks."
+  },
+  "input_TVS": {
+    "clamp_max_at_10A_8_20us_V": 31,
+    "clamp_max_at_35A_8_20us_V": 41,
+    "external_blocking_FET_VDS_rating_V": 60,
+    "input_eFuse_absolute_max_V": 67,
+    "coordination_approved": false,
+    "finding": "Replaced30V PMOS pair with60V NFET and67Vabsolute-input eFuse. Both PDcontroller supply and sense are protected. DC OV cutoff improved; TVS clamping and charge injected before complete cutoff remain surge qualification holds."
+  },
+  "review_gate_passed": false,
+  "sources": [
+    "https://www.ti.com/lit/ds/symlink/sn74lvc1t45.pdf",
+    "https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf",
+    "https://www.st.com/resource/en/datasheet/esda25p35-1u1m.pdf",
+    "https://www.aosmd.com/sites/default/files/res/datasheets/AO4407A.pdf"
+  ]
+}

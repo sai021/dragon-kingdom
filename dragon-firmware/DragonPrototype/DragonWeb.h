@@ -1,5 +1,6 @@
 #pragma once
 #include <WiFi.h>
+#include <esp_wifi.h>
 #include "BoundedWebServer.h"
 #include <DNSServer.h>
 #include <ESPmDNS.h>
@@ -37,7 +38,22 @@ static_assert(sizeof(page)+1024<=DragonHttp::MAX_RESPONSE,"Embedded page exceeds
 String quote(const String& value){String out="\"";for(size_t i=0;i<value.length();i++){char c=value[i];if(c=='"'||c=='\\'){out+='\\';out+=c;}else if(uint8_t(c)<32){char escape[7];snprintf(escape,sizeof(escape),"\\u%04x",uint8_t(c));out+=escape;}else out+=c;}return out+'"';}
 bool authorize(){if(rebootPending&&server.method()==HTTP_POST){server.send(409,"text/plain","Restart pending. Reconnect after startup.");return false;}if(server.method()==HTTP_POST&&server.header("X-Dragon-Request")!="1"){server.send(403,"text/plain","Open the Dragon Kingdom to make changes.");return false;}server.sendHeader("Cache-Control","no-store");return true;}
 void reply(int code,const String& text){server.send(code,"application/json",text);}
-bool openAP(){if(ap)return true;if(joinedSession){message="Power cycle to open setup Wi-Fi.";return false;}WiFi.mode(WIFI_AP_STA);if(!WiFi.softAP(deviceName.c_str(),password.c_str())){message="Could not start setup Wi-Fi. Restart your dragon.";return false;}ap=true;apActivity=millis();dns.start(53,"*",WiFi.softAPIP());return true;}
+bool openAP(){
+ if(ap)return true;
+ if(joinedSession){message="Power cycle to open setup Wi-Fi.";return false;}
+ // A fresh setup session needs only AP. connect() enables STA and waits for
+ // its start event when saved credentials or a phone request require it.
+ if(!WiFi.mode(WIFI_AP)||!WiFi.softAP(deviceName.c_str(),password.c_str(),6,false)){
+  message="Could not start setup Wi-Fi. Restart your dragon.";return false;
+ }
+ // softAP() waits for the AP start event in the pinned core. Apply the same
+ // radio policy used for home-network association once the radio is ready.
+ if(!WiFi.setTxPower(wifi_power_t(Config::WIFI_TX_QUARTER_DBM))){
+  WiFi.softAPdisconnect(true);
+  message="Could not apply setup Wi-Fi power limit. Restart your dragon.";return false;
+ }
+ ap=true;apActivity=millis();dns.start(53,"*",WiFi.softAPIP());return true;
+}
 void connect(const Credentials& credentials,bool retry=false){
  reconnecting=retry;
  if(joinedSession&&!retry){message="Power cycle to try home Wi-Fi again.";return;}
@@ -84,7 +100,15 @@ bool serialControl(char* line){
   Serial.printf("network_status connected=%u configured=%u access_point=%u ip=%s hostname=%s.local status=%u disconnect_reason=%u rssi=%d joining=%u join_saved=%u tx_quarter_dbm=%d sta_started=%u\n",
    WiFi.status()==WL_CONNECTED,configured,ap,WiFi.localIP().toString().c_str(),deviceName.c_str(),
    unsigned(WiFi.status()),unsigned(lastDisconnectReason),WiFi.RSSI(),connecting,lastJoinSaved,
-   int(WiFi.getTxPower()),WiFi.STA.started());return true;
+   int(WiFi.getTxPower()),WiFi.STA.started());
+  wifi_config_t config{};wifi_mode_t radioMode=WIFI_MODE_NULL;
+  esp_err_t configResult=esp_wifi_get_config(WIFI_IF_AP,&config);
+  esp_err_t modeResult=esp_wifi_get_mode(&radioMode);
+  Serial.printf("network_ap started=%u ip=%s config_result=%d mode_result=%d mode=%u channel=%u hidden=%u ssid_matches=%u clients=%u\n",
+   WiFi.AP.started(),WiFi.softAPIP().toString().c_str(),int(configResult),int(modeResult),unsigned(radioMode),
+   config.ap.channel,config.ap.ssid_hidden,
+   configResult==ESP_OK&&config.ap.ssid_len==deviceName.length()&&!memcmp(config.ap.ssid,deviceName.c_str(),deviceName.length()),
+   WiFi.softAPgetStationNum());return true;
  }
  if(action&&!strcmp(action,"scan")){
   if(firmwareOperationBusy()){Serial.println("network_scan busy=1");return true;}
@@ -122,6 +146,7 @@ bool serialControl(char* line){
 #include "OnlineWeb.h"
 #include "BackupWeb.h"
 bool firmwareOperationBusy(){return onlineBusy||transfer.active||rebootPending;}
+#include "LightWeb.h"
 void begin(bool requested){
  ready=store.begin("dragon-wifi",false);if(!ready){Serial.println("Wi-Fi storage unavailable; networking disabled");return;}
  char suffix[7];snprintf(suffix,sizeof(suffix),"%06lx",(unsigned long)DragonConnection::deviceSuffix(ESP.getEfuseMac()));deviceName=String("Dragon-Kingdom-")+suffix;
@@ -146,9 +171,10 @@ void begin(bool requested){
  server.on("/api/support",HTTP_GET,[]{
   if(!authorizeParent())return;
   const auto* running=esp_ota_get_running_partition();esp_ota_img_states_t state=ESP_OTA_IMG_UNDEFINED;if(running)esp_ota_get_state_partition(running,&state);
-  reply(200,String("{\"firmware\":")+quote(DragonOnline::CURRENT_TAG)+",\"board\":"+quote(boardName())+",\"uptimeMs\":"+String(millis())+",\"resetReason\":"+String(unsigned(esp_reset_reason()))+",\"otaState\":"+String(unsigned(state))+",\"validated\":"+(firmwareValidated?"true":"false")+",\"validationReason\":"+quote(bootValidation.reason)+",\"startupResult\":"+quote(startupResult)+",\"estimatedCeilingMa\":"+String(operatingTotal)+",\"calibrationPresent\":"+(voltageCalibrationPresent?"true":"false")+",\"connected\":"+(WiFi.status()==WL_CONNECTED?"true":"false")+",\"disconnectReason\":"+String(lastDisconnectReason)+",\"freeHeap\":"+String(ESP.getFreeHeap())+",\"minimumHeap\":"+String(ESP.getMinFreeHeap())+",\"largestHeapBlock\":"+String(ESP.getMaxAllocHeap())+",\"httpsError\":"+String(onlineTransport.lastResult())+",\"automaticLight\":"+(autoLight?"true":"false")+",\"ambientGainPermille\":"+String(ambientGainPermille)+",\"roomLightStep\":"+String(ambient.step)+",\"glowPercent\":"+String(brightness)+",\"httpsTransportError\":"+String(onlineTransport.lastTransportError())+",\"httpsTlsCode\":"+String(onlineTransport.lastTlsCode())+",\"httpsTlsFlags\":"+String(onlineTransport.lastTlsFlags())+",\"httpsSocketError\":"+String(onlineTransport.lastSocketError())+",\"httpsErrorEpoch\":"+String(onlineTransport.errorEpoch())+",\"httpsErrorFreeHeap\":"+String(onlineTransport.errorFreeHeap())+",\"httpsErrorLargestBlock\":"+String(onlineTransport.errorLargestBlock())+"}");
+  reply(200,String("{\"firmware\":")+quote(DragonOnline::CURRENT_TAG)+",\"board\":"+quote(boardName())+",\"uptimeMs\":"+String(millis())+",\"resetReason\":"+String(unsigned(esp_reset_reason()))+",\"otaState\":"+String(unsigned(state))+",\"validated\":"+(firmwareValidated?"true":"false")+",\"validationReason\":"+quote(bootValidation.reason)+",\"startupResult\":"+quote(startupResult)+",\"estimatedCeilingMa\":"+String(operatingTotal)+",\"calibrationPresent\":"+(voltageCalibrationPresent?"true":"false")+",\"connected\":"+(WiFi.status()==WL_CONNECTED?"true":"false")+",\"disconnectReason\":"+String(lastDisconnectReason)+",\"freeHeap\":"+String(ESP.getFreeHeap())+",\"minimumHeap\":"+String(ESP.getMinFreeHeap())+",\"largestHeapBlock\":"+String(ESP.getMaxAllocHeap())+",\"httpsError\":"+String(onlineTransport.lastResult())+",\"automaticLight\":"+(autoLight?"true":"false")+",\"ambientCurve\":"+quote(ambient.curve==1?"gentle":"bright")+",\"ambientGainPermille\":"+String(ambientGainPermille)+",\"roomLightStep\":"+String(ambient.step)+",\"glowPercent\":"+String(brightness)+",\"httpsTransportError\":"+String(onlineTransport.lastTransportError())+",\"httpsTlsCode\":"+String(onlineTransport.lastTlsCode())+",\"httpsTlsFlags\":"+String(onlineTransport.lastTlsFlags())+",\"httpsSocketError\":"+String(onlineTransport.lastSocketError())+",\"httpsErrorEpoch\":"+String(onlineTransport.errorEpoch())+",\"httpsErrorFreeHeap\":"+String(onlineTransport.errorFreeHeap())+",\"httpsErrorLargestBlock\":"+String(onlineTransport.errorLargestBlock())+"}");
  });
  registerParentRoutes();
+ registerLightRoutes();
  registerLibraryRoutes();
  registerAlarmRoutes();
  registerUpdateRoutes();

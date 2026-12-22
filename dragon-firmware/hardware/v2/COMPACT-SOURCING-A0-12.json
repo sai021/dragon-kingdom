@@ -1,0 +1,661 @@
+{
+  "scope": "A0-12 compact redesign sourcing proposals only; JLC assembly inventory distinct from LCSC retail and PCBWay allocation. Null means unknown; no reservation.",
+  "inventory": [
+    {
+      "checked_utc": "2026-10-29T13:07:08.2018896Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C37533416",
+      "componentCode": "C37533416",
+      "componentModelEn": "TPS56838RPAR",
+      "stockCount": 170,
+      "canPresaleNumber": 158,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:08.7451136Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C22428366",
+      "componentCode": "C22428366",
+      "componentModelEn": "TPS56837RPAR",
+      "stockCount": 1952,
+      "canPresaleNumber": 1909,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:09.2865053Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C3911435",
+      "componentCode": "C3911435",
+      "componentModelEn": "XAL7070-332MEC",
+      "stockCount": 468,
+      "canPresaleNumber": 461,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:09.8187817Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C5448588",
+      "componentCode": "C5448588",
+      "componentModelEn": "XAL7030-332MEC",
+      "stockCount": 677,
+      "canPresaleNumber": 672,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:10.3800181Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C3911470",
+      "componentCode": "C3911470",
+      "componentModelEn": "XAL7070-222MEC",
+      "stockCount": 359,
+      "canPresaleNumber": 353,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:10.8749531Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C19191686",
+      "componentCode": "C19191686",
+      "componentModelEn": "XAL7030-222MEC",
+      "stockCount": 718,
+      "canPresaleNumber": 714,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:11.4266224Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2045424",
+      "componentCode": "C2045424",
+      "componentModelEn": "SRP7050TA-2R2M",
+      "stockCount": 40,
+      "canPresaleNumber": 39,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:12.0029012Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C3188410",
+      "componentCode": "C3188410",
+      "componentModelEn": "LM61495QRPHRQ1",
+      "stockCount": 2485,
+      "canPresaleNumber": 2450,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:12.5106232Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C3188414",
+      "componentCode": "C3188414",
+      "componentModelEn": "LM61480QRPHRQ1",
+      "stockCount": 92,
+      "canPresaleNumber": 89,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:13.0851461Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C3188409",
+      "componentCode": "C3188409",
+      "componentModelEn": "LM61495Q5RPHRQ1",
+      "stockCount": 38,
+      "canPresaleNumber": 36,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:13.6256672Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C160315",
+      "componentCode": "C160315",
+      "componentModelEn": "B2P-VH(LF)(SN)",
+      "stockCount": 251959,
+      "canPresaleNumber": 213753,
+      "assemblyProcess": "THT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:14.1898632Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C495204",
+      "componentCode": "C495204",
+      "componentModelEn": "VHR-2N-R",
+      "stockCount": 10640,
+      "canPresaleNumber": 10640,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:14.8004823Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C160350",
+      "componentCode": "C160350",
+      "componentModelEn": "SVH-41T-P1.1",
+      "stockCount": 191935,
+      "canPresaleNumber": 191935,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:15.3065769Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C133065",
+      "componentCode": "C133065",
+      "componentModelEn": "SM06B-GHS-TB(LF)(SN)",
+      "stockCount": 25488,
+      "canPresaleNumber": 24969,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:15.8219843Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C265111",
+      "componentCode": "C265111",
+      "componentModelEn": "SM08B-GHS-TB(LF)(SN)",
+      "stockCount": 19284,
+      "canPresaleNumber": 18401,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:16.3523329Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C514175",
+      "componentCode": "C514175",
+      "componentModelEn": "SM03B-GHS-TB(LF)(SN)",
+      "stockCount": 43836,
+      "canPresaleNumber": 41868,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:16.8907702Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C22465348",
+      "componentCode": "C22465348",
+      "componentModelEn": "GHR-06V-S",
+      "stockCount": 21641,
+      "canPresaleNumber": 21641,
+      "assemblyProcess": "THT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:17.4149034Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C485357",
+      "componentCode": "C485357",
+      "componentModelEn": "GHR-08V-S",
+      "stockCount": 2917,
+      "canPresaleNumber": 2917,
+      "assemblyProcess": "THT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:18.0035319Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C160417",
+      "componentCode": "C160417",
+      "componentModelEn": "GHR-03V-S",
+      "stockCount": 6,
+      "canPresaleNumber": 6,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:18.8986416Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C189897",
+      "componentCode": "C189897",
+      "componentModelEn": "SSHL-002T-P0.2",
+      "stockCount": 526809,
+      "canPresaleNumber": 526806,
+      "assemblyProcess": "THT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:19.4925258Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C448581",
+      "componentCode": "C448581",
+      "componentModelEn": "VLS5045EX-4R7M-H",
+      "stockCount": 1071,
+      "canPresaleNumber": 1067,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:20.0294599Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C48496",
+      "componentCode": "C48496",
+      "componentModelEn": "SWPA5040S4R7MT",
+      "stockCount": 5775,
+      "canPresaleNumber": 5653,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:20.6153033Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C7432409",
+      "componentCode": "C7432409",
+      "componentModelEn": "XAL5030-472MEC",
+      "stockCount": 13,
+      "canPresaleNumber": 0,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:21.1613463Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C434823",
+      "componentCode": "C434823",
+      "componentModelEn": "SPM5030T-4R7M",
+      "stockCount": 2,
+      "canPresaleNumber": 0,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:21.6481957Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C3911503",
+      "componentCode": "C3911503",
+      "componentModelEn": "XGL5030-472MEC",
+      "stockCount": 0,
+      "canPresaleNumber": 0,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:22.1345998Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C23000",
+      "componentCode": "C23000",
+      "componentModelEn": "0603WAF3012T5E",
+      "stockCount": 72091,
+      "canPresaleNumber": 66630,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:22.6856182Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C37298",
+      "componentCode": "C37298",
+      "componentModelEn": "CL10C151JB8NNNC",
+      "stockCount": 4458,
+      "canPresaleNumber": 2187,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:23.211671Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C23098",
+      "componentCode": "C23098",
+      "componentModelEn": "0603WAF6982T5E",
+      "stockCount": 9813,
+      "canPresaleNumber": 9675,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:23.778689Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C137689",
+      "componentCode": "C137689",
+      "componentModelEn": "RC0603FR-0769K8L",
+      "stockCount": 8186,
+      "canPresaleNumber": 8128,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:24.3501572Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C95204",
+      "componentCode": "C95204",
+      "componentModelEn": "RT0603BRD0710KL",
+      "stockCount": 1851242,
+      "canPresaleNumber": 1137780,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:24.8842505Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C138687",
+      "componentCode": "C138687",
+      "componentModelEn": "CL32B106KBJNNNE",
+      "stockCount": 108536,
+      "canPresaleNumber": 60938,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:25.4590251Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C14663",
+      "componentCode": "C14663",
+      "componentModelEn": "CC0603KRX7R9BB104",
+      "stockCount": 38758322,
+      "canPresaleNumber": 20825434,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "base"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:25.9873905Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C1622",
+      "componentCode": "C1622",
+      "componentModelEn": "CL10B473KB8NNNC",
+      "stockCount": 948385,
+      "canPresaleNumber": 715376,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "base"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:26.516815Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C5219030",
+      "componentCode": "C5219030",
+      "componentModelEn": "TPS259814LRPWR",
+      "stockCount": 167,
+      "canPresaleNumber": 152,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:27.0439739Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C3662793",
+      "componentCode": "C3662793",
+      "componentModelEn": "TPS259470LRPWR",
+      "stockCount": 121,
+      "canPresaleNumber": 10,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:27.5711713Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C3662799",
+      "componentCode": "C3662799",
+      "componentModelEn": "TPS259470ARPWR",
+      "stockCount": 2702,
+      "canPresaleNumber": 2493,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:28.1183828Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2649846",
+      "componentCode": "C2649846",
+      "componentModelEn": "TVS1800DRVR",
+      "stockCount": 3416,
+      "canPresaleNumber": 2688,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:28.6862087Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C22421991",
+      "componentCode": "C22421991",
+      "componentModelEn": "TPS259480AYWPR",
+      "stockCount": 377,
+      "canPresaleNumber": 358,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:07:29.229175Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C2673275",
+      "componentCode": "C2673275",
+      "componentModelEn": "TMUX1511RSVR",
+      "stockCount": 3075,
+      "canPresaleNumber": 2845,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:13:07.8997385Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C861521",
+      "componentCode": "C861521",
+      "componentModelEn": "RT0603BRD0768K1L",
+      "stockCount": 5747,
+      "canPresaleNumber": 5630,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:13:08.8953463Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C861204",
+      "componentCode": "C861204",
+      "componentModelEn": "RT0603BRD071K69L",
+      "stockCount": 10188,
+      "canPresaleNumber": 9595,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:13:09.4494646Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C706249",
+      "componentCode": "C706249",
+      "componentModelEn": "RT0805BRD0769K8L",
+      "stockCount": 5,
+      "canPresaleNumber": 5,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    },
+    {
+      "checked_utc": "2026-10-29T13:13:09.9718587Z",
+      "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=C706289",
+      "componentCode": "C706289",
+      "componentModelEn": "RT0805BRE0769K8L",
+      "stockCount": 4164,
+      "canPresaleNumber": 4086,
+      "assemblyProcess": "SMT",
+      "componentLibraryType": "expand"
+    }
+  ],
+  "proposal_selections": {
+    "led_buck": {
+      "mpn": "TPS56838RPAR",
+      "lcsc": "C37533416",
+      "manufacturer": "Texas Instruments",
+      "primary": "https://www.ti.com/lit/ds/symlink/tps56838.pdf",
+      "status": "candidate; circuit agent selects 500kHz FCCM"
+    },
+    "led_inductor": {
+      "mpn": "XAL7070-332MEC",
+      "lcsc": "C3911435",
+      "manufacturer": "Coilcraft",
+      "primary": "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal7070/",
+      "inductance_uH": 3.3,
+      "body_mm": [
+        7.5,
+        7.2,
+        7.0
+      ],
+      "dcr_max_mohm": 9.42,
+      "isat_A_30pct_typ": 19.4,
+      "irms_A_20C_reference": 11.5,
+      "irms_A_40C_reference": 15.1
+    },
+    "led_inductor_short_alternate": {
+      "mpn": "XAL7030-332MEC",
+      "lcsc": "C5448588",
+      "manufacturer": "Coilcraft",
+      "primary": "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal7030/",
+      "body_mm": [
+        7.5,
+        7.5,
+        3.1
+      ],
+      "dcr_max_mohm": 21.5,
+      "isat_A_30pct_typ": 12.3,
+      "irms_A_20C_reference": 8.0,
+      "irms_A_40C_reference": 10.0
+    },
+    "power_header": {
+      "mpn": "B2P-VH(LF)(SN)",
+      "lcsc": "C160315",
+      "manufacturer": "JST",
+      "primary": "https://www.jst-mfg.com/product/pdf/eng/eVH.pdf",
+      "source_footprint": "Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical",
+      "courtyard_mm": [
+        8.91,
+        9.55
+      ],
+      "current_condition": "10A with AWG16, standard header; one supply and one return pin, no parallel-pin rating assumption",
+      "mate": "VHR-2N-R",
+      "mate_lcsc": "C495204",
+      "contact": "SVH-41T-P1.1",
+      "contact_lcsc": "C160350",
+      "harness": "Factory terminated AWG16 trunk; split to two matrix feeds off-board; panel-end connectors remain subject to physical evidence"
+    },
+    "mic_header": {
+      "mpn": "SM06B-GHS-TB(LF)(SN)",
+      "lcsc": "C133065",
+      "manufacturer": "JST",
+      "source_footprint": "Connector_JST:JST_GH_SM06B-GHS-TB_1x06-1MP_P1.25mm_Horizontal",
+      "courtyard_mm": [
+        12.01,
+        6.45
+      ],
+      "mate": "GHR-06V-S",
+      "mate_lcsc": "C22465348"
+    },
+    "nfc_header": {
+      "mpn": "SM08B-GHS-TB(LF)(SN)",
+      "lcsc": "C265111",
+      "manufacturer": "JST",
+      "source_footprint": "Connector_JST:JST_GH_SM08B-GHS-TB_1x08-1MP_P1.25mm_Horizontal",
+      "courtyard_mm": [
+        14.51,
+        6.45
+      ],
+      "mate": "GHR-08V-S",
+      "mate_lcsc": "C485357"
+    },
+    "touch_header": {
+      "mpn": "SM03B-GHS-TB(LF)(SN)",
+      "lcsc": "C514175",
+      "manufacturer": "JST",
+      "source_footprint": "Connector_JST:JST_GH_SM03B-GHS-TB_1x03-1MP_P1.25mm_Horizontal",
+      "courtyard_mm": [
+        8.25,
+        6.45
+      ],
+      "mate": "GHR-03V-S",
+      "mate_lcsc": "C160417",
+      "procurement_note": "JLC six available insufficient; DigiKey direct exact part page fresh 10232 stock; external PCBWay/harness procurement quote"
+    },
+    "GH_contact": {
+      "mpn": "SSHL-002T-P0.2",
+      "lcsc": "C189897",
+      "manufacturer": "JST",
+      "primary": "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf",
+      "wire": "AWG26 for full1A rating, insulation OD0.76..1.0mm; do not substitute SSHL003",
+      "quantity_per_board_board_ends": 17,
+      "harness": "Factory crimp and insert; preserve module end pin mapping; no generic ready-made cable polarity assumption"
+    },
+    "logic_inductor_candidate": {
+      "mpn": "VLS5045EX-4R7M-H",
+      "lcsc": "C448581",
+      "manufacturer": "TDK",
+      "primary": "https://product.tdk.com/en/search/inductor/inductor/smd/info?part_no=VLS5045EX-4R7M-H",
+      "inductance_uH": 4.7,
+      "body_mm": [
+        5.3,
+        5.0,
+        4.5
+      ],
+      "dcr_max_mohm": 46.8,
+      "isat_A_30pct_reference": 4.4,
+      "irms_A_40C_reference": 3.2,
+      "status": "candidate: confirm hot/cold bias and AP63203 fault overshoot; AP63203 is2A not3A"
+    },
+    "mode_resistor": {
+      "mpn": "0603WAF3012T5E",
+      "lcsc": "C23000",
+      "manufacturer": "UNI-ROYAL",
+      "value": "30.1k1%0603"
+    },
+    "feedback_top": {
+      "mpn": "0603WAF6982T5E",
+      "lcsc": "C23098",
+      "manufacturer": "UNI-ROYAL",
+      "value": "69.8k1%0603",
+      "status": "SUPERSEDED initial 1% proposal: use circuit-reviewed precision option below"
+    },
+    "feedback_bottom_reuse": {
+      "mpn": "RT0603BRD0710KL",
+      "lcsc": "C95204",
+      "manufacturer": "Yageo",
+      "value": "10k0.1%25ppm0603",
+      "status": "identity mustmatchAPI snapshot"
+    },
+    "feedforward_capacitor": {
+      "mpn": "CL10C151JB8NNNC",
+      "lcsc": "C37298",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "value": "150p50VC0G5%0603"
+    },
+    "input_efuse_alternate": {
+      "mpn": "TPS259470ARPWR",
+      "lcsc": "C3662799",
+      "manufacturer": "Texas Instruments",
+      "primary": "https://www.ti.com/lit/ds/symlink/tps25947.pdf",
+      "status": "automatic retry variant; protection agent mustapprovebehavior; LRPWRonly10available"
+    },
+    "output_efuse_candidate": {
+      "mpn": "TPS259480AYWPR",
+      "lcsc": "C22421991",
+      "manufacturer": "Texas Instruments",
+      "primary": "https://www.ti.com/lit/ds/symlink/tps25948.pdf",
+      "status": "WCSP process acceptance required, SMTAPI aloneisnotfactoryapproval"
+    },
+    "input_tvs_candidate": {
+      "mpn": "TVS1800DRVR",
+      "lcsc": "C2649846",
+      "manufacturer": "Texas Instruments",
+      "primary": "https://www.ti.com/lit/ds/symlink/tvs1800.pdf",
+      "status": "protection agent verifies waveformcoordination"
+    },
+    "ADC_switch_candidate": {
+      "mpn": "TMUX1511RSVR",
+      "lcsc": "C2673275",
+      "manufacturer": "Texas Instruments",
+      "primary": "https://www.ti.com/lit/ds/symlink/tmux1511.pdf",
+      "status": "protection agent reviews pinmapandpoweroff guarantees"
+    },
+    "feedback_top_precision_preferred": {
+      "manufacturer": "Yageo",
+      "mpn": "RT0603BRD0768K1L",
+      "lcsc": "C861521",
+      "value": "68.1k0.1%25ppm0603",
+      "nominal_output_V_with_10k_bottom_and_0p6_ref": 4.686,
+      "primary": "https://yageogroup.com/content/datasheet/asset/file/PYU-RT_1-TO-0-01_ROHS_L",
+      "status": "buck reviewer prefers lower target for OVP headroom; root owns integration"
+    },
+    "feedback_top_precision_series_alternate": {
+      "manufacturer": "Yageo",
+      "mpns": [
+        "RT0603BRD0768K1L",
+        "RT0603BRD071K69L"
+      ],
+      "lcsc": [
+        "C861521",
+        "C861204"
+      ],
+      "value": "68.1k+1.69kseries=69.79k0.1%25ppm0603each",
+      "nominal_output_V_with_10k_bottom_and_0p6_ref": 4.7874,
+      "primary": "https://yageogroup.com/content/datasheet/asset/file/PYU-RT_1-TO-0-01_ROHS_L",
+      "status": "preserves higher voltage; does not provide lower-target OVP headroom; no statistical tolerance reduction"
+    },
+    "feedback_top_precision_0805_alternate": {
+      "manufacturer": "Yageo",
+      "mpn": "RT0805BRE0769K8L",
+      "lcsc": "C706289",
+      "value": "69.8k0.1%50ppm0805",
+      "status": "stocked but 50ppm TCR and larger land must be modeled explicitly"
+    }
+  },
+  "not_selected": [
+    {
+      "mpn": "ESDA17P20-1F2",
+      "reason": "ST primary obsolete/out of production; stand-off15V not17V",
+      "primary": "https://www.st.com/en/protections-and-emi-filters/esda17p20-1f2.html"
+    },
+    {
+      "mpn": "LM61495Q5RPHRQ1",
+      "lcsc": "C3188409",
+      "reason": "insufficient110JLCavailable; adjustableLM61495QRPHRQ1C3188410stockedalternativewithdifferentfootprint/control"
+    },
+    {
+      "mpn": "SWPA5040S4R7MT",
+      "lcsc": "C48496",
+      "reason": "3.5AsatnominalnotautomaticallyfaultsafeagainstAP63203LSvalleymax3.9A+overshoot"
+    },
+    {
+      "mpn": "XAL5030-472MEC",
+      "lcsc": "C7432409",
+      "reason": "strongcompactlogiccandidatebutcurrentJLCavailable0"
+    }
+  ]
+}

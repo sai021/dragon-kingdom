@@ -1,0 +1,15 @@
+﻿Controller connector,Controller pin,Net,Module destination,Status
+J6,1,+3V3,VDD,DRAFT - mating parts and physical sample pending
+J6,2,GND,GND,DRAFT - mating parts and physical sample pending
+J6,3,MIC_BCLK,SCK,DRAFT - mating parts and physical sample pending
+J6,4,MIC_WS,WS,DRAFT - mating parts and physical sample pending
+J6,5,MIC_SD,SD,DRAFT - mating parts and physical sample pending
+J6,6,MIC_LR,L/R,DRAFT - mating parts and physical sample pending
+J7,1,+3V3,J2.5 VCC,DRAFT - mating parts and physical sample pending
+J7,2,GND,J2.6 GND,DRAFT - mating parts and physical sample pending
+J7,3,NFC_SCK,J2.1 SCK,DRAFT - mating parts and physical sample pending
+J7,4,NFC_MOSI,J2.3 MOSI,DRAFT - mating parts and physical sample pending
+J7,5,NFC_MISO,J2.2 MISO,DRAFT - mating parts and physical sample pending
+J7,6,NFC_CS_N,J2.4 SS,DRAFT - mating parts and physical sample pending
+J7,7,NFC_IRQ_N,J2.7 IRQ,DRAFT - mating parts and physical sample pending
+J7,8,NFC_RESET_N,J1.1 RSTPD_N,DRAFT - mating parts and physical sample pending

@@ -15,6 +15,12 @@ setup-card and rear-label PDFs in output/setup/ are published in Git.
 Supplied character/artwork
 assets and CAD library notices do not have a blanket project licence.
 
+Dragon V2 Super Simple uses the `dragonV2ss` development branch. Its hardware
+entry point is dragon-firmware/hardware/dragonV2ss/README.md; existing CAD
+remains under DragonV1SuperSimple/ to preserve native references and scripts.
+The baseplate/backplate and related 3D prints still need a carrier-specific
+revision and physical fit test. Preserve supplied Fusion/STL originals.
+
 Edit presets/dragons.json and web sources rather than generated firmware headers.
 Keep network-event locking, the protected All profile and saved-data migration
 behaviour intact when changing firmware. Record physical evidence separately

@@ -1,0 +1,22 @@
+[
+  {
+    "file": "manufacturing\\order-50-reviewed-2026-11-14\\gerbers\\DragonV1SuperSimple-F_Cu.gtl",
+    "sha256": "ff342eab7511e4f7379a029dfe9ff28611e94d82d7c5a7f7b6d356e0d389afc5",
+    "parsed_objects": 305,
+    "parsed_primitives": 825,
+    "intersection_empty": true,
+    "intersection_area_mm2": 0.0,
+    "minimum_copper_gap_mm": 0.03142135623730334,
+    "passes_1um_conservative_contact_check": true
+  },
+  {
+    "file": "manufacturing\\order-50-reviewed-2026-11-14\\gerbers\\DragonV1SuperSimple-B_Cu.gbl",
+    "sha256": "593766ef153aa8f989c9c270fd0b04386a6e71547493d3a18b60a0efe56e031b",
+    "parsed_objects": 122,
+    "parsed_primitives": 162,
+    "intersection_empty": true,
+    "intersection_area_mm2": 0.0,
+    "minimum_copper_gap_mm": 0.0031370849898418973,
+    "passes_1um_conservative_contact_check": true
+  }
+]

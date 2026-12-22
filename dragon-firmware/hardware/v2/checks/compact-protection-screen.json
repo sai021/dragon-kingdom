@@ -1,0 +1,64 @@
+{
+  "scope": "proposal topology/static corners/lossless fault sensitivity; not complete cutoff or physical validation",
+  "components": 37,
+  "all_exact_identities": true,
+  "output_OV_nominal_V": 5.24988,
+  "output_OV_initial_corners_including_assumed100nA_leak_V": [
+    5.150467837262738,
+    5.393420815915915
+  ],
+  "output_OV_100C_independent_TCR_corners_V": [
+    5.130162479172895,
+    5.414779957701957
+  ],
+  "normal_plus_assumed250mV_step_V": 5.12,
+  "input_OV_nominal_V": 17.639999999999997,
+  "input_UV_nominal_V": 3.9839999999999995,
+  "output_ILM_effective_ohm": 600.7016021120394,
+  "output_ADC_nominal_V_per_A": 0.07263028461900113,
+  "input_ILM_effective_ohm": 1040.0720396217919,
+  "input_ADC_nominal_V_per_A": 0.17208464655560557,
+  "output_limit_nominal_loaded_A": 8.0472567128236,
+  "input_limit_nominal_loaded_A": 3.2055471861471867,
+  "output_limit_uncharged_filter_sensitivity_A": 8.486711258278145,
+  "input_limit_uncharged_filter_sensitivity_A": 3.508638095238095,
+  "voltage_on_ratio": 17.5,
+  "voltage_off_ratio": 16,
+  "nominal_LED_voltage_ADC_V": 0.2735657142857143,
+  "max30V_off_ADC_source_1percent_divider_V": 1.91046658259773,
+  "static_poweroff_ADC_residual_max_V": 0.20199999999999999,
+  "mux_supervised_enable": true,
+  "large_filters_on_mux_source_side": true,
+  "remove_C12_required": true,
+  "ordinary_brownout_only": "TLV80350usmax given10percentoverdrive/10pFload; no abrupt-short guarantee",
+  "output_OV_recovery": "automatic; not a hardware fault latch",
+  "F2": "omitted, no UL replacement claim",
+  "fault_sensitivity": [
+    {
+      "C_assumed_F": 3e-05,
+      "initial_net_cap_current_A": 0,
+      "time5_25_to5_5_us": 0.6318945785347084,
+      "raw_V_after_typ1us": 5.669537235924951
+    },
+    {
+      "C_assumed_F": 3e-05,
+      "initial_net_cap_current_A": 7,
+      "time5_25_to5_5_us": 0.5437129360405609,
+      "raw_V_after_typ1us": 5.739361228119727
+    },
+    {
+      "C_assumed_F": 5.68e-05,
+      "initial_net_cap_current_A": 0,
+      "time5_25_to5_5_us": 0.8694771431933951,
+      "raw_V_after_typ1us": 5.542022473820577
+    },
+    {
+      "C_assumed_F": 5.68e-05,
+      "initial_net_cap_current_A": 7,
+      "time5_25_to5_5_us": 0.798584714597847,
+      "raw_V_after_typ1us": 5.569981258518198
+    }
+  ],
+  "guaranteed_max_LED_fault_voltage_V": null,
+  "hardware_tests_performed": false
+}

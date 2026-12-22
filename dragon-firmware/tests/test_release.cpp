@@ -63,6 +63,8 @@ bool rebootPending=false,connecting=false,joinAfterReply=false,onlineBusy=false,
 #include "../DragonPrototype/UpdateWeb.h"
 #include "../DragonPrototype/OnlineWeb.h"
 #include "../DragonPrototype/BackupWeb.h"
+bool firmwareOperationBusy(){return onlineBusy||transfer.active||rebootPending;}
+#include "../DragonPrototype/LightWeb.h"
 }
 int main(){
  using namespace ParentTest;
@@ -85,7 +87,7 @@ int main(){
  DragonRotation::State rotation;rotation.settings.enabled=1;rotation.settings.seconds=10;rotation.restart(0);assert(!rotation.due(9999,false));assert(rotation.due(10000,false));assert(!rotation.due(20000,true));assert(!rotation.due(30000,true));assert(!rotation.due(30001,false));assert(rotation.due(40001,false));rotation.restart(45000);assert(!rotation.due(50000,false));
  DragonBackup::Snapshot backup{};DragonLibrary::Library defaults;backup.library=defaults.data;backup.library.checksum=DragonLibrary::checksum(backup.library);backup.check=DragonBackup::checksum(backup);assert(DragonBackup::valid(backup));backup.library.profiles[0].used=0;backup.library.checksum=DragonLibrary::checksum(backup.library);backup.check=DragonBackup::checksum(backup);assert(!DragonBackup::valid(backup));
  // Exercise the real device update and backup handlers with deterministic flash/crypto adapters.
- firmwareValidated=true;registerUpdateRoutes();registerBackupRoutes();
+ firmwareValidated=true;registerUpdateRoutes();registerBackupRoutes();registerLightRoutes();
  std::map<std::string,String> manifest={{"format","2"},{"tag","v99.0.0"},{"capabilities","1"},{"schema","1"},{"board","s3"},{"size","512"},{"sha256",String(std::string(64,'0'))},{"signature",String(std::string(512,'0'))}};
  server.headers["X-Dragon-Parent"]="";server.call("/api/update/start",HTTP_POST,manifest);assert(server.code==401&&erases==0);
  randomHex(parentSession.token);parentSession.issued=millis();server.headers["X-Dragon-Parent"]=parentSession.token;
@@ -112,10 +114,21 @@ int main(){
  for(const char* route:{"/api/backup","/api/restore","/api/reset","/api/update/chunk","/api/update/finish","/api/update/abort"}){server.headers["X-Dragon-Parent"]="";server.call(route,!strcmp(route,"/api/backup")?HTTP_GET:HTTP_POST);assert(server.code==401);}
  server.headers["X-Dragon-Parent"]=parentSession.token;
  library.begin();loadLightSettings();loadAlarmSettings();loadRotation();
+ server.headers["X-Dragon-Parent"]="";server.call("/api/light",HTTP_GET);assert(server.code==401);
+ server.call("/api/light",HTTP_POST,{{"curve","gentle"}});assert(server.code==401);
+ server.headers["X-Dragon-Parent"]=parentSession.token;
+ server.call("/api/light",HTTP_GET);assert(server.code==200&&server.response=="{\"curve\":\"gentle\"}");
+ server.call("/api/light",HTTP_POST,{{"curve","gentle"}});assert(server.code==200&&ambient.curve==1);
+ server.call("/api/light",HTTP_POST,{{"curve","bad"}});assert(server.code==400&&ambient.curve==1);
+ failStore=true;server.call("/api/light",HTTP_POST,{{"curve","bright"}});assert(server.code==500&&ambient.curve==1);failStore=false;
+ onlineBusy=true;server.call("/api/light",HTTP_POST,{{"curve","bright"}});assert(server.code==409&&ambient.curve==1);onlineBusy=false;
+ server.headers["X-Dragon-Request"]="";server.call("/api/light",HTTP_POST,{{"curve","bright"}});assert(server.code==403&&ambient.curve==1);server.headers["X-Dragon-Request"]="1";
  auto original=library.data;auto snapshot=makeBackup();assert(DragonBackup::valid(snapshot));
+ assert(snapshot.ambientCurve==1);
+ auto invalidCurve=snapshot;invalidCurve.ambientCurve=2;invalidCurve.check=DragonBackup::checksum(invalidCurve);assert(!DragonBackup::valid(invalidCurve));
  snapshot.library.profiles[1].used=1;strcpy(snapshot.library.profiles[1].name,"Restored");snapshot.library.checksum=DragonLibrary::checksum(snapshot.library);snapshot.check=DragonBackup::checksum(snapshot);
  assert(queueRestore(snapshot));failStore=true;assert(!recoverRestore());assert(restoreStore.isKey("pending"));assert(!memcmp(&original,&library.data,sizeof(original)));
- failStore=false;assert(recoverRestore());assert(!restoreStore.isKey("pending"));assert(!strcmp(library.data.profiles[1].name,"Restored"));
+ failStore=false;ambient.curve=0;assert(recoverRestore());assert(ambient.curve==1);assert(!restoreStore.isKey("pending"));assert(!strcmp(library.data.profiles[1].name,"Restored"));
  // Interrupt each durable record write and retry the original transaction.
  auto calibration=std::vector<unsigned char>{1,2,3,4};otherPreferences["dragon-vcal/unit"]=calibration;
  for(unsigned stage=1;stage<=4;stage++){

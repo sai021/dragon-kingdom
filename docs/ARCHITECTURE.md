@@ -111,9 +111,11 @@ from the LED budget. Every animation uses channel/current limiting before
 ambient and touch percentages. This allowance needs measurement on the actual
 supply; voltage plus a model is not an actual-current measurement.
 
-Supply ADC sampling stops after startup. Current-run statistics and session
-ceiling are RAM-only. Successful boots keep earlier failure history. The
-hardware and startup guide contain the precise criteria and limitations.
+Supply ADC sampling stops after startup on both board variants. A new power
+cycle repeats the sweep for the connected supply. Invalid divider or
+overvoltage readings during startup inhibit LEDs. Current-run statistics and
+session ceiling are RAM-only. Successful boots keep earlier failure history.
+See the startup guide for the criteria and limitations.
 
 
 ## Reliability changes — 19 October 2026

@@ -1,0 +1,18 @@
+{
+  "policy": "All fitted purchased parts must be easily available from LCSC",
+  "stock_evidence": "A0-12 reviewed public evidence; JLC warehouse/available snapshots are not retail stock or PCBWay allocation.",
+  "counts": {
+    "exact_identity_confirmed_JLC_snapshot": 116,
+    "not_fitted": 1,
+    "pcb_feature": 10
+  },
+  "sourcing_gate_passed": false,
+  "assembly_availability_verified": false,
+  "quantified_stock_rows": 25,
+  "lifecycle_verified": false,
+  "fresh_JLC_snapshot": "checks\\assembly-inventory-2026-11-05.json",
+  "fresh_JLC_below_allowance": [
+    "C780769"
+  ],
+  "reason": "Exact identities are selected; retail availability, lifecycle review, factory allocation and assembly quotation remain unverified. JLC snapshots are separate from LCSC retail and PCBWay sourcing."
+}

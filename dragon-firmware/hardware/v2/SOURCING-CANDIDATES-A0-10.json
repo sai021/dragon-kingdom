@@ -1,0 +1,600 @@
+{
+  "checked_date": "2026-10-28",
+  "scope": "Integration candidates researched independently; not purchasing approval. Public/indexed stock not allocated. Preserve lifecycle and assembly unknown where not independently checked.",
+  "reference_selections": {
+    "C2": {
+      "mpn": "CL21B104KBFNNNE",
+      "expected_value": "100n 50V",
+      "expected_footprint": "Capacitor_SMD:C_0805_2012Metric"
+    },
+    "C3": {
+      "mpn": "CL21B105KBFNNNE",
+      "expected_value": "1u 50V X7R",
+      "expected_footprint": "Capacitor_SMD:C_0805_2012Metric"
+    },
+    "C4": {
+      "mpn": "CL21B105KBFNNNE",
+      "expected_value": "1u 50V",
+      "expected_footprint": "Capacitor_SMD:C_0805_2012Metric"
+    },
+    "C5": {
+      "mpn": "CL10B105KA8NNNC",
+      "expected_value": "1u 10V",
+      "expected_footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "C6": {
+      "mpn": "CL10B105KA8NNNC",
+      "expected_value": "1u 10V",
+      "expected_footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "C12": {
+      "mpn": "CL10B105KA8NNNC",
+      "expected_value": "1u",
+      "expected_footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "C48": {
+      "mpn": "CL10B105KA8NNNC",
+      "expected_value": "1u 10V",
+      "expected_footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "C49": {
+      "mpn": "CL10B105KA8NNNC",
+      "expected_value": "1u 10V",
+      "expected_footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "C9": {
+      "mpn": "CL32B106KBJNNNE",
+      "expected_value": "10u 50V",
+      "expected_footprint": "Capacitor_SMD:C_1210_3225Metric"
+    },
+    "C21": {
+      "mpn": "CL10B103KB8NNNC",
+      "expected_value": "10n 50V",
+      "expected_footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "C47": {
+      "mpn": "CL10B103KB8NNNC",
+      "expected_value": "10n",
+      "expected_footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "C24": {
+      "mpn": "GRM188R61C225KE15D",
+      "expected_value": "2.2u 16V",
+      "expected_footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "C25": {
+      "mpn": "GRM1885C1H8R2BA01D",
+      "expected_value": "8.2p 50V C0G",
+      "expected_footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "C26": {
+      "mpn": "CL10B473KB8NNNC",
+      "expected_value": "47n",
+      "expected_footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "C28": {
+      "mpn": "GRM1885C1H151JA01D",
+      "expected_value": "150p",
+      "expected_footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "C29": {
+      "mpn": "CGA3E2C0G1H272JT0Y0N",
+      "expected_value": "2.7n",
+      "expected_footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "R4": {
+      "mpn": "RC2010FK-071KL",
+      "expected_value": "1k 0.5W",
+      "expected_footprint": "Resistor_SMD:R_2010_5025Metric"
+    },
+    "R55": {
+      "mpn": "RC2010FK-071KL",
+      "expected_value": "1k 0.5W",
+      "expected_footprint": "Resistor_SMD:R_2010_5025Metric"
+    },
+    "D2": {
+      "mpn": "BZT52C12-7-F",
+      "expected_value": "12V zener",
+      "expected_footprint": "Diode_SMD:D_SOD-123"
+    },
+    "D4": {
+      "mpn": "BAT54WS-7-F",
+      "expected_value": "BAT54WS",
+      "expected_footprint": "Diode_SMD:D_SOD-323"
+    },
+    "D5": {
+      "mpn": "BZT52C5V1-7-F",
+      "expected_value": "5.1V zener",
+      "expected_footprint": "Diode_SMD:D_SOD-123"
+    },
+    "Q5": {
+      "mpn": "2N7002,215",
+      "expected_value": "2N7002",
+      "expected_footprint": "Package_TO_SOT_SMD:SOT-23"
+    },
+    "Q6": {
+      "mpn": "2N7002,215",
+      "expected_value": "2N7002",
+      "expected_footprint": "Package_TO_SOT_SMD:SOT-23"
+    },
+    "J3": {
+      "mpn": "39281043",
+      "expected_value": "MATRIX POWER",
+      "expected_footprint": "Connector_Molex:Molex_Mini-Fit_Jr_5566-04A2_2x02_P4.20mm_Vertical"
+    },
+    "J4": {
+      "mpn": "39281043",
+      "expected_value": "MATRIX POWER",
+      "expected_footprint": "Connector_Molex:Molex_Mini-Fit_Jr_5566-04A2_2x02_P4.20mm_Vertical"
+    },
+    "J5": {
+      "mpn": "S2B-PH-K-S(LF)(SN)",
+      "expected_value": "MATRIX DATA",
+      "expected_footprint": "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
+    },
+    "J6": {
+      "mpn": "S6B-PH-K-S(LF)(SN)",
+      "expected_value": "INMP441",
+      "expected_footprint": "Connector_JST:JST_PH_S6B-PH-K_1x06_P2.00mm_Horizontal"
+    },
+    "J7": {
+      "mpn": "S8B-PH-K-S(LF)(SN)",
+      "expected_value": "PN532 SPI",
+      "expected_footprint": "Connector_JST:JST_PH_S8B-PH-K_1x08_P2.00mm_Horizontal"
+    },
+    "TH1": {
+      "mpn": "CMFA 103F3950",
+      "expected_value": "10k B3950",
+      "expected_footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "R20": {
+      "mpn": "RMC06032.21%N",
+      "expected_value": "2.2R",
+      "expected_footprint": "Resistor_SMD:R_0603_1608Metric"
+    }
+  },
+  "parts": {
+    "CL21B104KBFNNNE": {
+      "lcsc": "C136621",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "status": "listing_found",
+      "stock_reported": null,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C136621.html",
+      "primary_source": "https://atta.szlcsc.com/upload/public/pdf/source/20230905/8EE8CE2B5B4A93CC6C2F28E795D9FE16.pdf",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "100nF 50V10%X7R0805",
+      "note": "Fits existing0805. Input slew compensation unchanged nominal; bias and timing review still required."
+    },
+    "CL21B105KBFNNNE": {
+      "lcsc": "C28323",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "status": "stock_reported",
+      "stock_reported": 1313460,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C28323.html",
+      "primary_source": "https://datasheet.lcsc.com/datasheet/pdf/e6f167828c2f320d3e9140106dd46bab.pdf?productCode=C16195091",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "1uF50V10%X7R0805",
+      "note": "Primary sheet is exact E suffix even though C16195091 listing is F suffix; use C28323 E part. Indexed qty last-month evidence. Effective capacitance under20V still requires review."
+    },
+    "CL10B105KA8NNNC": {
+      "lcsc": "C29936",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "status": "stock_reported",
+      "stock_reported": 1177750,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C29936.html",
+      "primary_source": "https://product.samsungsem.com/mlcc/CL10B105KA8NNN.do",
+      "lifecycle": "Mass Production manufacturer page checked",
+      "assembly_availability": "unverified",
+      "specification": "1uF25V10%X7R0603",
+      "note": "Same package, higher rating. Old indexed quantity (>1 year), not current allocated stock. STUSB4500 regulator capacitance range/bias still needs check."
+    },
+    "CL32B106KBJNNNE": {
+      "lcsc": "C138687",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "status": "stock_reported",
+      "stock_reported": 331987,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C138687.html",
+      "primary_source": "https://product.samsungsem.com/mlcc/CL32B106KBJNNN.do",
+      "lifecycle": "Mass Production manufacturer page checked",
+      "assembly_availability": "unverified",
+      "specification": "10uF50V10%X7R1210",
+      "note": "Old indexed qty. Verify effective capacitance at21V and AP63203 input ripple."
+    },
+    "CL10B103KB8NNNC": {
+      "lcsc": "C1589",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "status": "stock_reported",
+      "stock_reported": 5209750,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C1589.html",
+      "primary_source": "https://product.samsungsem.com/mlcc/CL10B103KB8NNN.do",
+      "lifecycle": "Mass Production manufacturer page checked",
+      "assembly_availability": "unverified",
+      "specification": "10nF50V10%X7R0603",
+      "note": "Old indexed qty. Nominal values unchanged; eFuse ramp review needed for C47."
+    },
+    "GRM188R61C225KE15D": {
+      "lcsc": "C77183",
+      "manufacturer": "Murata",
+      "status": "listing_found",
+      "stock_reported": null,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C77183.html",
+      "primary_source": "https://www.lcsc.com/datasheet/C77183.pdf",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "2.2uF16V10%X5R0603",
+      "note": "JLC lists34158 and SMT assembly extended; LCSC retail qty unknown. Original value does not specify dielectric; effective capacitance at7.5V must satisfy LM5145. JLC assembly listing is conditional, PCBWay unknown."
+    },
+    "GRM1885C1H8R2BA01D": {
+      "lcsc": "C162252",
+      "manufacturer": "Murata",
+      "status": "listing_found",
+      "stock_reported": null,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C162252.html",
+      "primary_source": "https://www.lcsc.com/datasheet/C162252.pdf",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "8.2pF50V C0G ±0.1pF0603",
+      "note": "Exact value/package candidate; current stock unverified. Vendor nominal tolerance must be checked from orderable sheet before final selection."
+    },
+    "CL10B473KB8NNNC": {
+      "lcsc": "C1622",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "status": "stock_reported",
+      "stock_reported": 101900,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C1622.html",
+      "primary_source": "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL10B473KB8NNNC_Spec.pdf",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "47nF50V10%X7R0603",
+      "note": "Old indexed stock; nominal soft-start cap unchanged."
+    },
+    "GRM1885C1H151JA01D": {
+      "lcsc": "C85975",
+      "manufacturer": "Murata",
+      "status": "listing_found",
+      "stock_reported": null,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C85975.html",
+      "primary_source": "https://www.lcsc.com/datasheet/C85975.pdf",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "150pF50V5%C0G0603",
+      "note": "Listing/image exists but direct product page inaccessible; quantity unknown. C0G preferred for compensation."
+    },
+    "CGA3E2C0G1H272JT0Y0N": {
+      "lcsc": "C694497",
+      "manufacturer": "TDK",
+      "status": "stock_reported",
+      "stock_reported": 760,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C694497.html",
+      "primary_source": "https://www.lcsc.com/datasheet/C694497.pdf",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "2.7nF50V5%C0G0603",
+      "note": "Direct page qty760, enough110-unit requirement but no allocation. Verify body thickness and compensation using selected effective value."
+    },
+    "RC2010FK-071KL": {
+      "lcsc": "C723477",
+      "manufacturer": "YAGEO",
+      "status": "stock_reported",
+      "stock_reported": 4520,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C723477.html",
+      "primary_source": "https://www.lcsc.com/datasheet/C723477.pdf",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "1k1%750mW200V2010",
+      "note": "Same package and value; rating exceeds0.5W requirement. Old indexed quantity2months. Pulse, derating and fault energy still require review."
+    },
+    "BZT52C12-7-F": {
+      "lcsc": "C124196",
+      "manufacturer": "Diodes Incorporated",
+      "status": "stock_reported",
+      "stock_reported": 5160,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C124196.html",
+      "primary_source": "https://www.diodes.com/_files/datasheets/ds18004.pdf",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "12V SOD123 zener 11.4–12.7V at5mA",
+      "note": "Exact manufacturer selection. Old indexed quantity; low-current clamp and gate dynamics must be verified."
+    },
+    "BAT54WS-7-F": {
+      "lcsc": "C124205",
+      "manufacturer": "Diodes Incorporated",
+      "status": "stock_reported",
+      "stock_reported": 173280,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C124205.html",
+      "primary_source": "https://www.diodes.com/datasheet/download/BAT54WS.pdf",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "30V100mA Schottky SOD323",
+      "note": "Exact manufacturer; same footprint and polarity. Old indexed quantity; forward drop at controller startup load still needs review."
+    },
+    "BZT52C5V1-7-F": {
+      "lcsc": "C151588",
+      "manufacturer": "Diodes Incorporated",
+      "status": "stock_reported",
+      "stock_reported": 20200,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C151588.html",
+      "primary_source": "https://www.diodes.com/_files/datasheets/ds18004.pdf",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "5.1V SOD123 zener4.8–5.4V at5mA",
+      "note": "Exact manufacturer. At existing47k feed operating current is far below5mA; gate-clamp low-current behavior still needs screening."
+    },
+    "2N7002,215": {
+      "lcsc": "C65189",
+      "manufacturer": "Nexperia",
+      "status": "stock_reported",
+      "stock_reported": 385840,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C65189.html",
+      "primary_source": "https://www.nexperia.com/product/2N7002",
+      "lifecycle": "Production manufacturer page checked",
+      "assembly_availability": "unverified",
+      "specification": "60V300mA SOT23 NMOS G1 S2 D3",
+      "note": "Exact manufacturer and tape suffix; pinout same. Ensure gate drive/minimum-current clamping under3V3 low corner."
+    },
+    "39281043": {
+      "lcsc": "C293502",
+      "manufacturer": "Molex",
+      "status": "stock_reported",
+      "stock_reported": 65100,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C293502.html",
+      "primary_source": "https://www.molex.com/en-us/products/part-detail/39281043",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "Mini-Fit Jr2x2 4.2mm vertical TH",
+      "note": "Molex page confirms alternate names39-28-1043/0039281043,1.6mm recommended board,9A maximum/contact. Old indexed stock. Do not use9A as hot multi-circuit rating; contact/wire derating and parallel sharing needed."
+    },
+    "S2B-PH-K-S(LF)(SN)": {
+      "lcsc": "C173752",
+      "manufacturer": "JST",
+      "status": "listing_found",
+      "stock_reported": null,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C173752.html",
+      "primary_source": "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "PH2way2mm right-angle TH",
+      "note": "Exact part matches existing KiCad family. Stock unknown; quote TH factory assembly. Signal only."
+    },
+    "S6B-PH-K-S(LF)(SN)": {
+      "lcsc": "C157920",
+      "manufacturer": "JST",
+      "status": "stock_reported",
+      "stock_reported": 116890,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C157920.html",
+      "primary_source": "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "PH6way2mm right-angle TH",
+      "note": "Current public page quantity, no allocation; quote TH assembly. Existing KiCad PH family needs pin1/dimension comparison."
+    },
+    "S8B-PH-K-S(LF)(SN)": {
+      "lcsc": "C157915",
+      "manufacturer": "JST",
+      "status": "stock_reported",
+      "stock_reported": 3125,
+      "stock_evidence_kind": "public/indexed page; refresh before allocation",
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C157915.html",
+      "primary_source": "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "PH8way2mm right-angle TH",
+      "note": "Correct complete suffix, unlike C20423605 unsuffixed unavailable. Old indexed quantity; quote TH assembly."
+    },
+    "CMFA 103F3950": {
+      "lcsc": "C2889049",
+      "manufacturer": "Nanjing Shiheng Elec",
+      "status": "stock_reported",
+      "stock_reported": 90920,
+      "checked_date": "2026-10-28",
+      "source_url": "https://www.lcsc.com/product-detail/C2889049.html",
+      "primary_source": "https://atta.szlcsc.com/upload/public/pdf/source/20210906/B03A8E165737D41272F439C17FAA3AAF.pdf",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "specification": "0603 10k at25°C1%, B25/50=3950K; B25/85=3987K; -40to125°C;100mW",
+      "note": "Exact orderable MPN includes space. Current direct LCSC page90920; family manufacturer spec supports. V2 firmware must use matching temperature model and pilot calibration."
+    },
+    "RMC06032.21%N": {
+      "checked_date": "2026-10-28",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "lcsc": "C269422",
+      "manufacturer": "TyoHM",
+      "status": "listed_stock_not_allocated",
+      "stock_reported": 1700,
+      "stock_evidence_kind": "direct_public_product_page_observed",
+      "source_url": "https://www.lcsc.com/product-detail/C269422.html",
+      "primary_source": "https://datasheet.lcsc.com/datasheet/pdf/3bb3f9b94f3bcc877b2aad8b4e0eb075.pdf?productCode=C269422",
+      "specification": "RMC0603;2.2ohm1%;100mW;50Vmax;400ppm/C below10ohm;-55to155C;derate above70C",
+      "note": "Exact order syntax RMC06032.21%N confirmed by manufacturer how-to-order; family primary downloaded C269422-agent.pdf. Datasheet RCWV is min(sqrt(PR),50V); 2.2ohm0.1W thus0.469V continuous maximum from power, not50V across resistor. Existing nominal/package maintained. Public stock1700 not allocated."
+    }
+  },
+  "engineering_candidates": {
+    "L1": {
+      "mpn": "CYA0530-4.7UH",
+      "lcsc": "C19274364",
+      "manufacturer": "SHOU HAN",
+      "stock_reported": 2350,
+      "source_url": "https://www.lcsc.com/pl/product-detail/Power-Inductors_SHOU-HAN-CYA0530-4-7UH_C19274364.html",
+      "primary_source": "https://datasheet.lcsc.com/datasheet/pdf/eaa4c62de84aea6c534e0fe53cd4b224.pdf?productCode=C19274364",
+      "specification": "4.7uH20%;DCR50typ60maxmΩ;4A~40°C rise;6A~30% Ldrop;body5.7±.3x5.2±.3x3maxmm;125°C partmax",
+      "proposed_footprint": "New manufacturer-dimensioned engineering land; terminal D2.3±.2 E1.1±.3; no recommended land in sheet",
+      "note": "Manufacturer sheet checked pages2–4, cached .tools/v2-reference/cya0530-agent.pdf. Replaces unmatched Coilcraft L1, no pin/net change. AP63203 peak current and hot behavior need screen; assembly land review required. Stock page indexed3weeks, not allocation."
+    },
+    "C1": {
+      "mpn": "GRM32ER71H475KA88L",
+      "lcsc": "C86052",
+      "manufacturer": "Murata",
+      "proposed_footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "note": "Reuse existing selected4.7uF50VX7R input part rather than sparse0805 choices. Needs enlarge0805→1210 land; precontract effective capacitance review still required."
+    },
+    "Q3": {
+      "mpn": "BSC117N08NS5ATMA1",
+      "lcsc": "C3278730",
+      "manufacturer": "Infineon",
+      "stock_reported": 886,
+      "source_url": "https://www.lcsc.com/product-detail/C3278730.html",
+      "primary_source": "https://www.infineon.com/part/BSC117N08NS5",
+      "lifecycle": "Active and preferred manufacturer page checked",
+      "note": "Manufacturer page explicitly maps short BSC117N08NS5 to OPN BSC117N08NS5ATMA1. Existing MPN can link to C3278730; old indexedstock. No clone or electrical substitute."
+    },
+    "R33": {
+      "checked_date": "2026-10-28",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "mpn": "HoJLR2512-3W-1mR-1%",
+      "lcsc": "C2903470",
+      "manufacturer": "Milliohm",
+      "stock_reported": 55760,
+      "stock_evidence_kind": "direct_public_product_page_observed",
+      "source_url": "https://www.lcsc.com/product-detail/C2903470.html",
+      "primary_source": "https://datasheet.lcsc.com/datasheet/pdf/749b40b0a6de242e019389d2ec03c097.pdf?productCode=C2903470",
+      "specification": "1mohm1%;3W;standard small electrode2512;TCR250ppm/C at1mohm;-55to170C;fullpower70C linearlytozero170C",
+      "recommended_land": {
+        "pad_length": 2.1,
+        "pad_width": 4.0,
+        "inner_gap": 4.1,
+        "tolerance": 0.1
+      },
+      "note": "Manufacturer Ho-A8 2025-09-05 verified. Body6.4x3.2x0.9mm,small electrode0.9mm. Recommended lands each2.1x4.0mm,4.1mminnergap,centres6.2mm; Kelvin sense inner pad edges. At15A nominal0.225W. TCR up to2.5% at100Cdelta must be included in telemetry accuracy/calibration. Qualification5x3Wfor5s,not arbitraryI2t guarantee. Original RALEC C312481 directoutstock. Reject tempting C2908363-15ppm because linked genericfamily sheet does not substantiate15ppm at1mohm."
+    },
+    "R22": {
+      "mpn": "ERJ3EKF8660V",
+      "lcsc": "C403379",
+      "manufacturer": "Panasonic",
+      "source_url": "https://www.lcsc.com/product-detail/C403379.html",
+      "primary_source": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF8660V",
+      "specification": "866R1%100mW0603",
+      "stock_reported": null,
+      "note": "Exact LCSC match found; qty not shown in fetched direct page. Manufacturer has2026product notice link; lifecycle/replacement applicability needs reading before adopt. Alternatively820R+47R series867R with recomputed limit."
+    },
+    "R47": {
+      "checked_date": "2026-10-28",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "mpn": "LR2512D-3W-5mR-1%",
+      "lcsc": "C500739",
+      "manufacturer": "Milliohm",
+      "stock_reported": null,
+      "stock_evidence_kind": "fresh_public_page_quantity_unexposed_older_index8795",
+      "source_url": "https://www.lcsc.com/product-detail/C500739.html",
+      "primary_source": "https://datasheet.lcsc.com/datasheet/pdf/af008bf05bd6536b39b0bb7d67e56045.pdf?productCode=C500739",
+      "specification": "5mohm1%;3W;TCR25ppm/C exactacknowledgement;-55to170C;24.49Arated",
+      "recommended_land": {
+        "pad_length": 2.1,
+        "pad_width": 4.0,
+        "inner_gap": 4.1
+      },
+      "note": "Manufacturer exact acknowledgement HoS20260612-63 dated2026-06-12VersionA0 verified. Body6.4x3.2x0.8mm,electrodes0.8mm;recommendedlands2.1x4.0mm,4.1mminnergap,6.2mmcentres. Kelvin ILIMsense route to inneredges; PGND/gatedrive compactlayout mandatory. Sheet graph horizontalaxis saysambient butcaption ResistorTemp@70C: use conservative resistor-temperature interpretation pending manufacturer clarification. Powerderates100%70Cto0%170C. Qualification5xratedpower5swith<=1%deltaR; doesnot provide arbitraryswitchingpulseI2t or numericparasiticinductance. 15Acontinuous1.125W;actualRMSlow-sidewaveform+currentlimitfault+thermalderating required beforeapprove. Freshquantityunknown;old8795notallocated."
+    },
+    "J8": {
+      "checked_date": "2026-10-28",
+      "lifecycle": "unverified",
+      "assembly_availability": "unverified",
+      "mpn": "PM254-1-03-W-8.5",
+      "lcsc": "C2897385",
+      "manufacturer": "HCTL",
+      "stock_reported": 25416,
+      "stock_evidence_kind": "public_category_index_lastmonth_freshdirect_quantity_unexposed",
+      "source_url": "https://www.lcsc.com/product-detail/C2897385.html",
+      "primary_source": "https://datasheet.lcsc.com/datasheet/pdf/257354a5e367715fc15840c0c48ae88f.pdf?productCode=C2897385",
+      "specification": "THrightangle1x3female2.54pitch;3A;20mohmcontact;1000VAC/DCwithstand;-40to105C;260+/-5C5sprocess",
+      "recommended_land": "Manufacturer1.02mmdrill2.54pitch;PCBtol+/-0.05mm;checkplatedfinishedholeinterpretationwithfactory",
+      "note": "DrawingPM254-1-N-W-8.5-XX(L10.2)renderverified. Bodywidth2.54N+0.40=8.02+/-0.30mm,depth8.5+/-0.15mm,height2.50+/-0.15mm;tail3.20+/-0.25mm;axis10.20+/-0.25mm. GenericKiCad1.0mmdrillneedsengineeringcheck/customfootprint. Moduleheader/pinorder/mechanicalfitremainsphysicalverification; enclosuredelayedperuser."
+    }
+  },
+  "harness_parts": {
+    "J5": {
+      "manufacturer": "JST",
+      "housing_mpn": "PHR-2",
+      "housing_lcsc": "C157955",
+      "housing_source": "https://www.lcsc.com/product-detail/C157955.html",
+      "contact_mpn": "SPH-002T-P0.5S",
+      "contact_lcsc": "C111515",
+      "contact_source": "https://www.lcsc.com/product-detail/C111515.html",
+      "primary_source": "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf",
+      "wire": "24–30AWG,insulation OD0.8–1.5mm",
+      "note": "Factory crimp with approved tooling; stock/lifecycle/quote not confirmed. These are PCB-end mates only; custom module ends and PN532 reset branch remain required."
+    },
+    "J6": {
+      "manufacturer": "JST",
+      "housing_mpn": "PHR-6",
+      "housing_lcsc": "C157952",
+      "housing_source": "https://www.lcsc.com/product-detail/C157952.html",
+      "contact_mpn": "SPH-002T-P0.5S",
+      "contact_lcsc": "C111515",
+      "contact_source": "https://www.lcsc.com/product-detail/C111515.html",
+      "primary_source": "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf",
+      "wire": "24–30AWG,insulation OD0.8–1.5mm",
+      "note": "Factory crimp with approved tooling; stock/lifecycle/quote not confirmed. These are PCB-end mates only; custom module ends and PN532 reset branch remain required."
+    },
+    "J7": {
+      "manufacturer": "JST",
+      "housing_mpn": "PHR-8",
+      "housing_lcsc": "C157950",
+      "housing_source": "https://www.lcsc.com/product-detail/C157950.html",
+      "contact_mpn": "SPH-002T-P0.5S",
+      "contact_lcsc": "C111515",
+      "contact_source": "https://www.lcsc.com/product-detail/C111515.html",
+      "primary_source": "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf",
+      "wire": "24–30AWG,insulation OD0.8–1.5mm",
+      "note": "Factory crimp with approved tooling; stock/lifecycle/quote not confirmed. These are PCB-end mates only; custom module ends and PN532 reset branch remain required."
+    },
+    "J3_J4": {
+      "housing_mpn": "39-01-2040",
+      "contact_candidate": "39-00-0039 or selected18AWG-compatible Mini-Fit Jr female crimp",
+      "note": "Primary Molex mating/contact confirmation and exact stocked LCSC contact still pending; do not purchase generic same-family contacts blindly."
+    }
+  },
+  "unresolved": {
+    "R20": "Resolved2.2ohm0603 exactTyoHM RMC06032.21%N/C269422 directstock1700;assemblyquoteunverified.",
+    "R22": "866R UNI-ROYAL C23123 and YAGEO C185308 report outstock. FOJAN FRC0603F8660TS C2930133 JLC108 shown/94available(<110) old5month. Could use867R=820+47 if recalculated, requires extra part and net update.",
+    "R24": "C22918 conflict zero domestic vs513500 oldindex vs47800 current alternative table. Keep conflict, do not assert stock. Walsin WR06X2493FTL C168297 listing alternative.",
+    "R47": "ExactMilliohmprimarycandidateC500739nowverified;freshquantityunexposed,do not close procurement or thermalreview.",
+    "TH1": "Resolved nominal/package LCSC selection as CMFA 103F3950/C2889049. Lifecycle, assembly and actual thermal calibration remain.",
+    "J8": "ExactHCTLcandidateC2897385drawingverified;manufacturer1.02mmholesvsKiCad1.0requireslandreview;stockoldindex25416.",
+    "U10": "TPS3702CX50DDCT C2068187 listed; exact DDCR appears alternative159 but Cnumber not yet resolved. OVP redesign may supersede.",
+    "D6": "OVP redesign delegated; do not select conventional zener solely on nominal6.2V.",
+    "Q1_Q2": "Root reviewing replacement PMOS; do not close AO4407A sourcing prematurely.",
+    "capacitor_bias": "All X7R/X5R effectivecapacitance/ripple at bias remain independent review; nominal matching is not loop qualification."
+  }
+}

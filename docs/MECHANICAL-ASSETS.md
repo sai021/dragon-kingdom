@@ -1,5 +1,16 @@
 # Mechanical and PCB assets
 
+## Dragon V2 Super Simple baseplate revision
+
+The owner confirmed that the baseplate and related printed enclosure parts
+need redesign to suit the Super Simple carrier. The shared lamp functions
+and same 8×8 panel carry forward. The [dragonV2ss revision index](../dragon-firmware/hardware/dragonV2ss/README.md)
+records source locations, the planned mechanical directory and the fit work.
+Use the preserved native Fusion and STL intake as the starting reference.
+The carrier STEP models provide an electronics reference; new mounting,
+cutouts, antenna clearance and assembled thermal behavior need physical checks.
+No revised baseplate has been approved or physically fit-tested yet.
+
 ## Supplied files — 23 October 2026
 
 The native Fusion archive `NightLamp.f3d`, six STL files, the BOM workbook and
