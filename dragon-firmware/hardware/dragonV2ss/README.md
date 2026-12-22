@@ -13,6 +13,7 @@ ESP32-S3 have separate builds of the same application.
 | Super Simple PCB source, manufacturing revisions and reviews | [DragonV1SuperSimple](../../../DragonV1SuperSimple/README.md) |
 | Native PCB and schematics | [KiCad project](../../../DragonV1SuperSimple/kicad/) |
 | Board and assembled-module 3D references | [STEP exports](../../../DragonV1SuperSimple/cad/) |
+| Board renders and schematic previews | [Preview images](../../../DragonV1SuperSimple/preview/) |
 | Shared production firmware | [DragonPrototype](../../DragonPrototype/) |
 | Phone interface source | [web](../../web/) |
 | Actual 8×8 calibration and product observations | [December bench record](../../../docs/HARDWARE-TEST-2026-12-22.md) |
@@ -36,6 +37,16 @@ redesign for this carrier. Mechanical fit is outstanding. The existing Fusion
 and STL intake remains the reference for a new revision. Keep its original
 files intact and put future editable mechanical sources and reviewed print
 exports under `dragon-firmware/hardware/dragonV2ss/mechanical/`.
+
+The owner identified the following existing models as the new-board CAD
+references for that redesign.
+
+- [PCB 3D model](../../../DragonV1SuperSimple/cad/DragonV1SuperSimple-PCB-3D.step)
+- [PCB with SuperMini assembly](../../../DragonV1SuperSimple/cad/DragonV1SuperSimple-With-SuperMini-3D.step)
+- [Assembled-board preview](../../../DragonV1SuperSimple/preview/DragonV1SuperSimple-3D-With-SuperMini-Iso.png)
+
+Use the assembled model when checking enclosure height and service access,
+and the native KiCad board for mounting-hole and board-outline coordinates.
 
 The next mechanical revision needs to address the following items.
 

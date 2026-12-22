@@ -11,6 +11,13 @@ The carrier STEP models provide an electronics reference; new mounting,
 cutouts, antenna clearance and assembled thermal behavior need physical checks.
 No revised baseplate has been approved or physically fit-tested yet.
 
+The owner identified `DragonV1SuperSimple/cad/` as the new-board CAD source
+and `DragonV1SuperSimple/preview/` as the board-render and schematic-preview
+directory. The STEP files include both the PCB and PCB-with-SuperMini
+assembly. Native board and schematic sources are in
+`DragonV1SuperSimple/kicad/`. These existing references are included on the
+`dragonV2ss` branch and linked from its hardware index.
+
 ## Supplied files — 23 October 2026
 
 The native Fusion archive `NightLamp.f3d`, six STL files, the BOM workbook and

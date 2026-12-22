@@ -20,6 +20,9 @@ entry point is dragon-firmware/hardware/dragonV2ss/README.md; existing CAD
 remains under DragonV1SuperSimple/ to preserve native references and scripts.
 The baseplate/backplate and related 3D prints still need a carrier-specific
 revision and physical fit test. Preserve supplied Fusion/STL originals.
+The owner identified DragonV1SuperSimple/cad/ as the new-board STEP reference,
+DragonV1SuperSimple/preview/ for board renders, and DragonV1SuperSimple/kicad/
+for native PCB/schematic sources. Use these for the baseplate redesign.
 
 Edit presets/dragons.json and web sources rather than generated firmware headers.
 Keep network-event locking, the protected All profile and saved-data migration
