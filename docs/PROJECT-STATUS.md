@@ -18,6 +18,12 @@ clearance and assembled thermal qualification remain pending.
 
 ## First-batch product configuration — 21 December 2026
 
+R3 follow-up: the owner confirms the fitted data resistor is 330 Ω and the
+matrix continues working after removal of the added 330 Ω parallel resistor.
+The earlier 330 kΩ explanation is withdrawn. The initial data-path failure
+has no established root cause; the original bring-up also had loose header
+contact. See the corrected [physical bench record](HARDWARE-TEST-2026-12-20.md).
+
 The owner has selected a fixed configuration for each shipped item. The first
 batch uses the standard 8×8 Dragon firmware, with the matrix, touch sensor and
 ambient-light sensor. NFC and microphone modules are omitted. The carrier's
