@@ -38,7 +38,8 @@ extern "C" bool verifyRollbackLater(){return true;}
 
 using namespace Dragon;
 Adafruit_NeoPixel pixels(PHYSICAL_COUNT,Config::DATA_PIN,NEO_GRB+NEO_KHZ800);
-Wiring wiring;
+// The fitted matrix starts at the front-view top left and runs left to right on every row.
+Wiring wiring{/*serpentine=*/false, /*columns=*/false, /*mirror=*/false};
 DragonLibrary::Library library;
 DragonPreset currentPreset=DRAGON_PRESETS[DEFAULT_PRESET];
 TouchFilter nativeTouch;
@@ -46,7 +47,7 @@ Dragon::RGB frame[PHYSICAL_COUNT],zoneColors[ZONE_COUNT];
 uint16_t zoneGain[ZONE_COUNT],pixelGain[64];
 
 enum Mode : uint8_t {
- ZONE_VIEW,BREATHE,COLOR_CYCLE,PATRONUS_GLITTER,INCENDIO,LEVIOSA,SOLID,CORNERS,CHASE,OFF
+ ZONE_VIEW,BREATHE,COLOR_CYCLE,PATRONUS_GLITTER,INCENDIO,LEVIOSA,SOLID,CORNERS,CHASE,OFF,CHRONOS
 };
 Mode mode=ZONE_VIEW;
 Dragon::RGB solidColor={255,160,80};
@@ -75,6 +76,32 @@ int64_t alarmEpoch(){
  return simulatedAlarmEpoch;
 #endif
 }
+int chronosMinute(){
+ const int64_t epoch=alarmEpoch();
+ const auto& settings=sunrise.settings;
+ if(!DragonAlarm::clockReady(settings,epoch))return -1;
+ return int((epoch/60+DragonAlarm::offsetAt(settings,epoch))%1440);
+}
+
+// Four decimal digits, viewed from the front. White below adds five.
+Dragon::RGB chronosPixel(int minute,int x,int y){
+ Zone z=ZONES[y][x];
+ // On the bottom three rows, the right wing uses only the last two columns.
+ if(y>=5&&x==5)z=BODY;
+ if(minute<0)return {0,0,0};
+ int digit;
+ bool lower;
+ switch(z){
+  case LW: case LE: digit=minute/600;lower=y>=4;break;
+  case LH: case RH: case FACE: digit=minute/60%10;lower=y>=2;break;
+  case BODY: case TAIL: digit=minute%60/10;lower=y>=6;break;
+  case RW: case RE: digit=minute%10;lower=y>=4;break;
+  default:return {0,0,0};
+ }
+ static constexpr RGB colors[]={{0,0,0},{255,0,0},{255,255,0},{0,255,0},{0,0,255},{255,255,255}};
+ return colors[lower?(digit>=5?5:0):digit%5];
+}
+
 void loadAlarmSettings(){
  alarmStoreReady=alarmStore.begin("dragon-alarm",false);
  DragonAlarm::Settings saved{};
@@ -204,10 +231,12 @@ void composeFrame(uint32_t now) {
    for(int x=0;x<8;x++)frame[logicalIndex(x,7,wiring)]={16,0,0};
   estimatedMa=estimatedMilliAmps(frame);return;
  }
+ const int clockMinute=mode==CHRONOS?chronosMinute():-1;
  const uint16_t breathe=uint16_t(35+65*(.5f+.5f*sinf(now*.0015f)));
  for(int y=0;y<8;y++)for(int x=0;x<8;x++){
   Zone z=ZONES[y][x];RGB c={0,0,0};
   if(mode==ZONE_VIEW||mode==BREATHE||mode==PATRONUS_GLITTER||mode==LEVIOSA)c=currentPreset.pixels[y*8+x];
+  else if(mode==CHRONOS)c=chronosPixel(clockMinute,x,y);
   else if(mode==COLOR_CYCLE)c=mixRgb(zoneColors[z],hueRgb(uint16_t(now/12+(x+y)*80)),110);
   else if(mode==INCENDIO){
    uint8_t flicker=uint8_t(150+hashPixel((now/70)*97+y*8+x)%106);
@@ -485,6 +514,7 @@ void printSensors(){
  digitalRead(Config::TOUCH_PIN),(unsigned long)touchPresses,ambient.raw,ambient.filtered,ambient.night,autoLight,ambient.step,ambientGainPermille,brightness/10,touchGain,ambient.dark,ambient.bright,lightCalibrated);
 }
 void printStatus() {
+ if(mode==CHRONOS)Serial.printf("chronos_minute=%d\n",chronosMinute());
  Serial.printf("channel_model_ma=%u panel_idle_model_ma=%u channel_limit=%u\n",channelCurrentMa(operatingTotal),Config::PANEL_IDLE_MA,Config::MAX_CHANNEL_OUTPUT);
  Serial.printf("voltage_correction_permille=%u chip_bound=1 startup_volts=%.3f\n",voltageCorrection,startupPower.lastVolts);
 #ifdef ARDUINO
@@ -513,6 +543,7 @@ void printHelp() {
  Serial.println("voltage correction 500..3000: chip-bound multiplier in thousandths; USB only, restart after saving");
  Serial.println("light calibrate COVERED UNCOVERED (stable readings; saved across restarts)");
  Serial.println("testglow 1..10: transient raw percent after session cap; 0 ends test; no settings saved");
+ Serial.println("chronos UTC_EPOCH OFFSET_MINUTES (computer USB)");
  Serial.println("mode zones|breathe|colorcycle|glitter|incendio|leviosa|solid|corners|chase|off");
  Serial.printf("brightness 0 or 10..100 (ten steps) | palette 0..%u | dragon ID | dragons | color R G B | power status | status | help\n",PRESET_COUNT-1);
 }
@@ -521,6 +552,24 @@ void handleCommand(char* line) {
  char* args[8];int n=0;char* ctx=nullptr;
  for(char* t=strtok_r(line," \t",&ctx);t;t=strtok_r(nullptr," \t",&ctx)){if(n==8){Serial.println("Too many arguments");return;}args[n++]=t;}
  if(!n)return;int a,b,c;bool ok=false;
+ // USB bench sync. Keep existing timezone transitions when applicable.
+ if(n==3&&!strcmp(args[0],"chronos")&&computerUsbMode&&
+    readNumber(args[1],1704067200,2147397247,a)&&readNumber(args[2],-840,840,b)){
+  auto& settings=sunrise.settings;
+  if(!DragonAlarm::clockReady(settings,a)||DragonAlarm::offsetAt(settings,a)!=b){
+   if(settings.enabled){Serial.println("Sync the alarm clock from your phone first.");return;}
+   settings.validFrom=a;settings.validUntil=a+86400;settings.offset=b;settings.count=0;
+  }
+#ifdef ARDUINO
+  timeval stamp{time_t(a),0};
+  if(settimeofday(&stamp,nullptr)!=0){Serial.println("Clock sync failed");return;}
+#else
+  simulatedAlarmEpoch=a;
+#endif
+  if(mode==OFF||!brightness)wakeLighting();
+  sunrise.stop();rawGlowTest=0;mode=CHRONOS;rememberLighting();
+  Serial.printf("chronos_minute=%d\n",chronosMinute());return;
+ }
  if(n==3&&!strcmp(args[0],"voltage")&&!strcmp(args[1],"correction")&&readNumber(args[2],500,3000,a)){
   if(!saveVoltageCorrection(a)){Serial.println("Voltage correction not saved. Requires computer USB and working storage.");return;}
   Serial.printf("voltage_correction_saved=%u chip_bound=1 restart_required=1\n",unsigned(a));return;
@@ -661,7 +710,7 @@ void loop() {
  now=millis();
  sunrise.update(alarmEpoch(),now);
  updateTouch(now);
- if(rotation.due(now,mode==OFF||!brightness||sunrise.active)){
+ if(rotation.due(now,mode==CHRONOS||mode==OFF||!brightness||sunrise.active)){
   uint8_t next=library.next(palette);
   if(rotation.settings.shuffle){uint8_t ids[PRESET_COUNT+DragonLibrary::CUSTOM_LIMIT],count=0;for(uint8_t id=0;id<PRESET_COUNT+DragonLibrary::CUSTOM_LIMIT;id++)if(id!=palette&&DragonLibrary::contains(library.data,id,library.data.active))ids[count++]=id;if(count)next=ids[hashPixel(now^rotation.sequence++)%count];}
   if(DragonLibrary::contains(library.data,next,library.data.active)){setPalette(next);mode=ZONE_VIEW;rememberLighting();}

@@ -19,6 +19,31 @@ const zoneCenters={1:[18,118],2:[302,118],3:[118,66],4:[202,66],5:[160,115],6:[1
 const effectIcons=['🌈','🌙','💫','✨'];
 const shapePaths=typeof Path2D==='function'?Object.fromEntries(Object.entries(dragonShapeData).map(([z,d])=>[Number(z),new Path2D(d)])):null;
 
+function showChronos(state){
+ const minute=state.localMinute,canvas=$('#chronos-face');
+ const ready=state.clockReady&&Number.isInteger(minute)&&minute>=0&&!state.active;
+ canvas.hidden=!ready||!shapePaths;
+ const pad=n=>String(n).padStart(2,'0');
+ const time=pad(Math.floor(minute/60))+':'+pad(minute%60);
+ $('#chronos-time').textContent=state.active?'Chronos paused for sunrise':ready?'Chronos · '+time:'Set the clock from your phone';
+ if(canvas.hidden)return;
+ const digits=time.replace(':','').split('').map(Number);
+ const ctx=canvas.getContext('2d'),colors=['#090a12','#ff3333','#ffdf00','#00e96d','#316aff','#ffffff'];
+ ctx.clearRect(0,0,320,320);
+ for(const z of drawOrder){
+  const split=z===5?80:z===6?240:160; // Two LED rows per centre band.
+  const digit=digits[[0,0,3,1,1,1,2,2,0,3][z]];
+  const path=shapePaths[z];
+  ctx.fillStyle=colors[z===7?(digit>=5?5:0):digit%5];
+  ctx.fill(path);
+  if(z!==3&&z!==4&&z!==7){
+   ctx.save();ctx.clip(path);ctx.fillStyle=colors[digit>=5?5:0];
+   ctx.fillRect(0,split,320,320-split);ctx.restore();
+  }
+  ctx.strokeStyle='#73758a';ctx.lineWidth=1.5;ctx.stroke(path);
+ }
+}
+
 function updateCreateButtonLabel(){
  const btn=$('#create-dragon');if(!btn||!catalog.length)return;
  const current=catalog.find(d=>String(d.id)===$('#dragon').value);

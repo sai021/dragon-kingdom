@@ -49,7 +49,7 @@ const zoneMap=[[8,1,1,8,9,2,2,9],[1,8,3,5,5,4,9,2],[1,8,5,5,5,5,9,2],[8,8,5,5,5,
    if(request.method()==='POST'&&['/api/profile','/api/custom','/api/delete-profile','/api/delete-custom'].includes(url.pathname)){assert(data.has('profile')&&data.has('generation'));if(Number(data.get('profile'))!==state.profile||Number(data.get('generation'))!==generation)return route.fulfill({status:409,body:'Your collection changed. Reload the page before saving. Your changes have not been saved.'});generation++}
    if(url.pathname==='/api/alarm/clock'){
     assert(Number(data.get('epoch'))>1704067200);assert(Number(data.get('validUntil'))>Number(data.get('epoch')));
-    assert(Number(data.get('count'))>=2&&Number(data.get('count'))<=4);clockSyncs++;alarm.clockReady=true;return json(alarm);
+    assert(Number(data.get('count'))>=2&&Number(data.get('count'))<=4);clockSyncs++;alarm.clockReady=true;alarm.localMinute=23*60+59;return json(alarm);
    }
    if(url.pathname==='/api/alarm'){
     if(request.method()==='GET'&&alarmGetFailures!==0){if(alarmGetFailures>0)alarmGetFailures--;return route.fulfill({status:503,body:'Temporary alarm failure'})}
@@ -71,7 +71,7 @@ const zoneMap=[[8,1,1,8,9,2,2,9],[1,8,3,5,5,4,9,2],[1,8,5,5,5,5,9,2],[8,8,5,5,5,
    if(url.pathname==='/api/play'){
     if(heldPlay){playStarted();await heldPlay}
     if(data.get('action')==='dragon'){state.dragon=Number(data.get('value'));state.mode=0}
-    if(data.get('action')==='effect')state.mode=['zones','breathe','colorcycle','glitter','incendio','leviosa'].indexOf(data.get('value'));
+    if(data.get('action')==='effect')state.mode=data.get('value')==='chronos'?10:['zones','breathe','colorcycle','glitter','incendio','leviosa'].indexOf(data.get('value'));
     if(data.get('action')==='toggle'){state.mode=state.mode===9?0:9}
     if(data.get('action')==='brightness')state.brightness=Number(data.get('value'));
     return json({});
@@ -102,6 +102,12 @@ const zoneMap=[[8,1,1,8,9,2,2,9],[1,8,3,5,5,4,9,2],[1,8,5,5,5,5,9,2],[8,8,5,5,5,
   await page.locator('#alarm').screenshot({path:path.join(root,'.tools/sunrise-alarm-phone.png')});await page.click('#alarm summary');
   await page.selectOption('#dragon','1');
   await page.waitForFunction(()=>document.querySelector('#dragon').value==='1');
+  await page.click('[data-effect="chronos"]');
+  await page.locator('[data-effect="chronos"][aria-pressed="true"]').waitFor();
+  assert.equal(await page.textContent('#chronos-time'),'Chronos · 23:59');
+  await page.locator('#chronos').screenshot({path:path.join(root,'.tools/chronos.png')});
+  await page.click('#return');
+  await page.locator('#chronos').waitFor({state:'hidden'});
   await page.click('[data-effect="glitter"]');
   await page.locator('[data-effect="glitter"][aria-pressed="true"]').waitFor();
   await page.click('[data-effect="incendio"]');
@@ -222,7 +228,7 @@ await page.click('#parent-lock');await page.waitForFunction(()=>document.querySe
   await page.click('#connection-panel>summary');state.computerUsb=true;state.estimatedCeilingMa=400;await page.evaluate(()=>refresh());assert.match(await page.textContent('#power-status'),/computer USB.*400 mA/);assert.equal(await page.locator('#connection-panel').evaluate(el=>el.open),true);
   state.computerUsb=false;state.estimatedCeilingMa=2400;await page.evaluate(()=>refresh());assert.match(await page.textContent('#power-status'),/product supply.*2,400 mA/);
   // Shipping controls: visibility suppression, explicit intent, retry identity and cancellation.
-  await page.reload();await page.waitForFunction(()=>collection!==null&&!loading);
+  await page.reload();await page.waitForFunction(()=>collection!==null&&pollTimer&&!loading);
   await page.evaluate(()=>{clearTimeout(pollTimer);Object.defineProperty(document,'hidden',{configurable:true,get:()=>true})});
   const readsBefore=stateReads;await page.evaluate(()=>refresh());assert.equal(stateReads,readsBefore);
   await page.evaluate(()=>{Object.defineProperty(document,'hidden',{configurable:true,get:()=>false});document.dispatchEvent(new Event('visibilitychange'))});

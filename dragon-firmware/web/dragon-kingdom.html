@@ -17,6 +17,13 @@
 <button class="fire" data-effect="incendio" aria-pressed="false"><span aria-hidden="true">🔥</span>Fire</button>
 <button data-effect="breathe" aria-pressed="false"><span aria-hidden="true">🌙</span>Breathe</button>
 <button data-effect="colorcycle" aria-pressed="false"><span aria-hidden="true">🌈</span>Rainbow</button></div>
+<button data-effect="chronos" aria-pressed="false">Chronos · Dragon clock</button>
+<div id="chronos" hidden style="text-align:center">
+<h3 id="chronos-time"></h3>
+<canvas id="chronos-face" width="320" height="320" style="width:80%;max-width:240px" role="img" aria-label="Chronos colour guide"></canvas>
+<p>Read the four digits in order<br>Left wing · Head · Body · Right wing</p>
+<small>Off 0 · Red 1 · Yellow 2 · Green 3 · Blue 4<br>Read the colour above. White below adds 5. The horns go with the upper face, the tail with the lower body. At midnight the dragon goes dark for one minute.</small>
+</div>
 <button id="return" class="secondary">Back to my dragon</button><button id="sleep">Put dragon to sleep</button>
 <label for="brightness" style="margin-top:20px">Glow</label><select id="brightness" disabled></select>
 <small>Your dragon gently adjusts from a very low night glow (about 1%) up to its 80% channel-drive cap. Glow is your personal limit: 100% allows all available brightness. Artwork and available power can reduce actual output. Use Sleep to turn it off.</small><button id="create-dragon" class="secondary">Make a dragon</button></section>
@@ -79,7 +86,7 @@
 <details id="parent-recovery"><summary>USB recovery &amp; backplate</summary><div class="section-content"><p>The bottom USB-C port is power-only. Never connect laptop USB and external/main power simultaneously.</p><ol><li>Disconnect the bottom product USB-C power cable before connecting laptop USB.</li><li>Remove the screw at the top rear of the box. Using a screwdriver through the rear keyhole, push the release tab until the backplate pops open.</li><li>Connect the laptop USB-C cable to the ESP32 on the main board in the centre of the backplate. Restore firmware using the maker’s signed recovery bundle.</li><li>After recovery, disconnect laptop USB. Fit the backplate’s bottom USB-C port and LDR (room-light sensor) into their respective slots in the box.</li><li>Press the top of the backplate until it pops into place, then replace the screw. Reconnect normal product power.</li></ol></div></details>
 </div></div></details>
 <script>
-const $=selector=>document.querySelector(selector),effects=['zones','breathe','colorcycle','glitter','incendio','leviosa'];
+const $=selector=>document.querySelector(selector),effects={0:'zones',1:'breathe',2:'colorcycle',3:'glitter',4:'incendio',5:'leviosa',10:'chronos'};
 let parentToken="",onlineState=null,parentExpiry=0,parentTimer;
 const firmwareBoards={s3:{name:'ESP32-S3',file:'dragon-s3.dragon.json'},c3:{name:'ESP32-C3',file:'dragon-c3.dragon.json'}};
 async function loadUpdateBoard(){const token=parentToken;try{const target=await request('/api/update'),board=firmwareBoards[target.board];if(parentToken!==token)return;if(!board)throw Error('Board type could not be identified. Reload before choosing firmware.');$('#update-board').textContent='Detected board: '+board.name+'. Download '+board.file+' for file upload. Direct updates select the matching version automatically.'}catch(error){if(parentToken===token)$('#update-board').textContent='Could not check board type: '+error.message}}
@@ -102,6 +109,7 @@ function phoneClock(){
 }
 function renderAlarm(state,fields=false){
  alarmState=state;
+ if(!$('#chronos').hidden)showChronos(state);
  if(fields){alarmFieldsLoaded=true;$('#alarm-enabled').checked=state.enabled;$('#alarm-time').value=String(Math.floor(state.minute/60)).padStart(2,'0')+':'+String(state.minute%60).padStart(2,'0');$('#alarm-duration').value=state.duration}
  $('#stop-alarm').hidden=!state.active;
  if(state.active){$('#sleep').textContent='Stop sunrise';for(const button of document.querySelectorAll('[data-effect]'))button.setAttribute('aria-pressed','false')}
@@ -148,6 +156,8 @@ function render(state){
  if(document.activeElement!==$('#dragon')&&Array.from($('#dragon').options).some(option=>option.value===String(state.dragon)))$('#dragon').value=state.dragon;if(document.activeElement!==$('#brightness'))$('#brightness').value=state.brightness;
  const asleep=state.mode===9||state.brightness===0;$('#sleep').textContent=asleep?'Wake my dragon':'Put dragon to sleep';
  for(const button of document.querySelectorAll('[data-effect]'))button.setAttribute('aria-pressed',String(!asleep&&effects[state.mode]===button.dataset.effect));
+ $('#chronos').hidden=asleep||effects[state.mode]!=='chronos';
+ if(!$('#chronos').hidden&&alarmState)showChronos(alarmState);
  if(typeof updateCreateButtonLabel==='function')updateCreateButtonLabel();
  updateControls();
  $('#connect-status').textContent=state.connecting?'Connecting… up to 60 seconds. Your phone may briefly disconnect during a radio channel change.':state.connected?(state.accessPoint?'Connected successfully. Setup Wi-Fi closes shortly; join home Wi-Fi and open the address above.':'Connected to home Wi-Fi. Use the saved home address above.'):state.message;
@@ -168,7 +178,7 @@ async function refresh(){
  if(document.hidden||loading||commandBusy)return;loading=true;
  try{render(await request('/api/state'));if(parentToken)try{renderOnline(await request('/api/update/online'))}catch(e){$('#online-status').textContent=e.message}if(alarmFieldsLoaded)renderAlarm(await request('/api/alarm'));else await loadAlarm();pollFailures=0}catch(error){pollFailures=Math.min(pollFailures+1,4);$('#status').textContent='Connection lost. If joining Wi-Fi, wait up to 60 seconds: a channel change can briefly disconnect your phone. On success join home Wi-Fi and open the saved address; on failure rejoin the dragon network. Power cycle to reopen setup Wi-Fi.';try{const home=JSON.parse(localStorage.getItem('dragon-home'));if(home)showHomeAddress(home)}catch(e){}}finally{loading=false}
 }
-async function play(action,value){if(commandBusy)return;setCommandBusy(true);feedback('');try{await request('/api/play',{action,value});render(await request('/api/state'))}catch(error){feedback('Could not reach your dragon. '+error.message)}finally{setCommandBusy(false)}}
+async function play(action,value){if(commandBusy)return;setCommandBusy(true);feedback('');try{if(action==='effect'&&value==='chronos')renderAlarm(await request('/api/alarm/clock',phoneClock()));await request('/api/play',{action,value});render(await request('/api/state'))}catch(error){feedback('Could not reach your dragon. '+error.message)}finally{setCommandBusy(false)}}
 $('#dragon').onchange=event=>play('dragon',event.target.value);$('#brightness').onchange=event=>play('brightness',event.target.value);
 for(const button of document.querySelectorAll('[data-effect]'))button.onclick=()=>play('effect',button.dataset.effect);
 $('#return').onclick=()=>play('effect','zones');$('#sleep').onclick=()=>play('toggle','1');$('#show-password').onchange=event=>$('#wifi-password').type=event.target.checked?'text':'password';

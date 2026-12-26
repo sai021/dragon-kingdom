@@ -24,7 +24,7 @@ void syncAlarmClock(uint32_t epoch){timeval clock{time_t(epoch),0};settimeofday(
 String alarmJson(){
  const auto& a=sunrise;const auto& s=a.settings;
  return String("{\"enabled\":")+(s.enabled?"true":"false")+",\"minute\":"+String(s.minute)+
-  ",\"duration\":"+String(s.duration)+",\"clockReady\":"+(DragonAlarm::clockReady(s,alarmEpoch())?"true":"false")+
+  ",\"duration\":"+String(s.duration)+",\"localMinute\":"+String(chronosMinute())+",\"clockReady\":"+(DragonAlarm::clockReady(s,alarmEpoch())?"true":"false")+
   ",\"active\":"+(a.active?"true":"false")+",\"preview\":"+(a.preview?"true":"false")+
   ",\"progress\":"+String(a.level/10)+"}";
 }
