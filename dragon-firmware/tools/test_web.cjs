@@ -198,7 +198,10 @@ await page.click('#parent-lock');await page.waitForFunction(()=>document.querySe
   await page.fill('#wifi-password','correct-pass');await page.click('#connect');
   await page.locator('#home-address:not([hidden])').waitFor({state:'attached'});assert.equal(await page.locator('#connection-panel').evaluate(el=>el.open),false);await page.click('#connection-panel>summary');
   assert.equal(await page.locator('#home-address a').first().getAttribute('href'),'http://Dragon-test.local/');
-  failState=true;await page.evaluate(()=>refresh());assert.match(await page.textContent('#status'),/Connection lost/);
+  failState=true;
+  await page.waitForFunction(()=>!loading&&!commandBusy);
+  await page.evaluate(()=>refresh());
+  await page.locator('#status').filter({hasText:'Connection lost'}).waitFor();
   assert.equal(await page.locator('.status-card #home-address a').count(),2);
   failState=false;await page.evaluate(()=>refresh());
   await page.waitForFunction(()=>document.querySelector('#wifi-password').value==='');assert.equal(await page.inputValue('#wifi-password'),'');
