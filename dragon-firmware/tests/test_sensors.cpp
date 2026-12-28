@@ -68,7 +68,8 @@ int main(){
  cmd("testglow 0");assert(rawGlowTest==0);cmd("testglow 4");cmd("brightness 10");assert(rawGlowTest==0);
  assert(storeWrites==diagnosticWrites);
  operatingTotal=1600;
- for(int b=1;b<=100;b++){setBrightness(b);assert(brightness>=10&&brightness<=100&&brightness%10==0);}
+ setBrightness(1);assert(brightness==1);
+ for(int b=2;b<=100;b++){setBrightness(b);assert(brightness>=10&&brightness<=100&&brightness%10==0);}
  autoLight=false;setBrightness(50);touchGain=100;lastFade=lastLight=fakeTime=0;lightReads=0;
  advance(1500);assert(touchGain==50&&lightReads==0); // fading, without extra ADC load
  autoLight=true;fakeLight=0;advance(1000);assert(lightReads==4);

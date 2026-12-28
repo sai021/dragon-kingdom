@@ -83,23 +83,29 @@ int chronosMinute(){
  return int((epoch/60+DragonAlarm::offsetAt(settings,epoch))%1440);
 }
 
-// Four decimal digits, viewed from the front. White below adds five.
+// The wings show hours. The head and body show minutes.
 Dragon::RGB chronosPixel(int minute,int x,int y){
- Zone z=ZONES[y][x];
- // On the bottom three rows, the right wing uses only the last two columns.
- if(y>=5&&x==5)z=BODY;
  if(minute<0)return {0,0,0};
+ Zone z=ZONES[y][x];
+ if(y>=5&&x==5)z=BODY;
  int digit;
- bool lower;
+ int split;
  switch(z){
-  case LW: case LE: digit=minute/600;lower=y>=4;break;
-  case LH: case RH: case FACE: digit=minute/60%10;lower=y>=2;break;
-  case BODY: case TAIL: digit=minute%60/10;lower=y>=6;break;
-  case RW: case RE: digit=minute%10;lower=y>=4;break;
+  case LW: case LE: digit=minute/600;split=4;break;
+  case RW: case RE: digit=minute/60%10;split=4;break;
+  case LH: case RH: case FACE:
+   digit=minute%60/10;
+   split=digit==5?3:2;
+   break;
+  case BODY: case TAIL:
+   digit=minute%10;
+   // Give the dark half extra space when there is only one lit band.
+   split=digit<5?5:digit==5?7:6;
+   break;
   default:return {0,0,0};
  }
  static constexpr RGB colors[]={{0,0,0},{255,0,0},{255,255,0},{0,255,0},{0,0,255},{255,255,255}};
- return colors[lower?(digit>=5?5:0):digit%5];
+ return colors[y>=split?(digit>=5?5:0):digit%5];
 }
 
 void loadAlarmSettings(){
@@ -188,7 +194,7 @@ void setPalette(uint8_t p) {
 void setBrightness(uint8_t value) {
  rawGlowTest=0;
  sunrise.stop();
- brightness=value?min(100,((int(value)+5)/10)*10):0;
+ brightness=value==1?1:value?min(100,((int(value)+5)/10)*10):0;
  if(value&&brightness==0)brightness=10;
 }
 void manualControl(){rawGlowTest=0;autoLight=false;ambientGainPermille=1000;}
@@ -499,7 +505,7 @@ void updateTouch(uint32_t now) {
    if(mode==OFF||brightness==0){wakeLighting();dimUp=true;}
    // Fall through for the first dim step.
   case TouchGestures::HOLD_STEP:
-   if(dimUp&&brightness<100)setBrightness(brightness+10);
+   if(dimUp&&brightness<100)setBrightness(brightness<10?10:brightness+10);
    if(!dimUp&&brightness>10)setBrightness(brightness-10);
    break;
   case TouchGestures::HOLD_END:dimUp=!dimUp;Serial.println("Touch: hold");break;
@@ -545,7 +551,7 @@ void printHelp() {
  Serial.println("testglow 1..10: transient raw percent after session cap; 0 ends test; no settings saved");
  Serial.println("chronos UTC_EPOCH OFFSET_MINUTES (computer USB)");
  Serial.println("mode zones|breathe|colorcycle|glitter|incendio|leviosa|solid|corners|chase|off");
- Serial.printf("brightness 0 or 10..100 (ten steps) | palette 0..%u | dragon ID | dragons | color R G B | power status | status | help\n",PRESET_COUNT-1);
+ Serial.printf("brightness 0, 1 or 10..100 (ten steps) | palette 0..%u | dragon ID | dragons | color R G B | power status | status | help\n",PRESET_COUNT-1);
 }
 void handleCommand(char* line) {
  if(networkSerialCommand(line))return;

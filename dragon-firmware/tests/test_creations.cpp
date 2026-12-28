@@ -13,39 +13,27 @@ static void checkChronos(){
  auto& settings=sunrise.settings;
  settings.validFrom=midnight;settings.validUntil=midnight+86400;
  settings.offset=-330;
- const int x[]={0,2,3,7},upper[]={1,1,4,1},lower[]={5,2,7,5};
+ const char* part[8]={
+  "LLLLRRRR","LLHHHHRR","LLHHHHRR","LLHHHHRR",
+  "LLLBBRRR","LLBBBBRR","LBBBBBRR","LBBBBBRR"
+ };
  for(int m=0;m<1440;++m){
   simulatedAlarmEpoch=midnight+(m+330)%1440*60+59;
   composeFrame(0);
   assert(estimatedMa+runtimeReserve(400)<=400);
-  // Check both sides of each centre boundary.
-  auto at=[](int x,int y){return frame[logicalIndex(x,y,wiring)];};
-  auto same=[](RGB a,RGB b){return a.r==b.r&&a.g==b.g&&a.b==b.b;};
-  for(int col=2;col<=5;++col){
-   assert(same(at(col,1),at(2,1)));
-   assert(same(at(col,2),at(2,3)));
-   assert(same(at(col,5),at(3,4)));
-   assert(same(at(col,6),at(3,7)));
-  }
-  for(int col=0;col<8;++col){
-   assert(same(at(col,0),at(col<4?0:7,1)));
-   if(col<2||col>=6)assert(same(at(col,1),at(col,0)));
-  }
-  for(int row=5;row<8;++row){
-   assert(same(at(5,row),at(4,row)));
-   assert(same(at(6,row),at(7,5))&&same(at(7,row),at(7,5)));
-   if(row>=6){
-    assert(same(at(0,row),at(0,5)));
-    for(int col=1;col<=5;++col)assert(same(at(col,row),at(3,7)));
+  for(int y=0;y<8;++y)for(int x=0;x<8;++x){
+   int digit=0;bool lower=false;
+   switch(part[y][x]){
+    case 'L': digit=m/600;lower=y>=4;break;
+    case 'R': digit=m/60%10;lower=y>=4;break;
+    case 'H': digit=m%60/10;lower=y>=2&&!(digit==5&&y==2);break;
+    case 'B': digit=m%10;lower=y>=6||y==5&&digit<5;
+              if(digit==5&&y==6)lower=false;break;
    }
-  }
-  int digits[]={m/600,m/60%10,m%60/10,m%10};
-  for(int i=0;i<4;++i){
-   RGB a=frame[logicalIndex(x[i],upper[i],wiring)],b=frame[logicalIndex(x[i],lower[i],wiring)];
-   int code=(a.r?4:0)+(a.g?2:0)+(a.b?1:0);
+   RGB c=frame[y*8+x];
+   int code=(c.r?4:0)+(c.g?2:0)+(c.b?1:0);
    const int codes[]={0,4,6,2,1};
-   assert(code==codes[digits[i]%5]);
-   assert(b.r==b.g&&b.g==b.b&&bool(b.r)==(digits[i]>=5));
+   assert(code==(lower?(digit>=5?7:0):codes[digit%5]));
   }
  }
  settings.count=1;settings.changes[0]={uint32_t(midnight+36000),-270,0};

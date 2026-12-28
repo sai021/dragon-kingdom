@@ -16,7 +16,7 @@ const zoneMap=[[8,1,1,8,9,2,2,9],[1,8,3,5,5,4,9,2],[1,8,5,5,5,5,9,2],[8,8,5,5,5,
   const errors=[];page.on('pageerror',error=>errors.push(error.message));
   let state={computerUsb:false,estimatedCeilingMa:2400,firmware:'v0.3.0-beta.2',board:'s3',connected:false,accessPoint:true,connecting:false,mode:0,hostname:'Dragon-test',ip:'192.168.1.23',message:'Ready to play',dragon:0,brightness:100,profile:0};
   let lightCurve="gentle",lightSaveFails=false;
-  let board="s3";let updateMode="retry",chunks=[],starts=[],finishes=0,aborts=0,stateReads=0,checkIntents=[];
+  let board="s3",failAlarmSave=false,failState=false;let updateMode="retry",chunks=[],starts=[],finishes=0,aborts=0,stateReads=0,checkIntents=[];
   let online={phase:0,busy:false,current:'v0.3.0-candidate',release:'',message:'Ready to check.',progress:0,channel:'release'};
   let profiles=[{id:0,name:"All",brightness:100,favorites:[]}],customs=[];
   let scanReads=0,scanWrites=0,forgot=false,generation=0,alarmGetFailures=0,heldPlay=null,playStarted=null;
@@ -54,7 +54,7 @@ const zoneMap=[[8,1,1,8,9,2,2,9],[1,8,3,5,5,4,9,2],[1,8,5,5,5,5,9,2],[8,8,5,5,5,
    if(url.pathname==='/api/alarm'){
     if(request.method()==='GET'&&alarmGetFailures!==0){if(alarmGetFailures>0)alarmGetFailures--;return route.fulfill({status:503,body:'Temporary alarm failure'})}
     if(request.method()==='POST'){
-     if(data.get('duration')==='13')return route.fulfill({status:500,body:'Alarm could not be saved. Try again.'});
+     if(failAlarmSave)return route.fulfill({status:500,body:'Alarm could not be saved. Try again.'});
      Object.assign(alarm,{enabled:data.get('enabled')==='1',minute:Number(data.get('minute')),duration:Number(data.get('duration'))});
     }return json(alarm);
    }
@@ -67,9 +67,10 @@ const zoneMap=[[8,1,1,8,9,2,2,9],[1,8,3,5,5,4,9,2],[1,8,5,5,5,5,9,2],[8,8,5,5,5,
    if(url.pathname==='/api/delete-profile'){const id=Number(data.get('id'));assert.notEqual(id,0);for(const custom of customs)if(custom.owner===id)custom.owner=0;profiles[id]=null;state.profile=0;state.dragon=0;return json({})}
    if(url.pathname==='/api/delete-custom'){const id=Number(data.get('id'));customs=customs.filter(d=>d.id!==id);for(const p of profiles)if(p)p.favorites=p.favorites.filter(value=>value!==id);if(state.dragon===id)state.dragon=0;return json({})}
    if(url.pathname==='/api/profile'){const action=data.get('action');if(action==='create'){state.profile=profiles.length;profiles.push({id:state.profile,name:data.get('name'),brightness:100,favorites:[]})}else if(action==='select')state.profile=Number(data.get('id'));else{Object.assign(profiles[state.profile],{name:data.get('name'),brightness:Number(data.get('brightness')),favorites:data.get('favorites')?data.get('favorites').split(',').map(Number):[]})}state.dragon=profiles[state.profile].favorites[0]??0;state.brightness=profiles[state.profile].brightness;state.mode=0;return json({})}
-   if(url.pathname==='/api/state'){stateReads++;return json(state)}
+   if(url.pathname==='/api/state'){stateReads++;return failState?route.fulfill({status:503,body:'Offline'}):json(state)}
    if(url.pathname==='/api/play'){
     if(heldPlay){playStarted();await heldPlay}
+    if(data.get('action')==='return')state.mode=0;
     if(data.get('action')==='dragon'){state.dragon=Number(data.get('value'));state.mode=0}
     if(data.get('action')==='effect')state.mode=data.get('value')==='chronos'?10:['zones','breathe','colorcycle','glitter','incendio','leviosa'].indexOf(data.get('value'));
     if(data.get('action')==='toggle'){state.mode=state.mode===9?0:9}
@@ -88,15 +89,15 @@ const zoneMap=[[8,1,1,8,9,2,2,9],[1,8,3,5,5,4,9,2],[1,8,5,5,5,5,9,2],[8,8,5,5,5,
    return route.fulfill({status:404,body:'Missing mock endpoint'});
   });
   await page.goto('http://dragon.test/');
-  await page.locator('#dragon:not([disabled])').waitFor();await page.waitForFunction(()=>document.querySelector('#device-firmware').textContent.includes('v0.3.0-beta.2'));assert.match(await page.textContent('#device-firmware'),/v0\.3\.0-beta\.2.*ESP32-S3/);assert.equal(await page.isVisible('#device-firmware'),true);assert.equal(await page.isVisible('#parent-controls'),false);state.board='c3';await page.evaluate(()=>refresh());assert.match(await page.textContent('#device-firmware'),/ESP32-C3/);state.board='s3';await page.evaluate(()=>refresh());
+  await page.locator('#dragon:not([disabled])').waitFor();await page.waitForFunction(()=>document.querySelector('#device-firmware').textContent.includes('v0.3.0-beta.2'));assert.match(await page.textContent('#device-firmware'),/v0\.3\.0-beta\.2.*ESP32-S3/);assert.equal(await page.locator('#connection-panel #device-firmware').count(),1);assert.equal(await page.isVisible('#parent-controls'),false);state.board='c3';await page.evaluate(()=>refresh());assert.match(await page.textContent('#device-firmware'),/ESP32-C3/);state.board='s3';await page.evaluate(()=>refresh());
   await page.locator('#save-alarm:not([disabled])').waitFor({state:'attached'});assert.equal(clockSyncs,1);
-  await page.click('#alarm summary');await page.check('#alarm-enabled');await page.fill('#alarm-time','06:30');await page.fill('#alarm-duration','30');await page.click('#save-alarm');
+  await page.click('#alarm summary');await page.check('#alarm-enabled');await page.fill('#alarm-time','06:30');await page.click('#save-alarm');
   await page.waitForFunction(()=>document.querySelector('#alarm-status').textContent.startsWith('Daily sunrise saved'));
-  assert.equal(alarm.minute,390);assert.equal(alarm.duration,30);assert.equal(alarm.enabled,true);
+  assert.equal(alarm.minute,390);assert.equal(alarm.duration,20);assert.equal(alarm.enabled,true);
   await page.fill('#alarm-time','08:15');await page.evaluate(()=>refresh());assert.equal(await page.inputValue('#alarm-time'),'08:15'); // polling preserves drafts
   await page.reload();await page.locator('#save-alarm:not([disabled])').waitFor({state:'attached'});await page.click('#alarm summary');assert.equal(await page.inputValue('#alarm-time'),'06:30');
-  await page.fill('#alarm-duration','13');await page.click('#save-alarm');await page.getByText('Alarm could not be saved. Try again.',{exact:true}).waitFor();assert.equal(alarm.duration,30);
-  await page.fill('#alarm-duration','30');await page.click('#preview-alarm');await page.locator('#stop-alarm:not([hidden])').waitFor();assert.equal(alarm.preview,true);
+  failAlarmSave=true;await page.click('#save-alarm');await page.getByText('Alarm could not be saved. Try again.',{exact:true}).waitFor();assert.equal(alarm.duration,20);
+  failAlarmSave=false;await page.click('#preview-alarm');await page.locator('#stop-alarm:not([hidden])').waitFor();assert.equal(alarm.preview,true);
   await page.click('#stop-alarm');await page.locator('#stop-alarm[hidden]').waitFor({state:'attached'});assert.equal(alarm.active,false);
   await page.uncheck('#alarm-enabled');await page.click('#save-alarm');await page.waitForFunction(()=>document.querySelector('#alarm-status').textContent.startsWith('Daily alarm is off'));assert.equal(alarm.enabled,false);
   await page.locator('#alarm').screenshot({path:path.join(root,'.tools/sunrise-alarm-phone.png')});await page.click('#alarm summary');
@@ -107,7 +108,18 @@ const zoneMap=[[8,1,1,8,9,2,2,9],[1,8,3,5,5,4,9,2],[1,8,5,5,5,5,9,2],[8,8,5,5,5,
   assert.equal(await page.textContent('#chronos-time'),'Chronos · 23:59');
   await page.locator('#chronos').screenshot({path:path.join(root,'.tools/chronos.png')});
   await page.click('#return');
-  await page.locator('#chronos').waitFor({state:'hidden'});
+  await page.locator('#chronos').waitFor({state:'hidden'});assert.equal(state.mode,0);
+  const info=page.getByRole('button',{name:'About Glow'});
+  await info.click();
+  assert.equal(await info.getAttribute('aria-expanded'),'true');
+  assert(await page.isVisible('#glow-help'));
+  await page.keyboard.press('Escape');
+  assert.equal(await info.getAttribute('aria-expanded'),'false');
+  await page.selectOption('#brightness','1');
+  await page.waitForFunction(()=>lastState?.brightness===1);
+  await page.selectOption('#brightness','100');
+  await page.waitForFunction(()=>lastState?.brightness===100);
+  await page.click('#special-moves > summary');
   await page.click('[data-effect="glitter"]');
   await page.locator('[data-effect="glitter"][aria-pressed="true"]').waitFor();
   await page.click('[data-effect="incendio"]');
@@ -159,8 +171,8 @@ const zoneMap=[[8,1,1,8,9,2,2,9],[1,8,3,5,5,4,9,2],[1,8,5,5,5,5,9,2],[8,8,5,5,5,
   assert.equal(await page.inputValue('#custom-name'),'My Spark copy');
   page.once('dialog',dialog=>dialog.accept());await page.click('#delete-custom');await page.waitForFunction(()=>!commandBusy&&draft===null);
   assert.equal(customs.length,1);assert.equal(customs[0].id,81);assert.equal(customs[0].name,'My Spark');
-  await page.check('#favorite-81');await page.selectOption('#profile-glow','40');await page.click('#save-profile');
-  await page.waitForFunction(()=>document.querySelector('#feedback').textContent==='Profile saved.');assert.deepEqual(profiles[1].favorites,[81]);assert.equal(state.brightness,40);assert.equal(await page.locator('#dragon option').count(),1);assert.equal(await page.locator('#dragon option[value="0"]').count(),0);
+  await page.check('#favorite-81');await page.selectOption('#profile-glow','50');await page.click('#save-profile');
+  await page.waitForFunction(()=>document.querySelector('#feedback').textContent==='Profile saved.');assert.deepEqual(profiles[1].favorites,[81]);assert.equal(state.brightness,50);assert.equal(await page.locator('#dragon option').count(),1);assert.equal(await page.locator('#dragon option[value="0"]').count(),0);
   await page.fill('#new-profile-name','Alex');await page.click('#new-profile');await page.waitForFunction(()=>document.querySelector('#feedback').textContent==='Your new profile is ready.');
   assert.equal(state.profile,2);assert.equal(await page.locator('#dragon option[value="81"]').count(),0);
   await page.selectOption('#profile','1');await page.waitForFunction(()=>document.querySelector('#feedback').textContent==='Profile selected.');
@@ -169,7 +181,7 @@ const zoneMap=[[8,1,1,8,9,2,2,9],[1,8,3,5,5,4,9,2],[1,8,5,5,5,5,9,2],[8,8,5,5,5,
   assert.equal(await page.locator('#dragon option[value="81"]').count(),1);
   await page.click('#profile-settings summary');page.once('dialog',dialog=>dialog.accept());await page.click('#delete-profile');await page.waitForFunction(()=>document.querySelector('#feedback').textContent==='Profile deleted. Its creations are in All.');assert.equal(state.profile,0);assert.equal(customs[0].owner,0);assert.equal(await page.locator('#dragon option').count(),3);assert.equal(await page.locator('#delete-profile').isVisible(),false);assert.equal(await page.locator('#dragon option[value="81"]').count(),1);
   await page.selectOption('#dragon','81');await page.click('#create-dragon');await page.locator('#editor:not([hidden])').waitFor();page.once('dialog',dialog=>dialog.accept());await page.click('#delete-custom');await page.waitForFunction(()=>document.querySelector('#feedback').textContent==='Custom dragon deleted.');assert.equal(customs.length,0);assert.deepEqual(profiles[0].favorites,[]);
-  await page.click('#parents summary');assert.equal(await page.isVisible('#parent-controls'),false);assert.equal(await page.isVisible('#scan'),false);await page.fill('#parent-password','wrong-password');await page.locator('#parent-login button').click();await page.waitForFunction(()=>document.querySelector('#parent-status').textContent==='Parent password did not match.');assert.equal(await page.isVisible('#parent-controls'),false);
+  await page.click('#parent-shortcut');assert.equal(await page.isVisible('#parent-controls'),false);assert.equal(await page.isVisible('#scan'),false);await page.fill('#parent-password','wrong-password');await page.locator('#parent-login button').click();await page.waitForFunction(()=>document.querySelector('#parent-status').textContent==='Parent password did not match.');assert.equal(await page.isVisible('#parent-controls'),false);
   await page.fill('#parent-password','dragon123');await page.locator('#parent-login button').click();await page.waitForFunction(()=>document.querySelector('#parent-status').textContent.includes('unlocked'));await page.waitForFunction(()=>document.querySelector('#update-board').textContent.includes('ESP32-S3'));assert.match(await page.textContent('#update-board'),/dragon-s3\.dragon\.json/);assert.equal(await page.inputValue('#parent-password'),'');assert.equal(await page.isVisible('#parent-controls'),true);assert.equal(await page.locator('#parent-controls details[open]').count(),0);await openParentSections();assert.equal(await page.locator('#parent-setup').count(),0);assert.equal(await page.isDisabled('#online-check'),true);assert.equal(await page.isVisible('#setup-internet-warning'),true);assert.equal(await page.inputValue('#update-channel'),'release');await page.selectOption('#update-channel','beta');assert.equal(await page.isVisible('#beta-warning'),true);state.connected=true;state.accessPoint=false;await page.evaluate(()=>refresh());assert.equal(await page.isDisabled('#online-check'),false);await page.click('#online-check');await page.locator('#online-install:not([hidden])').waitFor();page.once('dialog',dialog=>dialog.accept());await page.click('#online-install');await page.waitForFunction(()=>document.querySelector('#online-status').textContent.includes('25%'));assert.equal(await page.isDisabled('#update'),true);await page.click('#online-cancel');await page.waitForFunction(()=>document.querySelector('#online-status').textContent.includes('cancelled'));
   await page.waitForFunction(()=>!document.querySelector('#light-curve').disabled);
   assert.equal(await page.inputValue('#light-curve'),'gentle');
@@ -186,6 +198,9 @@ await page.click('#parent-lock');await page.waitForFunction(()=>document.querySe
   await page.fill('#wifi-password','correct-pass');await page.click('#connect');
   await page.locator('#home-address:not([hidden])').waitFor({state:'attached'});assert.equal(await page.locator('#connection-panel').evaluate(el=>el.open),false);await page.click('#connection-panel>summary');
   assert.equal(await page.locator('#home-address a').first().getAttribute('href'),'http://Dragon-test.local/');
+  failState=true;await page.evaluate(()=>refresh());assert.match(await page.textContent('#status'),/Connection lost/);
+  assert.equal(await page.locator('.status-card #home-address a').count(),2);
+  failState=false;await page.evaluate(()=>refresh());
   await page.waitForFunction(()=>document.querySelector('#wifi-password').value==='');assert.equal(await page.inputValue('#wifi-password'),'');
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
   await page.screenshot({path:path.join(root,'.tools/online-parent-phone.png'),fullPage:true});
@@ -197,23 +212,23 @@ await page.click('#parent-lock');await page.waitForFunction(()=>document.querySe
   assert.equal(forgot,true);
   // An empty saved profile must stay unavailable on a full page reload.
   state.profile=2;generation++;
-  await page.reload();await page.waitForFunction(()=>collection?.active===2&&document.querySelector('#brightness').options.length===11);
+  await page.reload();await page.waitForFunction(()=>collection?.active===2&&document.querySelector('#brightness').options.length>=6);
   assert.equal(await page.locator('#dragon').isDisabled(),true);assert.equal(await page.locator('#brightness').isDisabled(),true);
   // A transient initial alarm failure retries; clock sync can also safely hydrate the form.
   Object.assign(alarm,{enabled:true,minute:365,duration:35});alarmGetFailures=-1;
-  await page.reload();await page.waitForFunction(()=>collection!==null&&!loading&&document.querySelector('#alarm-status').textContent.startsWith('Could not load'));
+  await page.reload();await page.waitForFunction(()=>collection!==null&&!loading&&document.querySelector('#alarm-status').textContent.startsWith('Could not sync'));
   assert.equal(await page.locator('#save-alarm').isDisabled(),true);
   alarmGetFailures=0;await page.evaluate(()=>refresh());await page.waitForFunction(()=>alarmFieldsLoaded);
-  assert.equal(await page.inputValue('#alarm-time'),'06:05');assert.equal(await page.inputValue('#alarm-duration'),'35');assert.equal(await page.isChecked('#alarm-enabled'),true);
-  alarmGetFailures=-1;await page.reload();await page.waitForFunction(()=>collection!==null&&!loading&&document.querySelector('#alarm-status').textContent.startsWith('Could not load'));
+  assert.equal(await page.inputValue('#alarm-time'),'06:05');assert.equal(alarm.duration,35);assert.equal(await page.isChecked('#alarm-enabled'),true);
+  alarmGetFailures=-1;await page.reload();await page.waitForFunction(()=>collection!==null&&!loading&&document.querySelector('#alarm-status').textContent.startsWith('Could not sync'));
   await page.click('#alarm summary');await page.click('#sync-alarm');await page.waitForFunction(()=>!commandBusy&&alarmFieldsLoaded);
-  assert.equal(await page.inputValue('#alarm-time'),'06:05');assert.equal(await page.inputValue('#alarm-duration'),'35');assert.equal(await page.isChecked('#alarm-enabled'),true);
+  assert.equal(await page.inputValue('#alarm-time'),'06:05');assert.equal(alarm.duration,35);assert.equal(await page.isChecked('#alarm-enabled'),true);
   alarmGetFailures=0;
   // A pending play request visibly disables conflicting controls; a synthetic
   // onchange is also rejected without leaving a misleading selected profile.
   state.profile=0;generation++;await page.reload();await page.waitForFunction(()=>collection?.active===0&&alarmFieldsLoaded);
   let releasePlay;heldPlay=new Promise(resolve=>releasePlay=resolve);const started=new Promise(resolve=>playStarted=resolve);
-  await page.click('[data-effect="glitter"]');await started;
+  await page.locator('#special-moves').evaluate(el=>el.open=true);await page.click('[data-effect="glitter"]');await started;
   assert.equal(await page.locator('#profile').isDisabled(),true);assert.equal(await page.locator('#busy-status').isVisible(),true);
   await page.evaluate(()=>{const node=document.querySelector('#profile');node.value='2';node.dispatchEvent(new Event('change',{bubbles:true}))});
   assert.equal(await page.inputValue('#profile'),'0');assert.equal(state.profile,0);
@@ -225,15 +240,15 @@ await page.click('#parent-lock');await page.waitForFunction(()=>document.querySe
   assert.equal(await page.inputValue('#custom-name'),'Unsaved draft');assert.equal(await page.locator('#editor').isVisible(),true);assert.equal(customs.length,0);
   // Collapsed connection panel preserves its open state while polling; power is firmware reported.
   assert.equal(await page.locator('#connection-panel').evaluate(el=>el.open),false);
-  await page.click('#connection-panel>summary');state.computerUsb=true;state.estimatedCeilingMa=400;await page.evaluate(()=>refresh());assert.match(await page.textContent('#power-status'),/computer USB.*400 mA/);assert.equal(await page.locator('#connection-panel').evaluate(el=>el.open),true);
-  state.computerUsb=false;state.estimatedCeilingMa=2400;await page.evaluate(()=>refresh());assert.match(await page.textContent('#power-status'),/product supply.*2,400 mA/);
+  await page.click('#connection-panel>summary');state.computerUsb=true;state.estimatedCeilingMa=400;await page.evaluate(()=>refresh());assert.match(await page.textContent('#power-status'),/Computer USB.*400 mA/);assert.equal(await page.locator('#connection-panel').evaluate(el=>el.open),true);
+  state.computerUsb=false;state.estimatedCeilingMa=2400;await page.evaluate(()=>refresh());assert.match(await page.textContent('#power-status'),/External supply.*2,400 mA/);
   // Shipping controls: visibility suppression, explicit intent, retry identity and cancellation.
   await page.reload();await page.waitForFunction(()=>collection!==null&&pollTimer&&!loading);
   await page.evaluate(()=>{clearTimeout(pollTimer);Object.defineProperty(document,'hidden',{configurable:true,get:()=>true})});
   const readsBefore=stateReads;await page.evaluate(()=>refresh());assert.equal(stateReads,readsBefore);
   await page.evaluate(()=>{Object.defineProperty(document,'hidden',{configurable:true,get:()=>false});document.dispatchEvent(new Event('visibilitychange'))});
   await page.waitForFunction(()=>!loading);assert(stateReads>readsBefore);
-  await page.click('#parents summary');await page.fill('#parent-password','dragon123');await page.locator('#parent-login button').click();await page.waitForFunction(()=>parentToken&&!loading);await openParentSections();
+  await page.click('#parent-shortcut');await page.fill('#parent-password','dragon123');await page.locator('#parent-login button').click();await page.waitForFunction(()=>parentToken&&!loading);await openParentSections();
   state.connected=true;state.accessPoint=false;await page.evaluate(()=>refresh());
   await page.click('#online-check');await page.locator('#online-install:not([hidden])').waitFor();assert.equal(checkIntents.at(-1),'upgrade');
   await page.check('#return-release');assert.equal(await page.isVisible('#online-install'),false);

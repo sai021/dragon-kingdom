@@ -1,32 +1,62 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#19182d"><title>Dragon Kingdom</title>
 <style>
-*{box-sizing:border-box}[hidden]{display:none!important}body{font:18px system-ui,sans-serif;background:#19182d;color:#fff9ef;max-width:560px;margin:auto;padding:22px 18px 40px}h1{font-size:38px;color:#ffda8e;margin:8px 0}h2{font-size:24px;margin:0 0 16px}p{line-height:1.5}.eyebrow{color:#ffda8e;font-size:13px;font-weight:650;letter-spacing:2.2px;margin:0;opacity:.92}section,details{background:#292740;padding:20px;border-radius:22px;margin:20px 0}button,input,select{font:inherit;min-height:52px;padding:13px;border-radius:14px;border:0;width:100%}input,select{background:#fff9ef;color:#19182d;margin:7px 0 16px}button{background:#c2edf0;color:#19182d;cursor:pointer;font-weight:650}button:disabled{opacity:.55;cursor:wait}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #ffda8e;outline-offset:3px}.magic{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0 16px}.magic button{min-height:88px}.magic span{display:block;font-size:28px;margin-bottom:4px}.fire{background:#ffd0a9}.glitter{background:#e1ceff}.magic button[aria-pressed=true]{box-shadow:inset 0 0 0 3px #ffda8e}.secondary{background:#45415e;color:#fff9ef;margin:12px 0}label{display:block}small{display:block;color:#cecbdf;font-size:14px;line-height:1.6}.status{font-size:15px;color:#d4f3ed;min-height:44px}.notice{background:#36314b;padding:14px;border-radius:14px;font-size:16px}summary{cursor:pointer;font-weight:650;min-height:32px}.parent{padding-top:20px}a{color:#c2edf0;overflow-wrap:anywhere}.check{display:flex;align-items:center;gap:10px;margin-bottom:18px}.check input{flex:0 0 22px;width:22px;height:22px;min-height:22px;padding:0;margin:0;accent-color:#c2edf0}.check{min-height:44px;font-size:16px}#parent-controls>details{padding:14px;margin:14px 0;background:#34304c;border-radius:16px}#parent-controls>details>summary{line-height:1.4}#parent-controls .section-content{padding-top:16px}#parent-controls button+button{margin-top:12px}#parent-controls h2{margin-top:28px}#parent-controls ol{padding-left:22px;line-height:1.5}#parent-controls li{margin-bottom:12px}#parent-controls .check{margin:16px 0}.check label{font-size:15px}hr{border:0;border-top:1px solid #45415e;margin:22px 0}
+*{box-sizing:border-box}[hidden]{display:none!important}body{font:18px system-ui,sans-serif;background:#19182d;color:#fff9ef;max-width:560px;margin:auto;padding:22px 18px 40px}h1{font-size:38px;color:#ffda8e;margin:8px 0}h2{font-size:24px;margin:0 0 16px}p{line-height:1.5}section,details{background:#292740;padding:20px;border-radius:22px;margin:20px 0}button,input,select{font:inherit;min-height:52px;padding:13px;border-radius:14px;border:0;width:100%}input,select{background:#fff9ef;color:#19182d;margin:7px 0 16px}button{background:#c2edf0;color:#19182d;cursor:pointer;font-weight:650}button:disabled{opacity:.55;cursor:wait}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #ffda8e;outline-offset:3px}.magic{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0 16px}.magic button{min-height:88px}.magic span{display:block;font-size:28px;margin-bottom:4px}.fire{background:#ffd0a9}.glitter{background:#e1ceff}.magic button[aria-pressed=true]{box-shadow:inset 0 0 0 3px #ffda8e}.secondary{background:#45415e;color:#fff9ef;margin:12px 0}label{display:block}small{display:block;color:#cecbdf;font-size:14px;line-height:1.6}.status{font-size:15px;color:#d4f3ed;min-height:44px}.notice{background:#36314b;padding:14px;border-radius:14px;font-size:16px}summary{cursor:pointer;font-weight:650;min-height:32px}.parent{padding-top:20px}a{color:#c2edf0;overflow-wrap:anywhere}.check{display:flex;align-items:center;gap:10px;margin-bottom:18px}.check input{flex:0 0 22px;width:22px;height:22px;min-height:22px;padding:0;margin:0;accent-color:#c2edf0}.check{min-height:44px;font-size:16px}#parent-controls>details{padding:14px;margin:14px 0;background:#34304c;border-radius:16px}#parent-controls>details>summary{line-height:1.4}#parent-controls .section-content{padding-top:16px}#parent-controls button+button{margin-top:12px}#parent-controls h2{margin-top:28px}#parent-controls ol{padding-left:22px;line-height:1.5}#parent-controls li{margin-bottom:12px}#parent-controls .check{margin:16px 0}.check label{font-size:15px}hr{border:0;border-top:1px solid #45415e;margin:22px 0}
+
+.status-card{padding:14px 16px;margin:12px 0}.status-card h2{font-size:18px;margin:0 0 4px}
+.status-card p{margin:4px 0;font-size:14px}.status-actions{display:flex;gap:6px 14px;align-items:center;flex-wrap:wrap;margin-top:8px;font-size:13px}
+.status-actions button,.info{width:auto;min-height:32px;padding:4px 9px;border-radius:9px;background:#45415e;color:#fff9ef;font-size:13px}
+#connection-panel,#special-moves{padding:8px 12px;margin:8px 0;background:#34304c;border-radius:12px}
+#connection-panel{padding:0;background:none}#connection-panel summary{font-size:13px;color:#cecbdf;min-height:28px;padding-top:5px}
+#chronos{background:#34304c;text-align:center;margin:8px 0;padding:12px;border-radius:14px}
+#chronos-face{width:80%;max-width:240px}#chronos .label-row{justify-content:center}#chronos h3{margin:0;font-size:18px}
+.label-row{display:flex;align-items:center;gap:8px;margin:12px 0 4px}.help{position:relative;display:inline-flex}.info{min-width:32px}
+.tip{display:none;position:absolute;z-index:3;top:100%;width:min(240px,68vw);padding:10px 12px;text-align:left;background:#19182d;border:1px solid #766d94;border-radius:9px;box-shadow:0 4px 14px #151320}
+.help:hover .tip,.info:focus-visible + .tip,.info[aria-expanded=true] + .tip{display:block}#chronos .tip{right:0}
+.profile-fields{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:10px}
+#profile-settings h3{font-size:16px;margin:8px 0}
 </style></head><body>
-<p class="eyebrow">THE CARE &amp; TRAINING OF YOUR WALL DRAGON</p><h1>Dragon Kingdom</h1>
-<small id="device-firmware" aria-live="polite">Checking installed firmware…</small>
-<p id="status" class="status" role="status" aria-live="polite">Waking your dragon…</p>
-<p id="setup-internet-warning" class="notice" hidden>This dragon setup Wi-Fi has no internet. Stay connected to control your dragon. Switch to home Wi-Fi or mobile data when you need the internet.</p>
-<details id="connection-panel"><summary>Connection &amp; power</summary><p id="power-status" role="status">Checking power mode…</p><small>The startup limit is an estimate, not a measured supply rating.</small><p id="home-address" class="notice" role="status" aria-live="polite" hidden></p></details>
+<h1>Dragon Kingdom</h1>
+<section class="status-card" aria-labelledby="status-label">
+<h2 id="status-label">Status</h2>
+<div role="status" aria-live="polite">
+<p id="status">Waking your dragon…</p>
+<p id="setup-internet-warning" hidden></p>
+<p id="home-address" hidden></p>
+</div>
+<div class="status-actions">
+<a href="https://sai021.github.io/dragon-kingdom/manual.pdf" target="_blank" rel="noopener">The care &amp; training of your wall dragon</a>
+<button id="parent-shortcut" type="button" aria-controls="parents">Parent mode</button>
+</div>
+<details id="connection-panel"><summary>Connection &amp; power</summary>
+<p id="device-firmware">Checking firmware…</p>
+<p id="power-status">Checking power…</p>
+</details>
+</section>
 <p id="feedback" class="notice" role="status" aria-live="polite" hidden></p>
 <p id="busy-status" class="status" role="status" hidden>Please wait for your dragon…</p>
 <section aria-labelledby="play-title"><h2 id="play-title">Let's play</h2>
 <label for="profile">My profile</label><select id="profile" disabled></select><label for="dragon">My dragon</label><select id="dragon" disabled></select>
-<div class="magic" aria-label="Dragon magic">
+<details id="special-moves"><summary>Special moves</summary>
+<div class="magic" aria-label="Special moves">
 <button class="glitter" data-effect="glitter" aria-pressed="false"><span aria-hidden="true">✨</span>Glitter</button>
 <button class="fire" data-effect="incendio" aria-pressed="false"><span aria-hidden="true">🔥</span>Fire</button>
 <button data-effect="breathe" aria-pressed="false"><span aria-hidden="true">🌙</span>Breathe</button>
 <button data-effect="colorcycle" aria-pressed="false"><span aria-hidden="true">🌈</span>Rainbow</button></div>
+</details>
 <button data-effect="chronos" aria-pressed="false">Chronos · Dragon clock</button>
-<div id="chronos" hidden style="text-align:center">
-<h3 id="chronos-time"></h3>
-<canvas id="chronos-face" width="320" height="320" style="width:80%;max-width:240px" role="img" aria-label="Chronos colour guide"></canvas>
-<p>Read the four digits in order<br>Left wing · Head · Body · Right wing</p>
-<small>Off 0 · Red 1 · Yellow 2 · Green 3 · Blue 4<br>Read the colour above. White below adds 5. The horns go with the upper face, the tail with the lower body. At midnight the dragon goes dark for one minute.</small>
+<div id="chronos" hidden>
+<div class="label-row"><h3 id="chronos-time"></h3><span class="help"><button type="button" class="info" aria-label="How to read Chronos" aria-controls="chronos-help" aria-expanded="false">i</button><small class="tip" id="chronos-help">
+<strong>Hours:</strong> left wing, then right wing.<br><strong>Minutes:</strong> head, then body and tail.<br>
+Off 0 · Red 1 · Yellow 2 · Green 3 · Blue 4. White below adds 5. At midnight the dragon goes dark for one minute.
+</small></span></div>
+<canvas id="chronos-face" width="320" height="320" role="img" aria-label="Chronos colour guide"></canvas>
 </div>
-<button id="return" class="secondary">Back to my dragon</button><button id="sleep">Put dragon to sleep</button>
-<label for="brightness" style="margin-top:20px">Glow</label><select id="brightness" disabled></select>
-<small>Your dragon gently adjusts from a very low night glow (about 1%) up to its 80% channel-drive cap. Glow is your personal limit: 100% allows all available brightness. Artwork and available power can reduce actual output. Use Sleep to turn it off.</small><button id="create-dragon" class="secondary">Make a dragon</button></section>
+<button id="return" class="secondary" hidden>Back to my dragon</button>
+<div class="label-row"><label for="brightness">Glow</label><span class="help"><button type="button" class="info" aria-label="About Glow" aria-controls="glow-help" aria-expanded="false">i</button><small class="tip" id="glow-help">Your dragon adjusts to the room, from a very low night glow (about 1%) up to its 80% channel limit. Glow sets your personal limit. 100% allows all available brightness. Use Sleep to turn it off.</small></span></div>
+<select id="brightness" disabled></select>
+<button id="sleep">Put dragon to sleep</button>
+<button id="create-dragon" class="secondary">Make a dragon</button></section>
 <section id="editor" hidden><h2>Make or edit your dragon</h2><small>Tap a body part on the dragon, or choose Dragon part below. Pick its colour and magic, then save to see it on your wall. The picture is a colour guide.</small>
 <canvas id="preview" width="320" height="320" style="width:100%;max-width:320px;display:block;margin:14px auto 10px;border-radius:16px;touch-action:manipulation" role="img" aria-label="Dragon colour preview. Tap a body part or use Dragon part below."></canvas>
 <label for="starting-dragon">Start from</label><select id="starting-dragon"></select><label for="custom-name">Dragon name</label><input id="custom-name" maxlength="32">
@@ -36,18 +66,16 @@
 <label for="region-effect">Magic on this part</label><select id="region-effect"><option value="keep">Existing magic</option><option value="none">Still</option><option value="0">Rainbow</option><option value="1">Breathe</option><option value="2">Shimmer</option><option value="3">Glitter</option></select>
 <button id="save-custom">Save my dragon</button><button id="copy-custom" class="secondary">Save a new copy</button><button id="cancel-custom" class="secondary">Cancel</button><button id="delete-custom" class="secondary" hidden>Delete this custom dragon</button>
 </section>
-<details id="profile-settings"><summary>My favourites &amp; starting glow</summary><div class="parent"><label for="profile-name">Profile name</label><input id="profile-name" maxlength="32"><label for="profile-glow">Starting glow</label><select id="profile-glow"></select><p id="favorites-help">Choose up to 12 favourites. Patting your dragon cycles through them in the order you choose. The first greets you at startup.</p><p id="favorite-order" class="status"></p><input id="favorite-search" type="search" placeholder="Search dragons by name…" aria-label="Search dragons by name" hidden><small id="favorite-search-status" role="status" aria-live="polite" hidden></small><div id="favorites" style="max-height:280px;overflow:auto"></div><button id="save-profile">Save profile</button><button id="delete-profile" class="secondary" hidden>Delete this profile</button><hr><label for="new-profile-name">New profile name</label><input id="new-profile-name" maxlength="32"><button id="new-profile">Add profile</button></div></details>
+<details id="profile-settings"><summary>My favourites &amp; starting glow</summary><div class="parent"><h3>Profile settings</h3><div class="profile-fields"><div><label for="profile-name">Profile name</label><input id="profile-name" maxlength="32"></div><div><label for="profile-glow">Starting glow</label><select id="profile-glow"></select></div></div><h3 id="favorites-title">Favourites</h3><p id="favorites-help">Choose up to 12 favourites. Patting your dragon cycles through them in the order you choose. The first greets you at startup.</p><p id="favorite-order" class="status"></p><input id="favorite-search" type="search" placeholder="Search dragons by name…" aria-label="Search dragons by name" hidden><small id="favorite-search-status" role="status" aria-live="polite" hidden></small><div id="favorites" style="max-height:280px;overflow:auto"></div><button id="save-profile">Save profile</button><button id="delete-profile" class="secondary" hidden>Delete this profile</button><hr><h3>Add another profile</h3><label for="new-profile-name">New profile name</label><input id="new-profile-name" maxlength="32"><button id="new-profile">Add profile</button></div></details>
 <details id="alarm"><summary>Sunrise alarm</summary><div class="parent">
 <p>Rooster duty (without the crowing). Your dragon's wings slowly warm the wall from deep ember-orange to morning gold.</p>
 <form id="alarm-form"><div class="check"><input id="alarm-enabled" type="checkbox"><label for="alarm-enabled">Wake me every day</label></div>
 <label for="alarm-time">Wake-up time</label><input id="alarm-time" type="time" value="07:00" required>
-<label for="alarm-duration">Sunrise length (minutes)</label><input id="alarm-duration" type="number" min="1" max="120" step="1" value="20" required>
-<small>The sunrise starts this many minutes before your wake-up time. It works while the dragon is asleep and holds its morning glow for 30 minutes afterwards, then returns to your previous lighting.</small>
+<small>A new alarm starts its sunrise 20 minutes before your wake-up time. It works while the dragon is asleep and holds its morning glow for 30 minutes afterwards, then returns to your previous lighting.</small>
 <button id="save-alarm" style="margin-top:16px" disabled>Save alarm</button></form>
 <p id="alarm-status" class="status" role="status" aria-live="polite">Loading alarm…</p>
 <button id="preview-alarm" class="secondary">Try a 30-second sunrise</button><button id="stop-alarm" class="secondary" hidden>Stop sunrise</button>
-<p id="clock-status" role="status">Clock sync pending. Without home Wi-Fi, open this page after each power loss.</p>
-<button id="sync-alarm" class="secondary">Set clock from my phone</button>
+<button id="sync-alarm" class="secondary" hidden>Set clock from my phone</button>
 <small>Keep your dragon powered for its alarm. Saving borrows your phone's time and daylight-saving rules. After a power cut, it needs internet time or this page opened again. A pat or play button stops the current sunrise.</small>
 </div></details>
 <details id="rotation"><summary>Automatic dragon rotation</summary><form id="rotation-form">
@@ -110,8 +138,9 @@ function phoneClock(){
 function renderAlarm(state,fields=false){
  alarmState=state;
  if(!$('#chronos').hidden)showChronos(state);
- if(fields){alarmFieldsLoaded=true;$('#alarm-enabled').checked=state.enabled;$('#alarm-time').value=String(Math.floor(state.minute/60)).padStart(2,'0')+':'+String(state.minute%60).padStart(2,'0');$('#alarm-duration').value=state.duration}
+ if(fields){alarmFieldsLoaded=true;$('#alarm-enabled').checked=state.enabled;$('#alarm-time').value=String(Math.floor(state.minute/60)).padStart(2,'0')+':'+String(state.minute%60).padStart(2,'0')}
  $('#stop-alarm').hidden=!state.active;
+ $('#sync-alarm').hidden=state.clockReady;
  if(state.active){$('#sleep').textContent='Stop sunrise';for(const button of document.querySelectorAll('[data-effect]'))button.setAttribute('aria-pressed','false')}
  $('#alarm-status').textContent=state.active?(state.preview?'Preview sunrise':'Sunrise')+' · '+state.progress+'% glow':!state.clockReady?'Clock needs setting. Open this page or tap Set clock from my phone.':state.enabled?'Daily sunrise saved. Your dragon is ready for wake-up.':'Daily alarm is off. You can still try a sunrise.';
 }
@@ -123,7 +152,7 @@ function updateControls(){
  for(const id of ['save-custom','copy-custom','delete-custom','cancel-custom','starting-dragon','region','region-color','region-effect','reset-color','custom-name'])$('#'+id).disabled=commandBusy||!draft;
  for(const id of ['preview-alarm','stop-alarm','sync-alarm'])$('#'+id).disabled=commandBusy||alarmLoading||!ready;
  $('#save-alarm').disabled=commandBusy||alarmLoading||!alarmFieldsLoaded;
- for(const id of ['alarm-enabled','alarm-time','alarm-duration'])$('#'+id).disabled=commandBusy||!alarmFieldsLoaded;
+ for(const id of ['alarm-enabled','alarm-time'])$('#'+id).disabled=commandBusy||!alarmFieldsLoaded;
  $('#scan').disabled=$('#connect').disabled=commandBusy||scanBusy||Boolean(lastState?.connecting);
  $('#online-check').disabled=commandBusy||Boolean(onlineState?.busy)||(!lastState?.connected||Boolean(lastState?.accessPoint));
  $('#online-install').disabled=commandBusy||(!lastState?.connected||Boolean(lastState?.accessPoint));
@@ -133,8 +162,8 @@ function updateControls(){
 function setCommandBusy(value){commandBusy=value;updateControls()}
 async function loadAlarm(){
  alarmLoading=true;updateControls();
- try{renderAlarm(await request('/api/alarm'),true);renderAlarm(await request('/api/alarm/clock',phoneClock()));$('#clock-status').textContent='Clock synced from your phone.';updateControls()}
- catch(error){$('#alarm-status').textContent='Could not load the alarm. '+error.message}finally{alarmLoading=false;updateControls()}
+ try{renderAlarm(await request('/api/alarm'),true);renderAlarm(await request('/api/alarm/clock',phoneClock()))}
+ catch(error){$('#sync-alarm').hidden=Boolean(alarmState?.clockReady);$('#alarm-status').textContent='Could not sync the alarm. '+error.message}finally{alarmLoading=false;updateControls()}
 }
 async function alarmAction(path,data){
  if(commandBusy||alarmLoading)return;setCommandBusy(true);$('#save-alarm').disabled=true;
@@ -149,40 +178,76 @@ async function request(path,data){
  try{const options={signal:controller.signal,cache:'no-store',headers:parentToken?{'X-Dragon-Parent':parentToken}:{}};if(data){options.method='POST';options.headers={...options.headers,'X-Dragon-Request':'1'};options.body=new URLSearchParams(data)}const response=await fetch(path,options);if(response.status===401){lockParent('Parent settings are locked. Enter your password to continue.')}if(!response.ok)throw Error(await response.text());return await response.json()}finally{clearTimeout(timer)}
 }
 function render(state){
- const ceiling=Number(state.estimatedCeilingMa);$('#power-status').textContent=(state.computerUsb===true?'Power mode: computer USB':state.computerUsb===false?'Power mode: product supply (no computer USB detected)':'Power mode unavailable on this firmware')+(Number.isFinite(ceiling)?'. Startup limit: '+ceiling.toLocaleString()+' mA (estimated).':'.');
+ const ceiling=Number(state.estimatedCeilingMa);
+ const supply=state.computerUsb===true?'Computer USB':state.computerUsb===false?'External supply':'Supply unknown';
+ $('#power-status').textContent='Power mode: '+supply+(Number.isFinite(ceiling)?' '+ceiling.toLocaleString()+' mA (estimated).':'.');
  const board=firmwareBoards[state.board];$('#device-firmware').textContent=state.firmware?'Firmware '+state.firmware+(board?' · '+board.name:''):'Firmware version unavailable. Reconnect to your dragon.';
  $('#setup-internet-warning').hidden=!state.accessPoint;$('#setup-internet-warning').textContent=state.connected?'Your dragon joined home Wi-Fi and its setup network is closing. Rejoin home Wi-Fi to continue with internet access.':'This dragon setup Wi-Fi has no internet. Stay connected to control your dragon. Switch to home Wi-Fi or mobile data when you need the internet.';
  if(lastState&&state.profile!==undefined&&state.profile!==lastState.profile)reloadCollection();lastState=state;$('#status').textContent=state.connecting?'Connecting to home Wi-Fi…':state.connected?'Your dragon is on home Wi-Fi. Ready to play!':state.accessPoint?'Connected directly to your dragon. Ready to play!':'Home Wi-Fi is unavailable. Touch play still works.';
- if(document.activeElement!==$('#dragon')&&Array.from($('#dragon').options).some(option=>option.value===String(state.dragon)))$('#dragon').value=state.dragon;if(document.activeElement!==$('#brightness'))$('#brightness').value=state.brightness;
+ if(document.activeElement!==$('#dragon')&&Array.from($('#dragon').options).some(option=>option.value===String(state.dragon)))$('#dragon').value=state.dragon;if(document.activeElement!==$('#brightness'))setGlowOptions($('#brightness'),state.brightness);
  const asleep=state.mode===9||state.brightness===0;$('#sleep').textContent=asleep?'Wake my dragon':'Put dragon to sleep';
  for(const button of document.querySelectorAll('[data-effect]'))button.setAttribute('aria-pressed',String(!asleep&&effects[state.mode]===button.dataset.effect));
  $('#chronos').hidden=asleep||effects[state.mode]!=='chronos';
+ $('#return').hidden=asleep||state.mode===0;
  if(!$('#chronos').hidden&&alarmState)showChronos(alarmState);
  if(typeof updateCreateButtonLabel==='function')updateCreateButtonLabel();
  updateControls();
  $('#connect-status').textContent=state.connecting?'Connecting… up to 60 seconds. Your phone may briefly disconnect during a radio channel change.':state.connected?(state.accessPoint?'Connected successfully. Setup Wi-Fi closes shortly; join home Wi-Fi and open the address above.':'Connected to home Wi-Fi. Use the saved home address above.'):state.message;
  if(state.message.startsWith('Could not')||state.message.includes('could not be saved'))feedback(state.message);
- if(state.connected){const hostname='http://'+state.hostname+'.local/',ip='http://'+state.ip+'/';try{localStorage.setItem('dragon-home',JSON.stringify({hostname,ip}))}catch(e){}showHomeAddress({hostname,ip})}
+ if(state.connected){const hostname='http://'+state.hostname+'.local/',ip='http://'+state.ip+'/';try{localStorage.setItem('dragon-home',JSON.stringify({hostname,ip}))}catch(e){}showHomeAddress({hostname,ip})}else $('#home-address').hidden=true;
 }
 function showHomeAddress(home){
  const box=$('#home-address');if(box.dataset.hostname===home.hostname&&box.dataset.ip===home.ip&&!box.hidden)return;
  box.dataset.hostname=home.hostname;box.dataset.ip=home.ip;box.hidden=false;
- box.replaceChildren(document.createTextNode('On home Wi-Fi, open and bookmark: '));
- const link=document.createElement('a');link.textContent=home.hostname;link.href=home.hostname;box.append(link);
- box.append(document.createElement('br'),document.createTextNode('If that does not open, try: '));
- const fallback=document.createElement('a');fallback.textContent=home.ip;fallback.href=home.ip;box.append(fallback);
- box.append(document.createElement('br'),document.createTextNode('Rejoin your home Wi-Fi first. The bookmark name stays the same if the router changes the numeric address.'));
+ box.replaceChildren(document.createTextNode('On home Wi-Fi, bookmark '));
+ const link=document.createElement('a');link.textContent=new URL(home.hostname).host;link.href=home.hostname;box.append(link);
+ box.append(document.createElement('br'),document.createTextNode('If the bookmark fails, try '));
+ const fallback=document.createElement('a');fallback.textContent=new URL(home.ip).host;fallback.href=home.ip;box.append(fallback);
 }
 let pollFailures=0;
 async function refresh(){
- if(document.hidden||loading||commandBusy)return;loading=true;
- try{render(await request('/api/state'));if(parentToken)try{renderOnline(await request('/api/update/online'))}catch(e){$('#online-status').textContent=e.message}if(alarmFieldsLoaded)renderAlarm(await request('/api/alarm'));else await loadAlarm();pollFailures=0}catch(error){pollFailures=Math.min(pollFailures+1,4);$('#status').textContent='Connection lost. If joining Wi-Fi, wait up to 60 seconds: a channel change can briefly disconnect your phone. On success join home Wi-Fi and open the saved address; on failure rejoin the dragon network. Power cycle to reopen setup Wi-Fi.';try{const home=JSON.parse(localStorage.getItem('dragon-home'));if(home)showHomeAddress(home)}catch(e){}}finally{loading=false}
+ if(document.hidden||loading||commandBusy)return;
+ loading=true;
+ try{
+  let state;
+  try{state=await request('/api/state')}catch(error){
+   pollFailures=Math.min(pollFailures+1,4);
+   $('#status').textContent='Connection lost. If joining Wi-Fi, wait up to 60 seconds, then rejoin home Wi-Fi. If the join failed, rejoin the dragon setup network. Restart the lamp to reopen setup Wi-Fi.';
+   try{const home=JSON.parse(localStorage.getItem('dragon-home'));if(home)showHomeAddress(home)}catch(e){}
+   return;
+  }
+  render(state);pollFailures=0;
+  if(parentToken)try{renderOnline(await request('/api/update/online'))}catch(e){$('#online-status').textContent=e.message}
+  if(alarmFieldsLoaded)try{renderAlarm(await request('/api/alarm'))}catch(e){$('#alarm-status').textContent='Could not refresh the alarm. '+e.message}
+  else await loadAlarm();
+ }finally{loading=false}
 }
-async function play(action,value){if(commandBusy)return;setCommandBusy(true);feedback('');try{if(action==='effect'&&value==='chronos')renderAlarm(await request('/api/alarm/clock',phoneClock()));await request('/api/play',{action,value});render(await request('/api/state'))}catch(error){feedback('Could not reach your dragon. '+error.message)}finally{setCommandBusy(false)}}
+async function play(action,value){if(commandBusy)return;setCommandBusy(true);feedback('');try{if(action==='effect'&&value==='chronos'&&!alarmState?.clockReady)renderAlarm(await request('/api/alarm/clock',phoneClock()));await request('/api/play',{action,value});render(await request('/api/state'))}catch(error){feedback('Could not reach your dragon. '+error.message)}finally{setCommandBusy(false)}}
+function setGlowOptions(select,value,starting=false){
+ const levels=starting?[10,30,50,70,100]:[1,10,30,50,70,100];
+ if(Number.isInteger(value)&&!levels.includes(value))levels.push(value);
+ levels.sort((a,b)=>a-b);
+ if(select.value===String(value)&&select.options.length===levels.length&&levels.every((n,i)=>String(n)===select.options[i].value))return;
+ select.replaceChildren(...levels.map(n=>new Option(n?n+'%':'Off',n)));
+ select.value=value;
+}
+document.addEventListener('click',event=>{
+ const button=event.target.closest('.info');
+ for(const info of document.querySelectorAll('.info')){
+  info.setAttribute('aria-expanded',String(info===button&&info.getAttribute('aria-expanded')!=='true'));
+ }
+});
+document.addEventListener('keydown',event=>{
+ if(event.key==='Escape')for(const info of document.querySelectorAll('.info'))info.setAttribute('aria-expanded','false');
+});
+$('#parent-shortcut').onclick=()=>{
+ const settings=$('#parents');settings.open=true;settings.scrollIntoView({block:'start'});
+ (parentToken?settings.querySelector('summary'):$('#parent-password')).focus({preventScroll:true});
+};
 $('#dragon').onchange=event=>play('dragon',event.target.value);$('#brightness').onchange=event=>play('brightness',event.target.value);
 for(const button of document.querySelectorAll('[data-effect]'))button.onclick=()=>play('effect',button.dataset.effect);
-$('#return').onclick=()=>play('effect','zones');$('#sleep').onclick=()=>play('toggle','1');$('#show-password').onchange=event=>$('#wifi-password').type=event.target.checked?'text':'password';
-$('#alarm-form').onsubmit=event=>{event.preventDefault();const [hour,minute]=$('#alarm-time').value.split(':').map(Number);alarmAction('/api/alarm',{...phoneClock(),enabled:$('#alarm-enabled').checked?1:0,minute:hour*60+minute,duration:$('#alarm-duration').value})};
+$('#return').onclick=()=>play('return','');$('#sleep').onclick=()=>play('toggle','1');$('#show-password').onchange=event=>$('#wifi-password').type=event.target.checked?'text':'password';
+$('#alarm-form').onsubmit=event=>{event.preventDefault();const [hour,minute]=$('#alarm-time').value.split(':').map(Number);alarmAction('/api/alarm',{...phoneClock(),enabled:$('#alarm-enabled').checked?1:0,minute:hour*60+minute,duration:20})};
 $('#preview-alarm').onclick=()=>alarmAction('/api/alarm/preview',{});$('#stop-alarm').onclick=()=>alarmAction('/api/alarm/stop',{});$('#sync-alarm').onclick=()=>alarmAction('/api/alarm/clock',phoneClock());
 $('#wifi').onsubmit=async event=>{event.preventDefault();if(commandBusy||lastState?.connecting)return;setCommandBusy(true);feedback('');$('#connect').disabled=true;try{await request('/api/wifi',Object.fromEntries(new FormData(event.target)));$('#wifi-password').value='';render(await request('/api/state'))}catch(error){feedback(error.message)}finally{setCommandBusy(false);$('#connect').disabled=Boolean(lastState?.connecting)}};
 $('#scan').onclick=async()=>{
@@ -191,7 +256,7 @@ $('#scan').onclick=async()=>{
 };
 $('#forget').onclick=async()=>{if(commandBusy||!confirm('Forget home Wi-Fi? Power cycle afterwards to open the dragon network.'))return;setCommandBusy(true);try{await request('/api/forget-wifi',{});feedback('Home Wi-Fi forgotten. Power cycle, then join the dragon network using your setup card.');$('#home-address').hidden=true;try{localStorage.removeItem('dragon-home')}catch(e){}}catch(error){feedback(error.message)}finally{setCommandBusy(false)}};
 async function initialize(){
- try{const dragons=await request('/api/dragons?catalog=1');await loadLibrary(dragons);$('#brightness').replaceChildren();for(let value=0;value<=100;value+=10){const option=document.createElement('option');option.value=value;option.textContent=value?value+'%':'Off';$('#brightness').append(option)}updateControls();await loadAlarm();await refresh();try{const r=await request('/api/rotation');$('#rotate-enabled').checked=Boolean(r.enabled);$('#rotate-seconds').value=r.seconds;$('#rotate-order').value=r.shuffle}catch(e){}}catch(error){feedback('Could not load your dragons. Reconnect and refresh this page.')}
+ try{const dragons=await request('/api/dragons?catalog=1');await loadLibrary(dragons);setGlowOptions($('#brightness'),lastState?.brightness??100);updateControls();await loadAlarm();await refresh();try{const r=await request('/api/rotation');$('#rotate-enabled').checked=Boolean(r.enabled);$('#rotate-seconds').value=r.seconds;$('#rotate-order').value=r.shuffle}catch(e){}}catch(error){feedback('Could not load your dragons. Reconnect and refresh this page.')}
  clearTimeout(pollTimer);pollTimer=setTimeout(async function poll(){await refresh();if(!collection&&!document.hidden)await initialize();else pollTimer=setTimeout(poll,Math.min(30000,3000*2**pollFailures))},3000);
 }
 async function loadRoomLighting(){

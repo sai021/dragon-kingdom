@@ -31,8 +31,8 @@ function showChronos(state){
  const ctx=canvas.getContext('2d'),colors=['#090a12','#ff3333','#ffdf00','#00e96d','#316aff','#ffffff'];
  ctx.clearRect(0,0,320,320);
  for(const z of drawOrder){
-  const split=z===5?80:z===6?240:160; // Two LED rows per centre band.
-  const digit=digits[[0,0,3,1,1,1,2,2,0,3][z]];
+  const digit=digits[[0,0,1,2,2,2,3,3,0,1][z]];
+  const split=z===5?(digit===5?120:80):z===6?(digit<5?200:digit===5?280:240):160;
   const path=shapePaths[z];
   ctx.fillStyle=colors[z===7?(digit>=5?5:0):digit%5];
   ctx.fill(path);
@@ -53,7 +53,7 @@ async function loadLibrary(dragons){
  catalog=dragons;collection=await request('/api/library');
  $('#profile').replaceChildren();for(const p of collection.profiles){const o=document.createElement('option');o.value=p.id;o.textContent=p.name;$('#profile').append(o)}$('#profile').value=collection.active;$('#profile').disabled=false;
  const p=collection.profiles.find(p=>p.id===collection.active);$('#profile-name').value=p.name;$('#profile-name').disabled=collection.active===0;$('#delete-profile').hidden=collection.active===0;$('#favorites-help').textContent=collection.active===0?'All (The Great Sanctuary) contains every dragon and cannot be renamed or deleted.':'Choose up to 12 favourites. Your roost shows these plus your own creations. Patting cycles through your roost. Uncheck and recheck to move a favourite to the end.';favorites=[...p.favorites];
- $('#profile-glow').replaceChildren();for(let n=10;n<=100;n+=10){const o=document.createElement('option');o.value=n;o.textContent=n+'%';$('#profile-glow').append(o)}$('#profile-glow').value=p.brightness;
+ setGlowOptions($('#profile-glow'),p.brightness,true);
  const isAll=collection.active===0;$('#favorites').hidden=isAll;if($('#favorite-search')){$('#favorite-search').hidden=isAll;$('#favorite-search').value='';$('#favorite-search-status').hidden=true;$('#favorite-search-status').textContent=''}
  $('#favorites').replaceChildren();for(const dragon of catalog){const row=document.createElement('div');row.className='check';row.dataset.name=dragon.name.toLowerCase();const input=document.createElement('input');input.type='checkbox';input.id='favorite-'+dragon.id;input.checked=favorites.includes(dragon.id);const label=document.createElement('label');label.htmlFor=input.id;label.textContent=dragon.name+(dragon.custom?(dragon.owned?' · made by you':' · custom dragon'):'');row.append(input,label);$('#favorites').append(row);input.onchange=()=>{if(input.checked){if(favorites.length>=12){input.checked=false;feedback('Choose up to 12 favourites.');return}favorites.push(dragon.id)}else favorites=favorites.filter(id=>id!==dragon.id);showFavoriteOrder()}}
  showFavoriteOrder();populateDragons();updateCreateButtonLabel();updateControls();
